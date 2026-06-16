@@ -1,0 +1,2401 @@
+customer_id,segment_name,recency_days,frequency_180d,monetary_180d,r_score,f_score,m_score,return_rate_180d,avg_discount_pct_180d,ticket_count_90d,negative_ticket_rate_90d,sessions_30d,cart_adds_30d,campaign_clicks_30d,last_visit_days_ago,loyalty_tier,preferred_category,churn_next_60d
+CUST01148,At-Risk Repeat Buyers,128,7,5448.0,2,5,5,0.0,0.139,0,0.0,1,0,0,26,,Hair Care,1
+CUST00883,At-Risk Repeat Buyers,126,2,4600.78,2,4,5,0.0,0.07,0,0.0,1,0,1,21,,Fragrance,0
+CUST00675,At-Risk Repeat Buyers,130,2,4218.15,2,4,5,0.0,0.235,0,0.0,8,1,1,35,Silver,Makeup,0
+CUST02350,At-Risk Repeat Buyers,132,3,3619.51,2,5,5,0.0,0.297,0,0.0,1,0,1,21,,Skin Care,0
+CUST01384,At-Risk Repeat Buyers,145,2,3420.26,2,4,5,0.5,0.19,0,0.0,5,2,0,24,,Hair Care,1
+CUST00990,At-Risk Repeat Buyers,167,3,3332.24,1,5,5,0.0,0.343,0,0.0,6,1,0,37,,Hair Care,0
+CUST01036,At-Risk Repeat Buyers,141,3,3112.55,2,5,5,0.0,0.227,0,0.0,8,2,0,29,,Hair Care,1
+CUST00541,At-Risk Repeat Buyers,132,4,2894.17,2,5,5,0.0,0.34,0,0.0,1,0,2,31,,Makeup,0
+CUST01717,At-Risk Repeat Buyers,125,2,2810.44,2,4,5,0.0,0.34,0,0.0,6,2,0,12,Silver,Makeup,0
+CUST01189,At-Risk Repeat Buyers,161,2,2721.23,1,4,5,0.0,0.06,0,0.0,7,2,0,16,,Hair Care,1
+CUST00878,At-Risk Repeat Buyers,134,2,2578.68,2,4,5,0.0,0.13,0,0.0,12,3,1,14,,Baby Care,0
+CUST00879,At-Risk Repeat Buyers,155,2,2576.47,1,4,5,0.0,0.27,0,0.0,4,1,0,24,Gold,Wellness,1
+CUST00815,At-Risk Repeat Buyers,137,2,2569.54,2,4,5,0.0,0.26,0,0.0,3,1,0,31,Silver,Skin Care,0
+CUST01591,At-Risk Repeat Buyers,136,2,2478.69,2,4,5,0.0,0.3,0,0.0,4,2,0,23,,Baby Care,1
+CUST00244,At-Risk Repeat Buyers,144,2,2449.86,2,3,5,0.0,0.225,0,0.0,1,1,0,23,,Skin Care,1
+CUST01507,At-Risk Repeat Buyers,125,2,2311.37,2,4,5,0.5,0.19,0,0.0,5,1,0,33,Silver,Baby Care,1
+CUST00795,At-Risk Repeat Buyers,138,2,2258.74,2,4,5,0.0,0.16,0,0.0,2,1,0,30,Gold,Hair Care,1
+CUST00266,At-Risk Repeat Buyers,158,2,2193.55,1,4,5,0.5,0.295,0,0.0,1,0,0,22,,Skin Care,1
+CUST01186,At-Risk Repeat Buyers,153,2,2183.8,1,4,5,0.0,0.235,0,0.0,1,0,0,36,,Fragrance,1
+CUST01574,At-Risk Repeat Buyers,161,2,2180.97,1,4,5,0.0,0.345,0,0.0,2,0,1,35,,Hair Care,1
+CUST01774,At-Risk Repeat Buyers,152,3,2110.43,1,5,5,0.333,0.297,0,0.0,0,0,2,22,Gold,Skin Care,1
+CUST01438,At-Risk Repeat Buyers,157,2,2087.95,1,4,5,0.0,0.305,0,0.0,0,0,0,36,,Baby Care,1
+CUST00826,At-Risk Repeat Buyers,158,2,2063.86,1,4,5,0.0,0.265,0,0.0,9,4,0,34,,Makeup,1
+CUST00599,At-Risk Repeat Buyers,169,2,2008.74,1,4,5,0.0,0.095,0,0.0,2,1,1,29,,Baby Care,0
+CUST02246,At-Risk Repeat Buyers,153,3,2005.87,1,5,5,0.0,0.307,0,0.0,6,3,1,30,,Fragrance,1
+CUST01295,At-Risk Repeat Buyers,121,3,1979.11,2,5,5,0.333,0.14,0,0.0,11,6,0,20,Platinum,Makeup,1
+CUST01588,At-Risk Repeat Buyers,145,3,1959.15,2,5,5,0.0,0.19,0,0.0,2,1,0,38,Silver,Wellness,1
+CUST01844,At-Risk Repeat Buyers,125,2,1933.86,2,4,5,0.0,0.205,0,0.0,8,3,0,18,Silver,Skin Care,0
+CUST00423,At-Risk Repeat Buyers,135,2,1922.89,2,4,5,0.0,0.24,0,0.0,1,1,0,39,Silver,Baby Care,1
+CUST02243,At-Risk Repeat Buyers,133,2,1888.92,2,4,4,0.0,0.135,0,0.0,7,3,0,31,Silver,Hair Care,1
+CUST00573,At-Risk Repeat Buyers,125,3,1879.54,2,5,4,0.0,0.323,0,0.0,0,0,0,25,Silver,Makeup,1
+CUST01828,At-Risk Repeat Buyers,122,3,1876.83,2,5,4,0.0,0.287,0,0.0,5,2,3,16,,Skin Care,1
+CUST01777,At-Risk Repeat Buyers,167,2,1872.12,1,4,4,0.0,0.19,0,0.0,6,0,1,44,,Skin Care,1
+CUST01757,At-Risk Repeat Buyers,167,2,1856.03,1,4,4,0.0,0.115,0,0.0,1,0,0,40,Silver,Hair Care,1
+CUST00835,At-Risk Repeat Buyers,157,3,1837.3,1,5,4,0.0,0.29,0,0.0,8,4,0,12,Gold,Makeup,1
+CUST01460,At-Risk Repeat Buyers,128,3,1836.58,2,5,4,0.0,0.173,0,0.0,4,1,0,37,,Wellness,1
+CUST00302,At-Risk Repeat Buyers,148,2,1740.35,1,4,4,0.5,0.38,0,0.0,4,2,2,27,Silver,Baby Care,1
+CUST00871,At-Risk Repeat Buyers,122,3,1703.85,2,5,4,0.0,0.243,0,0.0,3,1,0,23,,Fragrance,1
+CUST01510,At-Risk Repeat Buyers,132,2,1667.1,2,4,4,0.0,0.315,0,0.0,7,1,2,32,,Skin Care,1
+CUST01481,At-Risk Repeat Buyers,122,2,1650.56,2,4,4,0.0,0.34,0,0.0,4,1,1,17,Silver,Skin Care,1
+CUST01124,At-Risk Repeat Buyers,172,3,1635.22,1,5,4,0.0,0.333,0,0.0,9,1,0,25,Silver,Fragrance,1
+CUST01068,At-Risk Repeat Buyers,130,2,1631.92,2,4,4,0.0,0.165,0,0.0,2,1,0,16,Silver,Baby Care,1
+CUST02186,At-Risk Repeat Buyers,122,2,1512.69,2,4,4,0.0,0.2,0,0.0,5,2,1,26,Gold,Hair Care,1
+CUST02081,At-Risk Repeat Buyers,166,2,1498.69,1,4,4,0.0,0.375,0,0.0,3,1,1,45,Gold,Makeup,1
+CUST01718,At-Risk Repeat Buyers,133,3,1495.2,2,5,4,0.0,0.3,0,0.0,4,1,2,19,Platinum,Skin Care,0
+CUST00099,At-Risk Repeat Buyers,144,2,1471.51,2,3,4,0.0,0.105,0,0.0,4,2,2,27,,Fragrance,0
+CUST02170,At-Risk Repeat Buyers,138,2,1462.05,2,4,4,0.5,0.31,0,0.0,3,1,1,25,Silver,Hair Care,1
+CUST01962,At-Risk Repeat Buyers,142,2,1458.09,2,4,4,0.0,0.21,0,0.0,2,0,0,23,,Fragrance,1
+CUST02301,At-Risk Repeat Buyers,126,3,1446.59,2,5,4,0.0,0.273,0,0.0,7,4,0,35,Gold,Skin Care,0
+CUST01161,At-Risk Repeat Buyers,154,2,1442.53,1,4,4,0.5,0.28,0,0.0,5,1,0,31,Gold,Skin Care,1
+CUST02007,At-Risk Repeat Buyers,152,2,1436.89,1,4,4,0.0,0.125,0,0.0,5,1,1,33,Platinum,Skin Care,1
+CUST01450,At-Risk Repeat Buyers,126,2,1429.2,2,4,4,0.5,0.105,0,0.0,2,0,0,33,Silver,Hair Care,1
+CUST01587,At-Risk Repeat Buyers,129,2,1403.63,2,4,4,0.0,0.39,0,0.0,10,4,0,39,,Skin Care,1
+CUST01836,At-Risk Repeat Buyers,125,2,1392.01,2,4,4,0.0,0.34,0,0.0,12,3,1,19,,Wellness,1
+CUST00961,At-Risk Repeat Buyers,151,2,1378.71,1,4,4,0.0,0.325,0,0.0,2,0,0,43,,Skin Care,0
+CUST01490,At-Risk Repeat Buyers,122,2,1360.72,2,4,4,0.0,0.285,0,0.0,3,1,0,39,Silver,Skin Care,1
+CUST00335,At-Risk Repeat Buyers,148,2,1328.14,1,4,4,0.0,0.38,0,0.0,7,1,1,22,,Skin Care,0
+CUST01675,At-Risk Repeat Buyers,132,2,1309.95,2,4,4,0.0,0.29,0,0.0,3,1,0,35,Silver,Skin Care,1
+CUST01667,At-Risk Repeat Buyers,136,2,1307.77,2,4,4,0.0,0.36,0,0.0,12,6,2,27,Silver,Skin Care,1
+CUST01854,At-Risk Repeat Buyers,150,2,1301.87,1,4,4,0.0,0.42,0,0.0,5,0,0,19,,Fragrance,1
+CUST02163,At-Risk Repeat Buyers,123,2,1297.52,2,4,4,0.5,0.355,0,0.0,1,0,0,46,,Makeup,1
+CUST00473,At-Risk Repeat Buyers,121,2,1291.76,2,4,4,0.5,0.3,0,0.0,0,0,0,25,Silver,Makeup,1
+CUST00117,At-Risk Repeat Buyers,123,2,1268.88,2,3,4,0.0,0.28,0,0.0,2,1,0,27,Silver,Baby Care,1
+CUST01590,At-Risk Repeat Buyers,129,2,1250.94,2,4,4,0.0,0.19,0,0.0,8,3,0,29,,Skin Care,1
+CUST01370,At-Risk Repeat Buyers,161,2,1246.04,1,4,4,0.0,0.215,0,0.0,2,1,0,35,,Skin Care,0
+CUST00219,At-Risk Repeat Buyers,154,2,1225.24,1,3,4,0.0,0.47,0,0.0,3,1,1,30,Silver,Makeup,1
+CUST01138,At-Risk Repeat Buyers,134,2,1225.17,2,4,4,0.0,0.275,0,0.0,2,1,0,37,Gold,Makeup,1
+CUST01310,At-Risk Repeat Buyers,139,2,1213.35,2,4,4,0.0,0.405,0,0.0,8,1,1,19,,Skin Care,0
+CUST01090,At-Risk Repeat Buyers,144,2,1200.77,2,4,4,0.0,0.21,0,0.0,1,0,0,35,,Baby Care,1
+CUST01017,At-Risk Repeat Buyers,133,2,1167.28,2,4,3,0.5,0.235,0,0.0,3,0,0,13,,Skin Care,0
+CUST02039,At-Risk Repeat Buyers,160,2,1167.28,1,4,3,0.0,0.38,0,0.0,0,0,0,18,,Skin Care,1
+CUST01802,At-Risk Repeat Buyers,139,2,1118.66,2,4,3,0.0,0.235,0,0.0,3,0,0,14,Silver,Wellness,1
+CUST02364,At-Risk Repeat Buyers,153,2,1091.09,1,5,3,0.0,0.325,0,0.0,1,0,0,31,,Skin Care,0
+CUST01482,At-Risk Repeat Buyers,158,2,1073.55,1,4,3,0.0,0.29,0,0.0,1,0,1,44,,Skin Care,1
+CUST00605,At-Risk Repeat Buyers,160,2,1049.15,1,4,3,0.0,0.135,0,0.0,8,3,0,33,Silver,Baby Care,1
+CUST00937,At-Risk Repeat Buyers,126,2,1039.65,2,4,3,0.0,0.165,0,0.0,2,1,2,10,,Skin Care,1
+CUST00137,At-Risk Repeat Buyers,177,2,1035.87,1,3,3,0.0,0.315,0,0.0,4,2,0,31,Silver,Makeup,1
+CUST00549,At-Risk Repeat Buyers,132,2,1035.57,2,4,3,0.0,0.35,0,0.0,1,0,1,31,Silver,Fragrance,1
+CUST00958,At-Risk Repeat Buyers,160,2,1033.42,1,4,3,0.0,0.27,0,0.0,2,1,0,23,Silver,Skin Care,1
+CUST00725,At-Risk Repeat Buyers,141,2,950.51,2,4,3,0.0,0.39,0,0.0,0,0,0,37,,Hair Care,1
+CUST01285,At-Risk Repeat Buyers,124,2,938.91,2,4,3,0.0,0.32,0,0.0,3,0,0,36,,Skin Care,1
+CUST00989,At-Risk Repeat Buyers,158,2,934.14,1,4,3,0.0,0.22,0,0.0,0,0,0,47,,Baby Care,1
+CUST02389,At-Risk Repeat Buyers,125,2,918.52,2,5,3,0.0,0.26,0,0.0,1,0,0,26,,Baby Care,1
+CUST00431,At-Risk Repeat Buyers,154,2,903.65,1,4,3,0.0,0.435,0,0.0,1,0,1,31,Gold,Skin Care,1
+CUST01352,At-Risk Repeat Buyers,123,2,900.07,2,4,3,0.5,0.415,0,0.0,1,0,0,31,,Skin Care,1
+CUST01742,At-Risk Repeat Buyers,130,2,890.8,2,4,3,0.0,0.27,0,0.0,13,5,3,34,,Baby Care,1
+CUST00839,At-Risk Repeat Buyers,162,2,860.28,1,4,3,0.0,0.2,0,0.0,2,0,0,31,,Wellness,1
+CUST02174,At-Risk Repeat Buyers,139,2,832.17,2,4,3,0.0,0.41,0,0.0,12,3,2,30,,Fragrance,0
+CUST01947,At-Risk Repeat Buyers,123,2,806.74,2,4,3,0.0,0.255,0,0.0,6,1,1,20,Silver,Wellness,1
+CUST01127,At-Risk Repeat Buyers,130,2,774.69,2,4,3,0.0,0.325,0,0.0,1,0,0,23,,Makeup,1
+CUST02031,At-Risk Repeat Buyers,167,2,734.56,1,4,3,0.0,0.39,0,0.0,2,0,0,35,,Hair Care,1
+CUST02321,At-Risk Repeat Buyers,172,2,721.34,1,5,3,0.0,0.35,0,0.0,3,1,2,18,Silver,Fragrance,1
+CUST01410,At-Risk Repeat Buyers,146,2,670.94,2,4,2,0.0,0.34,0,0.0,11,1,0,18,,Fragrance,0
+CUST01570,At-Risk Repeat Buyers,144,2,551.33,2,4,2,0.0,0.41,0,0.0,2,1,0,34,Silver,Makeup,1
+CUST00823,At-Risk Repeat Buyers,146,2,546.33,2,4,2,0.5,0.345,0,0.0,2,1,0,33,Gold,Baby Care,1
+CUST01887,At-Risk Repeat Buyers,126,2,358.26,2,4,1,0.0,0.565,0,0.0,1,0,1,30,,Wellness,1
+CUST01680,Browsers To Convert,36,1,2660.5,4,3,5,0.0,0.09,0,0.0,12,1,0,0,Platinum,Skin Care,0
+CUST01843,Browsers To Convert,25,1,2211.51,4,3,5,0.0,0.0,0,0.0,8,2,0,3,,Skin Care,0
+CUST00027,Browsers To Convert,70,1,2128.34,3,1,5,1.0,0.3,1,0.0,11,3,2,18,,Baby Care,0
+CUST02173,Browsers To Convert,0,1,2057.25,5,3,5,0.0,0.33,1,0.0,9,3,1,13,,Makeup,0
+CUST00119,Browsers To Convert,69,1,2019.98,3,1,5,0.0,0.25,1,0.0,12,2,0,1,,Skin Care,0
+CUST01985,Browsers To Convert,75,1,1983.49,3,3,5,0.0,0.07,0,0.0,12,7,0,12,,Hair Care,0
+CUST02337,Browsers To Convert,13,1,1911.28,5,3,5,0.0,0.19,0,0.0,21,2,2,0,,Skin Care,0
+CUST00721,Browsers To Convert,14,1,1856.99,5,2,4,0.0,0.1,0,0.0,8,1,1,0,Platinum,Wellness,0
+CUST02334,Browsers To Convert,13,1,1812.0,5,3,4,0.0,0.19,0,0.0,11,1,0,1,Silver,Skin Care,0
+CUST01922,Browsers To Convert,30,1,1747.45,4,3,4,0.0,0.15,0,0.0,10,4,1,9,Silver,Skin Care,0
+CUST00294,Browsers To Convert,102,1,1714.42,2,1,4,0.0,0.12,0,0.0,15,6,6,35,Platinum,Skin Care,0
+CUST00514,Browsers To Convert,93,1,1687.55,2,2,4,0.0,0.2,0,0.0,11,1,4,13,,Makeup,1
+CUST01447,Browsers To Convert,18,1,1665.94,5,2,4,0.0,0.13,0,0.0,13,3,0,16,Gold,Baby Care,0
+CUST00796,Browsers To Convert,151,1,1622.25,1,2,4,0.0,0.28,0,0.0,8,4,0,19,Silver,Skin Care,1
+CUST00504,Browsers To Convert,15,1,1602.01,5,2,4,0.0,0.2,0,0.0,9,4,2,4,,Fragrance,0
+CUST02057,Browsers To Convert,3,1,1572.37,5,3,4,0.0,0.25,0,0.0,10,1,0,0,,Hair Care,0
+CUST01726,Browsers To Convert,23,1,1507.03,4,3,4,0.0,0.1,0,0.0,17,8,2,4,,Hair Care,0
+CUST01451,Browsers To Convert,34,1,1506.43,4,2,4,0.0,0.41,1,0.0,13,2,0,7,Gold,Skin Care,0
+CUST00080,Browsers To Convert,50,1,1461.68,3,1,4,0.0,0.11,0,0.0,11,4,0,3,Gold,Hair Care,0
+CUST00524,Browsers To Convert,11,1,1453.6,5,2,4,0.0,0.3,0,0.0,10,1,1,11,Silver,Hair Care,1
+CUST01452,Browsers To Convert,116,1,1448.27,2,2,4,0.0,0.42,0,0.0,10,5,0,18,Platinum,Makeup,1
+CUST00788,Browsers To Convert,49,1,1408.44,3,2,4,0.0,0.39,0,0.0,8,2,0,11,,Makeup,0
+CUST02128,Browsers To Convert,41,1,1406.44,4,3,4,0.0,0.11,0,0.0,11,3,0,3,Silver,Baby Care,1
+CUST00420,Browsers To Convert,18,1,1380.99,5,2,4,0.0,0.0,0,0.0,14,5,0,0,,Makeup,0
+CUST01932,Browsers To Convert,12,1,1359.13,5,3,4,0.0,0.33,0,0.0,11,2,2,2,Platinum,Hair Care,0
+CUST00317,Browsers To Convert,100,1,1353.24,2,1,4,0.0,0.19,0,0.0,8,2,0,25,,Skin Care,1
+CUST00775,Browsers To Convert,23,1,1298.92,4,2,4,0.0,0.23,0,0.0,8,1,2,10,,Skin Care,0
+CUST00084,Browsers To Convert,167,1,1273.18,1,1,4,0.0,0.12,0,0.0,11,5,1,34,Silver,Skin Care,1
+CUST00130,Browsers To Convert,88,1,1272.47,2,1,4,0.0,0.48,0,0.0,9,1,0,12,Gold,Skin Care,0
+CUST01543,Browsers To Convert,131,1,1270.64,2,3,4,0.0,0.3,0,0.0,8,3,2,31,Silver,Skin Care,1
+CUST00202,Browsers To Convert,141,1,1220.26,2,1,4,0.0,0.33,0,0.0,9,5,1,40,,Skin Care,0
+CUST01569,Browsers To Convert,81,1,1205.91,3,3,4,0.0,0.17,0,0.0,20,11,0,22,Platinum,Makeup,0
+CUST01973,Browsers To Convert,89,1,1195.4,2,3,4,0.0,0.17,0,0.0,18,10,2,23,,Wellness,0
+CUST02020,Browsers To Convert,30,1,1155.61,4,3,3,0.0,0.19,0,0.0,8,1,0,8,,Baby Care,1
+CUST02168,Browsers To Convert,165,1,1152.66,1,3,3,1.0,0.27,0,0.0,8,2,1,30,,Skin Care,1
+CUST00922,Browsers To Convert,11,1,1131.6,5,2,3,0.0,0.19,0,0.0,9,2,3,2,,Baby Care,0
+CUST00297,Browsers To Convert,154,1,1130.29,1,1,3,0.0,0.16,0,0.0,13,1,2,30,Platinum,Skin Care,1
+CUST01949,Browsers To Convert,136,1,1097.78,2,3,3,0.0,0.23,0,0.0,9,2,0,31,Silver,Skin Care,1
+CUST01921,Browsers To Convert,75,1,1096.7,3,3,3,0.0,0.13,0,0.0,9,5,0,20,,Baby Care,1
+CUST00753,Browsers To Convert,143,1,1093.17,2,2,3,0.0,0.16,0,0.0,9,5,0,40,,Hair Care,1
+CUST00643,Browsers To Convert,155,1,1091.34,1,2,3,0.0,0.26,0,0.0,14,4,1,33,Silver,Skin Care,1
+CUST00171,Browsers To Convert,12,1,1077.78,5,1,3,0.0,0.38,0,0.0,9,1,0,3,,Skin Care,0
+CUST00745,Browsers To Convert,1,1,1077.53,5,2,3,0.0,0.28,0,0.0,14,1,0,4,Silver,Hair Care,0
+CUST02273,Browsers To Convert,163,1,1057.96,1,3,3,0.0,0.26,0,0.0,8,1,1,39,,Makeup,1
+CUST00739,Browsers To Convert,24,1,1047.95,4,2,3,0.0,0.27,0,0.0,8,1,1,0,Gold,Hair Care,0
+CUST00931,Browsers To Convert,30,1,1030.44,4,2,3,0.0,0.36,0,0.0,11,2,0,9,,Skin Care,0
+CUST00505,Browsers To Convert,125,1,1027.23,2,2,3,0.0,0.21,0,0.0,9,4,1,32,,Skin Care,0
+CUST02143,Browsers To Convert,61,1,1023.26,3,3,3,0.0,0.2,0,0.0,14,1,2,13,Silver,Makeup,0
+CUST01106,Browsers To Convert,81,1,1006.69,3,2,3,0.0,0.03,0,0.0,14,6,2,14,Silver,Hair Care,0
+CUST00352,Browsers To Convert,27,1,1000.77,4,1,3,0.0,0.12,0,0.0,13,6,1,16,Silver,Hair Care,0
+CUST01966,Browsers To Convert,49,1,990.76,3,3,3,0.0,0.23,0,0.0,9,2,0,16,,Hair Care,1
+CUST00806,Browsers To Convert,21,1,976.95,4,2,3,0.0,0.46,0,0.0,11,2,0,7,,Wellness,0
+CUST01391,Browsers To Convert,94,1,972.01,2,2,3,0.0,0.2,0,0.0,11,1,1,20,,Skin Care,0
+CUST02176,Browsers To Convert,114,1,971.25,2,3,3,0.0,0.28,0,0.0,8,2,2,14,,Skin Care,1
+CUST01975,Browsers To Convert,57,1,970.02,3,3,3,0.0,0.31,0,0.0,9,3,0,6,,Wellness,0
+CUST01164,Browsers To Convert,37,1,965.68,4,2,3,0.0,0.52,0,0.0,15,1,0,7,Platinum,Baby Care,1
+CUST01704,Browsers To Convert,47,1,926.37,3,3,3,0.0,0.06,0,0.0,13,2,2,24,,Skin Care,0
+CUST00948,Browsers To Convert,79,1,923.64,3,2,3,0.0,0.1,0,0.0,11,2,0,19,,Hair Care,1
+CUST02192,Browsers To Convert,9,1,911.64,5,3,3,0.0,0.0,0,0.0,10,3,2,17,Gold,Skin Care,0
+CUST02372,Browsers To Convert,23,1,898.39,4,3,3,0.0,0.29,0,0.0,15,2,0,9,,Baby Care,0
+CUST00701,Browsers To Convert,122,1,892.63,2,2,3,0.0,0.0,0,0.0,10,3,0,26,Silver,Skin Care,1
+CUST02071,Browsers To Convert,17,1,887.16,5,3,3,0.0,0.5,0,0.0,12,4,0,0,Gold,Baby Care,0
+CUST01426,Browsers To Convert,24,1,872.32,4,2,3,0.0,0.28,0,0.0,8,4,0,0,,Skin Care,0
+CUST01358,Browsers To Convert,18,1,862.52,5,2,3,0.0,0.32,0,0.0,14,2,3,3,,Skin Care,0
+CUST01508,Browsers To Convert,3,1,845.65,5,3,3,0.0,0.26,0,0.0,10,1,4,3,Platinum,Skin Care,0
+CUST01299,Browsers To Convert,171,1,840.54,1,2,3,0.0,0.07,0,0.0,8,1,0,35,,Skin Care,1
+CUST01712,Browsers To Convert,25,1,828.82,4,3,3,0.0,0.32,1,0.0,9,1,0,23,,Fragrance,0
+CUST01909,Browsers To Convert,37,1,825.7,4,3,3,0.0,0.07,0,0.0,13,2,0,5,Silver,Skin Care,0
+CUST00851,Browsers To Convert,0,1,822.7,5,2,3,0.0,0.28,0,0.0,8,3,0,0,Gold,Baby Care,0
+CUST01792,Browsers To Convert,36,1,821.29,4,3,3,0.0,0.18,0,0.0,12,5,1,0,,Baby Care,0
+CUST01206,Browsers To Convert,73,1,819.46,3,2,3,0.0,0.16,0,0.0,10,1,0,30,,Makeup,1
+CUST02054,Browsers To Convert,29,1,818.75,4,3,3,0.0,0.33,0,0.0,9,1,0,5,,Makeup,0
+CUST00158,Browsers To Convert,155,1,812.34,1,1,3,0.0,0.25,0,0.0,8,4,1,32,,Skin Care,1
+CUST00486,Browsers To Convert,44,1,810.16,4,2,3,0.0,0.05,0,0.0,10,3,0,9,,Makeup,0
+CUST02381,Browsers To Convert,4,1,798.67,5,3,3,0.0,0.4,1,0.0,8,2,0,8,,Hair Care,0
+CUST01337,Browsers To Convert,49,1,793.95,3,2,3,0.0,0.32,0,0.0,14,5,1,18,,Baby Care,0
+CUST00341,Browsers To Convert,19,1,790.16,5,1,3,0.0,0.46,0,0.0,11,3,0,5,,Baby Care,0
+CUST00149,Browsers To Convert,8,1,787.94,5,1,3,0.0,0.2,0,0.0,8,3,0,0,,Makeup,0
+CUST01418,Browsers To Convert,176,1,785.78,1,2,3,0.0,0.31,0,0.0,10,1,1,35,Gold,Skin Care,1
+CUST00236,Browsers To Convert,62,1,782.89,3,1,3,0.0,0.37,1,0.0,8,1,0,8,,Skin Care,0
+CUST00805,Browsers To Convert,41,1,780.79,4,2,3,0.0,0.11,0,0.0,8,4,0,18,Gold,Makeup,0
+CUST01034,Browsers To Convert,100,1,777.18,2,2,3,0.0,0.18,0,0.0,9,2,2,22,Silver,Skin Care,0
+CUST00859,Browsers To Convert,169,1,769.89,1,2,3,0.0,0.3,0,0.0,10,4,2,36,Silver,Baby Care,1
+CUST00313,Browsers To Convert,162,1,769.77,1,1,3,0.0,0.33,0,0.0,16,1,0,37,,Skin Care,1
+CUST02223,Browsers To Convert,10,1,764.96,5,3,3,0.0,0.02,0,0.0,19,5,1,0,Gold,Skin Care,0
+CUST00093,Browsers To Convert,85,1,759.64,3,1,3,0.0,0.12,0,0.0,16,7,4,21,Gold,Baby Care,1
+CUST01294,Browsers To Convert,3,1,750.26,5,2,3,0.0,0.45,0,0.0,9,5,0,0,Silver,Skin Care,0
+CUST01289,Browsers To Convert,3,1,742.76,5,2,3,0.0,0.18,0,0.0,9,1,2,7,Gold,Skin Care,0
+CUST00007,Browsers To Convert,3,1,719.33,5,1,3,0.0,0.18,0,0.0,11,3,3,12,,Fragrance,0
+CUST00426,Browsers To Convert,77,1,718.2,3,2,3,0.0,0.35,0,0.0,8,1,0,18,,Hair Care,1
+CUST00832,Browsers To Convert,0,1,716.8,5,2,3,0.0,0.16,0,0.0,9,1,3,0,,Baby Care,0
+CUST01835,Browsers To Convert,132,1,710.25,2,3,3,0.0,0.28,0,0.0,15,5,2,20,Silver,Hair Care,1
+CUST01549,Browsers To Convert,167,1,708.07,1,3,3,0.0,0.24,0,0.0,15,5,0,45,,Skin Care,1
+CUST00032,Browsers To Convert,33,1,694.18,4,1,3,0.0,0.32,0,0.0,12,4,0,13,Silver,Skin Care,0
+CUST02040,Browsers To Convert,1,1,686.12,5,3,2,0.0,0.28,0,0.0,14,2,2,11,,Wellness,0
+CUST01593,Browsers To Convert,30,1,675.24,4,3,2,0.0,0.24,0,0.0,18,10,2,0,,Makeup,1
+CUST01551,Browsers To Convert,69,1,674.67,3,3,2,0.0,0.24,0,0.0,11,3,0,18,,Fragrance,0
+CUST01979,Browsers To Convert,61,1,669.46,3,3,2,0.0,0.29,0,0.0,13,4,0,7,Silver,Fragrance,0
+CUST01496,Browsers To Convert,16,1,662.11,5,3,2,0.0,0.3,0,0.0,9,3,3,3,,Fragrance,0
+CUST02000,Browsers To Convert,96,1,659.61,2,3,2,0.0,0.23,0,0.0,11,5,0,18,Gold,Hair Care,1
+CUST00566,Browsers To Convert,22,1,657.76,4,2,2,0.0,0.32,0,0.0,25,7,0,3,,Hair Care,0
+CUST00751,Browsers To Convert,15,1,657.24,5,2,2,0.0,0.21,0,0.0,8,2,1,5,Silver,Skin Care,0
+CUST00064,Browsers To Convert,2,1,654.93,5,1,2,0.0,0.43,0,0.0,8,4,0,0,,Hair Care,0
+CUST01202,Browsers To Convert,132,1,650.67,2,2,2,0.0,0.3,0,0.0,10,1,3,33,,Fragrance,1
+CUST00215,Browsers To Convert,34,1,646.51,4,1,2,0.0,0.01,0,0.0,8,1,2,15,Silver,Skin Care,1
+CUST00963,Browsers To Convert,103,1,641.2,2,2,2,0.0,0.34,0,0.0,9,4,1,20,,Hair Care,1
+CUST00010,Browsers To Convert,9,1,636.8,5,1,2,0.0,0.45,0,0.0,13,3,0,5,,Wellness,0
+CUST00395,Browsers To Convert,35,1,633.86,4,1,2,0.0,0.48,0,0.0,12,4,0,13,Platinum,Hair Care,0
+CUST02140,Browsers To Convert,30,1,624.38,4,3,2,0.0,0.25,0,0.0,15,3,0,0,Gold,Makeup,0
+CUST00516,Browsers To Convert,27,1,623.59,4,2,2,0.0,0.19,0,0.0,9,4,2,7,Platinum,Hair Care,1
+CUST01048,Browsers To Convert,128,1,616.59,2,2,2,0.0,0.05,0,0.0,8,3,0,31,,Skin Care,1
+CUST02231,Browsers To Convert,68,1,611.42,3,3,2,0.0,0.35,0,0.0,10,2,0,14,Silver,Fragrance,0
+CUST01042,Browsers To Convert,0,1,610.96,5,2,2,0.0,0.25,0,0.0,10,2,1,0,,Baby Care,0
+CUST01641,Browsers To Convert,101,1,608.86,2,3,2,0.0,0.0,0,0.0,13,2,0,22,,Skin Care,0
+CUST01688,Browsers To Convert,130,1,602.81,2,3,2,0.0,0.42,0,0.0,9,1,0,26,Silver,Hair Care,1
+CUST00115,Browsers To Convert,159,1,596.54,1,1,2,0.0,0.14,0,0.0,12,1,2,23,Gold,Skin Care,1
+CUST00584,Browsers To Convert,83,1,591.05,3,2,2,0.0,0.3,0,0.0,9,2,0,12,,Fragrance,1
+CUST02379,Browsers To Convert,112,1,588.32,2,3,2,0.0,0.35,0,0.0,11,3,0,25,,Makeup,1
+CUST02302,Browsers To Convert,79,1,587.07,3,3,2,0.0,0.26,0,0.0,8,2,0,28,Silver,Baby Care,1
+CUST02217,Browsers To Convert,42,1,586.15,4,3,2,0.0,0.04,0,0.0,12,4,2,0,,Skin Care,0
+CUST01934,Browsers To Convert,33,1,585.58,4,3,2,0.0,0.28,0,0.0,8,2,0,0,,Baby Care,0
+CUST00564,Browsers To Convert,130,1,584.7,2,2,2,0.0,0.15,0,0.0,10,1,0,27,Gold,Hair Care,1
+CUST00002,Browsers To Convert,40,1,581.0,4,1,2,0.0,0.23,1,0.0,8,4,0,0,Silver,Hair Care,0
+CUST00189,Browsers To Convert,140,1,574.39,2,1,2,0.0,0.32,0,0.0,10,4,0,27,,Makeup,0
+CUST02034,Browsers To Convert,13,1,568.26,5,3,2,0.0,0.3,0,0.0,9,3,0,4,,Hair Care,0
+CUST00552,Browsers To Convert,4,1,567.45,5,2,2,0.0,0.16,0,0.0,12,5,1,1,Gold,Fragrance,0
+CUST00976,Browsers To Convert,5,1,565.07,5,2,2,0.0,0.29,0,0.0,9,4,3,4,,Wellness,0
+CUST00229,Browsers To Convert,92,1,558.95,2,1,2,0.0,0.17,0,0.0,8,1,0,8,Silver,Skin Care,1
+CUST00528,Browsers To Convert,14,1,556.1,5,2,2,0.0,0.45,0,0.0,12,5,0,9,,Makeup,0
+CUST02256,Browsers To Convert,42,1,554.27,4,3,2,0.0,0.27,0,0.0,12,7,1,10,,Wellness,0
+CUST01233,Browsers To Convert,64,1,551.18,3,2,2,0.0,0.29,0,0.0,8,1,0,5,,Skin Care,0
+CUST00848,Browsers To Convert,4,1,547.18,5,2,2,0.0,0.28,0,0.0,8,2,1,0,,Skin Care,0
+CUST00598,Browsers To Convert,7,1,545.96,5,2,2,0.0,0.23,0,0.0,20,2,3,13,,Fragrance,0
+CUST01039,Browsers To Convert,129,1,544.8,2,2,2,0.0,0.13,0,0.0,12,1,1,26,,Makeup,0
+CUST00491,Browsers To Convert,97,1,540.89,2,2,2,1.0,0.24,1,0.0,10,3,1,20,Silver,Makeup,0
+CUST00975,Browsers To Convert,50,1,538.78,3,2,2,0.0,0.43,0,0.0,11,6,0,4,Silver,Makeup,0
+CUST00601,Browsers To Convert,70,1,537.85,3,2,2,0.0,0.04,0,0.0,8,4,3,15,Gold,Baby Care,1
+CUST00350,Browsers To Convert,41,1,537.51,4,1,2,0.0,0.12,0,0.0,18,4,0,0,,Hair Care,0
+CUST01974,Browsers To Convert,54,1,535.27,3,3,2,0.0,0.25,1,0.0,9,1,0,2,Silver,Wellness,0
+CUST01595,Browsers To Convert,59,1,531.64,3,3,2,0.0,0.27,0,0.0,8,3,1,11,,Skin Care,0
+CUST01271,Browsers To Convert,12,1,529.98,5,2,2,0.0,0.31,0,0.0,8,2,0,5,,Hair Care,0
+CUST01015,Browsers To Convert,39,1,522.47,4,2,2,0.0,0.13,0,0.0,12,2,1,3,Silver,Skin Care,0
+CUST00446,Browsers To Convert,26,1,521.16,4,2,2,0.0,0.33,0,0.0,9,4,0,3,,Makeup,1
+CUST01182,Browsers To Convert,108,1,520.96,2,2,2,0.0,0.39,0,0.0,8,4,0,31,,Wellness,0
+CUST02001,Browsers To Convert,5,1,519.52,5,3,2,0.0,0.23,0,0.0,12,2,1,2,Silver,Makeup,0
+CUST00204,Browsers To Convert,42,1,519.21,4,1,2,0.0,0.28,0,0.0,17,4,0,4,Platinum,Skin Care,0
+CUST01104,Browsers To Convert,99,1,515.98,2,2,2,0.0,0.23,0,0.0,8,2,0,34,,Baby Care,0
+CUST01737,Browsers To Convert,26,1,512.92,4,3,2,0.0,0.31,0,0.0,9,4,0,7,Silver,Baby Care,0
+CUST01168,Browsers To Convert,14,1,510.5,5,2,2,0.0,0.3,0,0.0,8,1,2,2,,Hair Care,0
+CUST01415,Browsers To Convert,9,1,509.5,5,2,2,0.0,0.29,0,0.0,9,4,0,0,,Hair Care,0
+CUST00011,Browsers To Convert,1,1,508.08,5,1,2,0.0,0.14,0,0.0,10,2,0,0,Gold,Fragrance,0
+CUST01592,Browsers To Convert,117,1,500.86,2,3,2,0.0,0.21,0,0.0,8,4,0,26,Silver,Hair Care,0
+CUST00346,Browsers To Convert,72,1,494.2,3,1,2,0.0,0.34,0,0.0,13,5,1,7,,Makeup,0
+CUST01923,Browsers To Convert,146,1,493.47,2,3,2,0.0,0.27,0,0.0,9,2,2,35,Gold,Skin Care,1
+CUST00312,Browsers To Convert,64,1,486.27,3,1,2,0.0,0.2,0,0.0,9,2,0,7,,Fragrance,1
+CUST02255,Browsers To Convert,15,1,485.28,5,3,2,0.0,0.35,0,0.0,11,6,0,0,,Hair Care,0
+CUST01693,Browsers To Convert,33,1,483.01,4,3,2,0.0,0.26,0,0.0,11,1,3,5,,Skin Care,0
+CUST00024,Browsers To Convert,4,1,481.35,5,1,2,0.0,0.34,0,0.0,13,3,0,0,,Skin Care,0
+CUST02179,Browsers To Convert,14,1,475.85,5,3,2,0.0,0.17,1,0.0,9,2,0,0,Platinum,Baby Care,0
+CUST00576,Browsers To Convert,46,1,470.46,4,2,2,0.0,0.31,0,0.0,15,4,1,27,,Wellness,1
+CUST00551,Browsers To Convert,25,1,470.34,4,2,2,0.0,0.05,0,0.0,10,4,2,8,Gold,Hair Care,0
+CUST01137,Browsers To Convert,115,1,468.15,2,2,2,1.0,0.45,0,0.0,9,2,0,19,Gold,Makeup,1
+CUST00339,Browsers To Convert,92,1,465.18,2,1,2,0.0,0.17,0,0.0,13,4,0,12,Silver,Makeup,0
+CUST01928,Browsers To Convert,6,1,462.37,5,3,2,0.0,0.25,0,0.0,14,6,3,11,Gold,Skin Care,0
+CUST00022,Browsers To Convert,29,1,454.06,4,1,2,0.0,0.31,0,0.0,10,5,1,0,,Wellness,0
+CUST01557,Browsers To Convert,41,1,452.3,4,3,2,0.0,0.19,0,0.0,9,4,0,22,,Baby Care,0
+CUST00116,Browsers To Convert,143,1,452.08,2,1,2,0.0,0.27,0,0.0,10,1,2,26,,Hair Care,1
+CUST02397,Browsers To Convert,58,1,451.68,3,3,2,0.0,0.34,0,0.0,12,3,1,25,Silver,Fragrance,0
+CUST02033,Browsers To Convert,112,1,450.77,2,3,2,0.0,0.22,0,0.0,9,4,1,25,Gold,Hair Care,0
+CUST01925,Browsers To Convert,12,1,448.97,5,3,2,0.0,0.34,0,0.0,12,4,2,0,,Wellness,0
+CUST00267,Browsers To Convert,29,1,441.97,4,1,2,0.0,0.37,1,0.0,8,1,0,11,,Fragrance,1
+CUST01240,Browsers To Convert,19,1,434.11,5,2,2,0.0,0.34,0,0.0,10,3,2,14,,Skin Care,1
+CUST01528,Browsers To Convert,105,1,424.84,2,3,2,0.0,0.55,0,0.0,13,5,0,10,Gold,Wellness,1
+CUST02100,Browsers To Convert,23,1,407.63,4,3,2,0.0,0.23,0,0.0,13,5,0,17,,Fragrance,0
+CUST01316,Browsers To Convert,120,1,407.44,2,2,2,0.0,0.25,0,0.0,13,6,2,14,,Makeup,1
+CUST00400,Browsers To Convert,44,1,402.05,4,1,2,0.0,0.61,0,0.0,9,2,0,0,Gold,Skin Care,0
+CUST01174,Browsers To Convert,89,1,398.68,2,2,2,0.0,0.31,0,0.0,10,2,1,10,,Skin Care,1
+CUST02193,Browsers To Convert,18,1,395.16,5,3,2,0.0,0.5,0,0.0,10,5,0,4,,Wellness,0
+CUST02263,Browsers To Convert,118,1,385.7,2,3,2,0.0,0.0,0,0.0,8,3,0,31,,Skin Care,0
+CUST01542,Browsers To Convert,4,1,382.91,5,3,2,0.0,0.58,0,0.0,15,3,0,0,,Makeup,0
+CUST01810,Browsers To Convert,28,1,381.71,4,3,2,0.0,0.24,0,0.0,8,4,2,25,,Wellness,0
+CUST02369,Browsers To Convert,22,1,377.41,4,3,2,0.0,0.17,0,0.0,14,6,2,0,,Skin Care,0
+CUST00009,Browsers To Convert,31,1,376.85,4,1,2,0.0,0.49,0,0.0,11,3,0,6,,Skin Care,0
+CUST01924,Browsers To Convert,61,1,371.86,3,3,1,0.0,0.25,0,0.0,13,4,0,6,Platinum,Skin Care,0
+CUST01024,Browsers To Convert,20,1,370.39,4,2,1,0.0,0.31,0,0.0,10,4,2,12,,Fragrance,0
+CUST01503,Browsers To Convert,90,1,367.27,2,3,1,0.0,0.33,0,0.0,8,3,0,16,,Hair Care,1
+CUST02215,Browsers To Convert,38,1,362.55,4,3,1,0.0,0.2,1,0.0,9,3,0,4,Silver,Makeup,0
+CUST02197,Browsers To Convert,21,1,362.15,4,3,1,0.0,0.09,0,0.0,9,2,0,10,Silver,Fragrance,1
+CUST02016,Browsers To Convert,15,1,359.18,5,3,1,0.0,0.07,0,0.0,17,1,1,4,,Wellness,0
+CUST01378,Browsers To Convert,117,1,348.74,2,2,1,0.0,0.16,0,0.0,14,4,0,21,,Skin Care,1
+CUST01412,Browsers To Convert,91,1,348.68,2,2,1,0.0,0.34,0,0.0,9,5,0,9,,Makeup,1
+CUST01538,Browsers To Convert,80,1,346.25,3,3,1,0.0,0.32,0,0.0,8,2,1,17,,Skin Care,0
+CUST00694,Browsers To Convert,74,1,345.14,3,2,1,0.0,0.23,0,0.0,14,3,0,12,,Hair Care,1
+CUST01520,Browsers To Convert,19,1,333.93,5,3,1,0.0,0.18,0,0.0,10,1,0,12,,Skin Care,0
+CUST01919,Browsers To Convert,40,1,328.12,4,3,1,0.0,0.55,0,0.0,10,3,0,6,,Makeup,0
+CUST00686,Browsers To Convert,127,1,318.48,2,2,1,0.0,0.31,0,0.0,21,10,1,20,Silver,Fragrance,1
+CUST01305,Browsers To Convert,50,1,311.4,3,2,1,0.0,0.45,0,0.0,8,3,0,4,Silver,Makeup,1
+CUST00091,Browsers To Convert,90,1,311.34,2,1,1,0.0,0.36,0,0.0,9,5,0,11,Platinum,Skin Care,0
+CUST01935,Browsers To Convert,52,1,308.98,3,3,1,0.0,0.33,0,0.0,8,1,1,5,,Hair Care,1
+CUST02327,Browsers To Convert,160,1,308.94,1,3,1,0.0,0.33,0,0.0,9,1,1,32,,Skin Care,1
+CUST00182,Browsers To Convert,31,1,305.3,4,1,1,0.0,0.31,0,0.0,12,2,0,0,,Skin Care,0
+CUST01936,Browsers To Convert,34,1,300.34,4,3,1,0.0,0.3,0,0.0,8,3,2,0,Silver,Baby Care,0
+CUST00587,Browsers To Convert,18,1,275.79,5,2,1,0.0,0.52,0,0.0,10,1,0,7,Gold,Hair Care,0
+CUST00565,Browsers To Convert,39,1,275.55,4,2,1,0.0,0.11,0,0.0,10,3,2,7,Platinum,Fragrance,0
+CUST01500,Browsers To Convert,95,1,269.54,2,3,1,0.0,0.34,0,0.0,8,2,0,18,Silver,Skin Care,0
+CUST00561,Browsers To Convert,4,1,256.33,5,2,1,0.0,0.35,1,0.0,16,4,0,0,Gold,Hair Care,0
+CUST00177,Browsers To Convert,82,1,255.04,3,1,1,0.0,0.42,0,0.0,12,1,0,28,,Skin Care,0
+CUST02114,Browsers To Convert,111,1,252.74,2,3,1,0.0,0.25,0,0.0,8,2,0,22,,Makeup,1
+CUST01983,Browsers To Convert,67,1,247.47,3,3,1,0.0,0.25,0,0.0,13,5,1,13,,Hair Care,0
+CUST00173,Browsers To Convert,79,1,225.12,3,1,1,0.0,0.27,0,0.0,10,4,0,2,,Makeup,0
+CUST01241,Browsers To Convert,38,1,185.08,4,2,1,0.0,0.28,0,0.0,9,1,0,15,,Baby Care,0
+CUST00174,Browsers To Convert,86,1,168.97,2,1,1,0.0,0.42,0,0.0,14,5,0,24,Gold,Wellness,0
+CUST01242,Champions,29,5,6982.41,4,5,5,0.0,0.262,1,0.0,0,0,2,15,Gold,Fragrance,0
+CUST00315,Champions,17,6,6768.08,5,5,5,0.0,0.33,0,0.0,11,5,4,0,Platinum,Skin Care,0
+CUST00817,Champions,9,7,6352.75,5,5,5,0.0,0.297,0,0.0,13,7,2,0,Platinum,Baby Care,0
+CUST00230,Champions,37,6,6235.96,4,5,5,0.0,0.218,0,0.0,17,8,1,14,,Skin Care,0
+CUST02317,Champions,1,6,5693.1,5,5,5,0.0,0.272,0,0.0,9,2,1,0,,Baby Care,0
+CUST01152,Champions,1,6,5679.21,5,5,5,0.0,0.212,1,0.0,9,2,0,17,,Skin Care,0
+CUST01283,Champions,40,8,5650.74,4,5,5,0.125,0.328,1,1.0,7,2,0,0,,Makeup,1
+CUST01030,Champions,32,5,5590.34,4,5,5,0.0,0.208,0,0.0,10,1,2,0,Silver,Fragrance,0
+CUST00574,Champions,5,6,5505.69,5,5,5,0.0,0.215,0,0.0,14,1,1,0,Gold,Skin Care,0
+CUST01386,Champions,14,4,5346.15,5,5,5,0.25,0.213,1,1.0,5,2,0,0,Gold,Skin Care,0
+CUST01489,Champions,41,4,5287.87,4,5,5,0.0,0.253,1,1.0,9,1,0,0,Silver,Makeup,0
+CUST00463,Champions,29,4,5048.68,4,5,5,0.0,0.253,0,0.0,0,0,0,3,,Baby Care,0
+CUST00800,Champions,12,5,5040.63,5,5,5,0.0,0.188,0,0.0,7,4,2,0,,Hair Care,0
+CUST01096,Champions,3,6,4814.21,5,5,5,0.167,0.197,0,0.0,10,5,2,11,Gold,Skin Care,0
+CUST00654,Champions,8,4,4671.99,5,5,5,0.5,0.11,2,1.0,8,3,0,0,,Fragrance,0
+CUST00609,Champions,6,5,4581.16,5,5,5,0.0,0.406,0,0.0,6,3,1,0,Silver,Hair Care,0
+CUST01732,Champions,9,4,4533.96,5,5,5,0.0,0.28,1,1.0,4,1,0,4,,Skin Care,0
+CUST01683,Champions,26,4,4532.08,4,5,5,0.0,0.29,0,0.0,7,3,0,7,,Makeup,0
+CUST00273,Champions,13,5,4433.41,5,5,5,0.0,0.194,0,0.0,7,3,1,1,,Hair Care,0
+CUST01439,Champions,0,3,4431.7,5,5,5,0.0,0.2,1,1.0,7,2,0,0,Silver,Makeup,0
+CUST02072,Champions,35,7,4340.19,4,5,5,0.0,0.42,0,0.0,4,1,0,1,,Hair Care,1
+CUST00198,Champions,37,4,4324.83,4,5,5,0.0,0.273,0,0.0,1,1,1,6,Silver,Makeup,0
+CUST01397,Champions,4,4,4264.14,5,5,5,0.0,0.165,0,0.0,12,2,0,0,,Hair Care,0
+CUST01579,Champions,45,5,4218.4,4,5,5,0.0,0.27,0,0.0,9,4,1,16,Silver,Makeup,1
+CUST01381,Champions,2,6,4149.83,5,5,5,0.0,0.253,0,0.0,11,1,3,0,Gold,Hair Care,0
+CUST00711,Champions,19,5,4117.05,5,5,5,0.0,0.416,1,1.0,10,4,2,13,Platinum,Fragrance,0
+CUST00617,Champions,14,6,4116.99,5,5,5,0.0,0.385,0,0.0,8,4,0,7,,Baby Care,0
+CUST01115,Champions,17,6,4036.99,5,5,5,0.167,0.298,2,1.0,4,1,0,12,Platinum,Skin Care,0
+CUST00143,Champions,32,3,4028.8,4,5,5,0.0,0.14,0,0.0,5,1,1,9,Silver,Makeup,0
+CUST02365,Champions,9,5,4018.01,5,5,5,0.0,0.334,0,0.0,17,8,1,11,,Makeup,0
+CUST01637,Champions,29,5,4002.06,4,5,5,0.0,0.368,1,0.0,8,4,2,19,,Wellness,0
+CUST02101,Champions,18,5,3983.49,5,5,5,0.0,0.404,1,1.0,6,0,0,0,,Skin Care,1
+CUST01984,Champions,21,6,3972.7,4,5,5,0.0,0.36,2,0.5,8,4,2,9,,Wellness,0
+CUST00345,Champions,3,3,3946.38,5,5,5,0.0,0.127,0,0.0,15,4,0,0,Silver,Makeup,0
+CUST02394,Champions,38,4,3939.27,4,5,5,0.0,0.197,0,0.0,5,1,4,5,Silver,Makeup,0
+CUST00154,Champions,10,4,3935.38,5,5,5,0.0,0.24,0,0.0,8,3,0,2,Gold,Hair Care,0
+CUST02340,Champions,28,5,3931.17,4,5,5,0.0,0.258,1,1.0,8,2,0,1,Gold,Skin Care,0
+CUST01158,Champions,42,3,3891.19,4,5,5,0.0,0.21,0,0.0,11,1,0,6,Silver,Hair Care,0
+CUST01280,Champions,35,4,3888.23,4,5,5,0.0,0.247,0,0.0,5,1,0,0,Silver,Skin Care,0
+CUST00272,Champions,12,5,3882.03,5,5,5,0.0,0.208,0,0.0,7,3,0,1,Gold,Skin Care,0
+CUST00991,Champions,41,3,3874.42,4,5,5,0.0,0.303,0,0.0,9,2,1,16,Gold,Wellness,0
+CUST02269,Champions,7,4,3854.66,5,5,5,0.25,0.338,1,0.0,8,2,0,25,Gold,Skin Care,0
+CUST01713,Champions,41,5,3851.72,4,5,5,0.4,0.202,1,1.0,1,0,0,10,,Hair Care,1
+CUST00176,Champions,37,3,3830.31,4,5,5,0.0,0.343,0,0.0,12,5,0,17,,Skin Care,0
+CUST01033,Champions,14,6,3749.69,5,5,5,0.167,0.323,2,1.0,4,2,1,0,,Makeup,0
+CUST00200,Champions,15,3,3726.66,5,5,5,0.0,0.123,0,0.0,7,1,4,2,Gold,Wellness,0
+CUST01395,Champions,32,4,3708.11,4,5,5,0.0,0.307,0,0.0,4,1,0,9,,Hair Care,0
+CUST02133,Champions,33,4,3704.23,4,5,5,0.0,0.175,0,0.0,11,3,1,8,,Hair Care,0
+CUST01523,Champions,15,4,3702.28,5,5,5,0.25,0.328,1,0.0,1,0,1,0,,Skin Care,0
+CUST00813,Champions,5,4,3695.8,5,5,5,0.0,0.17,1,0.0,11,2,3,1,Platinum,Skin Care,0
+CUST00988,Champions,3,5,3639.98,5,5,5,0.0,0.198,0,0.0,3,1,0,1,,Skin Care,0
+CUST00754,Champions,37,2,3639.05,4,4,5,0.0,0.13,0,0.0,18,2,1,4,Gold,Makeup,0
+CUST00713,Champions,3,4,3625.93,5,5,5,0.25,0.31,2,0.5,10,1,0,0,Gold,Fragrance,0
+CUST00237,Champions,15,4,3607.29,5,5,5,0.0,0.253,0,0.0,8,3,1,0,Platinum,Makeup,0
+CUST00935,Champions,28,5,3594.4,4,5,5,0.0,0.352,0,0.0,7,1,0,9,Gold,Hair Care,0
+CUST01144,Champions,38,3,3548.18,4,5,5,0.333,0.323,0,0.0,6,1,0,10,,Wellness,0
+CUST00325,Champions,44,3,3542.89,4,5,5,0.0,0.24,0,0.0,6,1,1,7,,Baby Care,0
+CUST00603,Champions,10,6,3515.31,5,5,5,0.0,0.338,2,1.0,12,1,1,0,Gold,Baby Care,0
+CUST01656,Champions,9,6,3506.88,5,5,5,0.167,0.227,0,0.0,16,6,4,2,,Baby Care,0
+CUST01862,Champions,9,3,3486.8,5,5,5,0.0,0.06,0,0.0,4,1,1,17,Silver,Wellness,0
+CUST02021,Champions,9,4,3437.71,5,5,5,0.25,0.292,1,1.0,12,1,0,0,Gold,Hair Care,0
+CUST00683,Champions,0,3,3422.7,5,5,5,0.0,0.25,1,0.0,7,3,1,0,,Hair Care,0
+CUST01302,Champions,1,5,3420.38,5,5,5,0.0,0.292,0,0.0,8,2,2,0,,Skin Care,0
+CUST00081,Champions,19,5,3417.32,5,5,5,0.0,0.202,0,0.0,12,4,0,0,Silver,Hair Care,0
+CUST00140,Champions,6,3,3416.05,5,5,5,0.0,0.247,1,0.0,14,4,0,12,,Hair Care,0
+CUST02041,Champions,15,2,3415.75,5,4,5,0.5,0.21,1,1.0,7,2,1,14,Silver,Wellness,0
+CUST00904,Champions,41,4,3412.27,4,5,5,0.25,0.25,0,0.0,7,4,2,2,,Baby Care,0
+CUST01630,Champions,19,3,3394.53,5,5,5,0.333,0.23,1,1.0,6,3,1,10,,Skin Care,0
+CUST02332,Champions,17,2,3382.53,5,5,5,0.5,0.2,0,0.0,4,1,0,16,Gold,Hair Care,0
+CUST00389,Champions,14,5,3373.19,5,5,5,0.0,0.344,1,1.0,11,1,2,14,,Skin Care,0
+CUST01332,Champions,17,4,3364.3,5,5,5,0.0,0.28,0,0.0,7,2,0,6,Gold,Hair Care,0
+CUST00322,Champions,4,5,3351.86,5,5,5,0.0,0.384,0,0.0,5,0,0,2,Silver,Skin Care,0
+CUST02162,Champions,12,6,3338.24,5,5,5,0.0,0.305,0,0.0,12,3,4,0,,Skin Care,0
+CUST01647,Champions,10,4,3321.39,5,5,5,0.0,0.182,0,0.0,8,4,0,0,Gold,Skin Care,0
+CUST01443,Champions,20,3,3298.22,4,5,5,0.0,0.247,0,0.0,1,0,0,9,,Skin Care,0
+CUST00199,Champions,6,4,3273.56,5,5,5,0.0,0.227,1,1.0,3,2,0,0,Silver,Hair Care,0
+CUST00952,Champions,42,4,3262.96,4,5,5,0.0,0.295,0,0.0,16,6,4,13,Gold,Makeup,0
+CUST01099,Champions,14,4,3261.15,5,5,5,0.0,0.363,0,0.0,9,5,2,0,Silver,Skin Care,0
+CUST00460,Champions,19,5,3252.95,5,5,5,0.2,0.316,1,1.0,8,2,1,14,,Baby Care,0
+CUST01939,Champions,34,4,3249.84,4,5,5,0.0,0.198,0,0.0,13,5,0,15,,Hair Care,0
+CUST01498,Champions,12,4,3245.47,5,5,5,0.0,0.133,1,1.0,14,4,0,0,,Skin Care,0
+CUST00780,Champions,36,4,3232.4,4,5,5,0.25,0.29,2,0.0,12,5,0,9,Silver,Fragrance,0
+CUST00610,Champions,22,3,3213.04,4,5,5,0.333,0.34,1,1.0,10,4,0,7,,Makeup,0
+CUST01167,Champions,23,4,3206.29,4,5,5,0.0,0.315,0,0.0,3,1,0,0,,Skin Care,0
+CUST01440,Champions,6,3,3177.64,5,5,5,0.0,0.283,1,1.0,3,0,0,1,,Hair Care,0
+CUST01478,Champions,40,3,3159.76,4,5,5,0.0,0.143,0,0.0,10,4,0,24,Silver,Skin Care,1
+CUST01642,Champions,4,3,3151.98,5,5,5,0.0,0.33,0,0.0,5,2,0,0,Silver,Makeup,0
+CUST00056,Champions,9,3,3150.69,5,5,5,0.0,0.287,1,0.0,3,1,0,0,,Wellness,0
+CUST00690,Champions,4,3,3098.92,5,5,5,0.0,0.303,0,0.0,11,6,3,10,,Skin Care,0
+CUST02339,Champions,31,5,3093.07,4,5,5,0.2,0.21,2,0.5,8,4,2,0,Silver,Makeup,0
+CUST01172,Champions,27,3,3081.49,4,5,5,0.0,0.187,0,0.0,4,1,0,6,,Baby Care,0
+CUST02207,Champions,29,5,3048.95,4,5,5,0.2,0.242,1,0.0,2,1,0,9,,Hair Care,0
+CUST00466,Champions,25,5,3048.01,4,5,5,0.2,0.36,0,0.0,9,4,2,2,Gold,Makeup,0
+CUST02026,Champions,34,3,3035.74,4,5,5,0.0,0.267,0,0.0,2,0,1,3,,Hair Care,0
+CUST00453,Champions,17,4,3032.93,5,5,5,0.0,0.285,1,1.0,1,0,0,6,Silver,Skin Care,0
+CUST00396,Champions,10,5,3031.78,5,5,5,0.0,0.214,1,1.0,10,4,2,0,,Hair Care,0
+CUST02024,Champions,1,5,2985.73,5,5,5,0.0,0.186,0,0.0,17,8,3,6,Silver,Baby Care,0
+CUST00383,Champions,8,5,2977.28,5,5,5,0.2,0.214,1,1.0,14,7,1,1,Gold,Hair Care,0
+CUST02025,Champions,44,3,2973.5,4,5,5,0.0,0.217,0,0.0,3,0,1,1,,Makeup,0
+CUST01263,Champions,32,4,2970.8,4,5,5,0.25,0.307,1,0.0,5,0,1,24,Platinum,Skin Care,0
+CUST01904,Champions,39,3,2969.43,4,5,5,0.333,0.273,1,0.0,4,2,0,3,Silver,Makeup,0
+CUST00613,Champions,4,4,2969.31,5,5,5,0.0,0.435,2,0.0,14,6,0,7,Silver,Hair Care,0
+CUST00097,Champions,1,3,2946.09,5,5,5,0.0,0.41,0,0.0,0,0,0,0,,Baby Care,0
+CUST00521,Champions,42,6,2945.06,4,5,5,0.0,0.342,1,1.0,5,1,3,8,,Makeup,0
+CUST01841,Champions,14,4,2919.05,5,5,5,0.0,0.258,0,0.0,17,3,0,14,Silver,Wellness,0
+CUST00506,Champions,38,3,2912.1,4,5,5,0.0,0.24,0,0.0,0,0,1,15,Platinum,Makeup,0
+CUST01998,Champions,6,3,2894.07,5,5,5,0.0,0.13,1,1.0,13,3,0,0,Gold,Wellness,0
+CUST02119,Champions,44,3,2881.38,4,5,5,0.0,0.273,1,1.0,8,4,0,0,,Makeup,0
+CUST01986,Champions,5,3,2851.97,5,5,5,0.333,0.237,0,0.0,17,6,1,1,Gold,Skin Care,0
+CUST01738,Champions,39,4,2851.85,4,5,5,0.0,0.323,0,0.0,7,3,3,6,Silver,Makeup,0
+CUST00501,Champions,20,4,2834.75,5,5,5,0.0,0.182,1,1.0,4,2,0,5,Gold,Skin Care,0
+CUST00030,Champions,5,5,2819.98,5,5,5,0.0,0.362,2,1.0,11,2,0,3,Gold,Wellness,0
+CUST01117,Champions,42,4,2817.56,4,5,5,0.0,0.32,0,0.0,7,2,0,0,,Wellness,0
+CUST02218,Champions,26,3,2812.75,4,5,5,0.333,0.223,0,0.0,2,1,2,0,,Makeup,0
+CUST01786,Champions,23,5,2801.17,4,5,5,0.2,0.172,0,0.0,2,0,0,9,Gold,Skin Care,0
+CUST00908,Champions,27,2,2799.02,4,4,5,0.0,0.21,1,1.0,3,1,2,0,Gold,Makeup,0
+CUST01330,Champions,3,3,2794.39,5,5,5,0.0,0.233,0,0.0,6,2,0,2,,Skin Care,0
+CUST00255,Champions,22,4,2792.14,4,5,5,0.25,0.2,1,1.0,10,1,1,19,,Wellness,0
+CUST00762,Champions,46,2,2784.57,4,4,5,0.5,0.24,0,0.0,8,1,0,25,,Skin Care,0
+CUST00849,Champions,6,4,2776.86,5,5,5,0.0,0.295,0,0.0,9,5,2,14,Gold,Hair Care,0
+CUST01025,Champions,29,2,2765.56,4,4,5,0.0,0.195,1,1.0,20,6,5,6,Platinum,Wellness,0
+CUST00152,Champions,46,3,2730.26,4,5,5,0.0,0.367,3,1.0,19,4,3,7,Silver,Baby Care,0
+CUST00896,Champions,10,5,2728.69,5,5,5,0.0,0.318,1,0.0,3,1,1,12,,Makeup,0
+CUST00351,Champions,9,3,2713.22,5,5,5,0.333,0.287,1,1.0,4,2,0,1,Silver,Skin Care,0
+CUST00770,Champions,27,3,2711.16,4,5,5,0.0,0.2,1,1.0,12,4,1,0,Silver,Skin Care,0
+CUST02331,Champions,11,2,2708.4,5,5,5,0.0,0.225,0,0.0,7,3,0,0,Silver,Wellness,0
+CUST00727,Champions,8,4,2696.01,5,5,5,0.25,0.343,0,0.0,10,3,2,7,,Skin Care,1
+CUST02120,Champions,41,4,2688.43,4,5,5,0.0,0.228,0,0.0,1,1,0,1,,Hair Care,0
+CUST00708,Champions,45,4,2683.09,4,5,5,0.0,0.305,1,1.0,5,0,0,5,,Hair Care,0
+CUST01652,Champions,40,3,2663.46,4,5,5,0.667,0.217,1,1.0,2,0,0,13,,Wellness,0
+CUST02305,Champions,40,3,2660.79,4,5,5,0.0,0.323,0,0.0,12,1,0,1,,Makeup,0
+CUST01821,Champions,41,3,2654.29,4,5,5,0.0,0.19,0,0.0,2,0,0,25,Gold,Fragrance,1
+CUST01275,Champions,34,3,2647.93,4,5,5,0.0,0.267,0,0.0,14,3,2,0,,Skin Care,0
+CUST00447,Champions,36,6,2647.85,4,5,5,0.167,0.39,2,0.5,6,3,1,18,,Hair Care,0
+CUST02279,Champions,21,3,2624.92,4,5,5,0.0,0.063,0,0.0,0,0,0,10,,Skin Care,0
+CUST00911,Champions,30,4,2586.44,4,5,5,0.0,0.215,0,0.0,2,1,0,21,,Hair Care,0
+CUST01526,Champions,9,2,2585.39,5,4,5,0.5,0.265,2,1.0,7,1,2,2,Silver,Fragrance,0
+CUST00306,Champions,19,3,2579.16,5,5,5,0.0,0.19,1,0.0,2,0,2,0,,Skin Care,0
+CUST00698,Champions,14,3,2572.72,5,5,5,0.333,0.27,2,1.0,11,4,0,16,Gold,Hair Care,0
+CUST00671,Champions,2,3,2568.33,5,5,5,0.0,0.34,0,0.0,13,4,0,7,,Skin Care,0
+CUST00269,Champions,30,3,2563.93,4,5,5,0.0,0.33,0,0.0,11,3,1,10,,Makeup,0
+CUST01833,Champions,27,4,2563.66,4,5,5,0.0,0.242,0,0.0,1,0,3,7,Gold,Skin Care,0
+CUST01621,Champions,26,3,2561.91,4,5,5,0.0,0.147,1,0.0,10,2,3,3,Silver,Baby Care,0
+CUST01971,Champions,10,2,2559.4,5,4,5,0.5,0.285,1,1.0,12,3,1,6,,Hair Care,0
+CUST01809,Champions,45,2,2554.61,4,4,5,0.5,0.175,0,0.0,2,0,1,8,,Hair Care,0
+CUST00283,Champions,18,3,2546.58,5,5,5,0.0,0.323,1,1.0,8,1,0,6,Silver,Baby Care,0
+CUST01132,Champions,4,2,2542.97,5,4,5,0.0,0.17,0,0.0,17,9,2,0,,Skin Care,0
+CUST00513,Champions,27,4,2536.83,4,5,5,0.0,0.223,1,0.0,6,3,0,8,,Wellness,0
+CUST01723,Champions,16,3,2534.09,5,5,5,0.0,0.273,1,1.0,4,1,0,7,Silver,Makeup,0
+CUST02027,Champions,12,2,2518.34,5,4,5,0.0,0.255,0,0.0,7,4,1,0,,Fragrance,0
+CUST00323,Champions,5,2,2509.86,5,4,5,0.0,0.3,0,0.0,6,2,0,9,Gold,Hair Care,0
+CUST00348,Champions,1,3,2509.74,5,5,5,0.0,0.257,0,0.0,14,5,2,4,Silver,Wellness,0
+CUST00398,Champions,8,3,2505.73,5,5,5,0.0,0.237,1,1.0,11,2,0,0,Gold,Skin Care,0
+CUST01670,Champions,19,2,2472.29,5,4,5,0.0,0.26,1,0.0,15,4,0,5,,Baby Care,0
+CUST00512,Champions,16,4,2468.63,5,5,5,0.0,0.203,1,0.0,6,2,0,9,Silver,Makeup,1
+CUST01911,Champions,40,3,2463.55,4,5,5,0.0,0.17,1,1.0,4,0,0,9,Gold,Hair Care,0
+CUST00184,Champions,14,3,2456.91,5,5,5,0.0,0.287,0,0.0,6,1,0,6,Platinum,Wellness,1
+CUST01211,Champions,5,3,2452.85,5,5,5,0.333,0.407,2,0.0,8,2,1,2,Platinum,Skin Care,0
+CUST00593,Champions,29,4,2441.17,4,5,5,0.0,0.292,1,1.0,9,3,0,19,Platinum,Baby Care,0
+CUST00710,Champions,16,4,2426.17,5,5,5,0.0,0.275,0,0.0,8,2,0,0,Silver,Hair Care,0
+CUST00110,Champions,35,3,2424.8,4,5,5,0.0,0.233,2,0.5,4,1,0,8,,Skin Care,1
+CUST01885,Champions,6,3,2419.99,5,5,5,0.0,0.373,0,0.0,9,3,2,3,Silver,Hair Care,0
+CUST01292,Champions,41,2,2412.52,4,4,5,0.0,0.155,0,0.0,3,1,0,24,Silver,Hair Care,0
+CUST01620,Champions,4,4,2409.04,5,5,5,0.0,0.302,0,0.0,7,2,1,2,,Skin Care,0
+CUST01660,Champions,6,2,2406.57,5,4,5,0.0,0.23,0,0.0,10,4,3,0,,Skin Care,0
+CUST00391,Champions,1,2,2384.79,5,4,5,0.0,0.17,0,0.0,4,1,0,0,Silver,Baby Care,0
+CUST00430,Champions,22,3,2369.81,4,5,5,0.0,0.283,0,0.0,0,0,0,0,Silver,Skin Care,0
+CUST01663,Champions,22,3,2366.8,4,5,5,0.333,0.217,2,0.0,4,0,0,14,,Skin Care,0
+CUST01430,Champions,5,3,2362.84,5,5,5,0.333,0.267,3,0.333,11,4,0,3,Silver,Baby Care,0
+CUST01972,Champions,4,5,2355.5,5,5,5,0.2,0.282,0,0.0,15,1,0,0,,Makeup,0
+CUST00500,Champions,43,2,2352.5,4,4,5,0.0,0.225,0,0.0,10,5,1,12,,Fragrance,0
+CUST01371,Champions,8,2,2334.49,5,4,5,0.0,0.225,1,1.0,6,0,0,2,,Wellness,0
+CUST01180,Champions,23,2,2328.54,4,4,5,1.0,0.255,2,0.5,2,0,1,10,Gold,Skin Care,0
+CUST00342,Champions,1,2,2309.31,5,4,5,0.0,0.335,1,1.0,9,1,0,4,Gold,Makeup,0
+CUST00451,Champions,29,2,2306.23,4,4,5,0.0,0.17,0,0.0,3,1,0,4,Silver,Skin Care,0
+CUST00062,Champions,21,3,2295.98,4,5,5,0.0,0.247,0,0.0,9,3,1,0,Silver,Skin Care,0
+CUST01212,Champions,20,2,2285.58,4,4,5,0.0,0.435,0,0.0,0,0,1,0,,Baby Care,0
+CUST02044,Champions,0,2,2285.22,5,4,5,0.0,0.285,0,0.0,14,6,0,0,,Makeup,0
+CUST00258,Champions,42,3,2284.5,4,5,5,0.0,0.33,0,0.0,7,4,0,7,,Hair Care,0
+CUST00850,Champions,7,2,2278.03,5,4,5,0.5,0.355,1,1.0,5,1,0,4,Silver,Skin Care,1
+CUST00359,Champions,3,3,2276.09,5,5,5,0.0,0.243,0,0.0,0,0,0,0,,Baby Care,0
+CUST02109,Champions,21,2,2251.49,4,4,5,0.0,0.325,0,0.0,7,2,3,7,,Wellness,0
+CUST00996,Champions,8,5,2250.83,5,5,5,0.0,0.15,1,1.0,14,1,0,3,,Wellness,0
+CUST02009,Champions,31,2,2246.02,4,4,5,0.5,0.32,1,0.0,1,1,0,0,Gold,Skin Care,0
+CUST01820,Champions,6,3,2242.0,5,5,5,0.0,0.367,0,0.0,7,1,0,16,Silver,Hair Care,0
+CUST00956,Champions,31,2,2241.69,4,4,5,0.0,0.33,1,1.0,10,1,1,15,Gold,Hair Care,0
+CUST01436,Champions,20,2,2235.76,4,4,5,0.0,0.31,0,0.0,18,5,1,2,Silver,Hair Care,0
+CUST01244,Champions,34,2,2233.4,4,4,5,0.0,0.21,1,1.0,7,2,0,4,Gold,Hair Care,0
+CUST00393,Champions,12,2,2231.04,5,4,5,0.0,0.19,1,0.0,5,2,1,18,,Baby Care,0
+CUST00112,Champions,0,4,2225.98,5,5,5,0.0,0.3,0,0.0,4,1,0,0,,Hair Care,0
+CUST00688,Champions,13,4,2214.44,5,5,5,0.25,0.265,1,1.0,1,0,0,0,Silver,Baby Care,0
+CUST01993,Champions,23,4,2199.04,4,5,5,0.0,0.365,1,1.0,0,0,0,7,,Baby Care,0
+CUST01736,Champions,13,4,2197.62,5,5,5,0.25,0.325,2,1.0,8,2,1,13,Silver,Skin Care,0
+CUST01535,Champions,8,5,2197.52,5,5,5,0.2,0.422,0,0.0,9,2,4,6,Silver,Skin Care,0
+CUST00356,Champions,7,4,2192.57,5,5,5,0.0,0.215,0,0.0,10,4,1,7,,Baby Care,0
+CUST02363,Champions,20,2,2190.38,4,5,5,0.5,0.18,0,0.0,5,2,0,8,,Makeup,0
+CUST00651,Champions,34,2,2189.98,4,4,5,0.0,0.395,0,0.0,6,1,2,5,Silver,Wellness,0
+CUST01861,Champions,1,2,2185.49,5,4,5,0.0,0.33,0,0.0,4,1,2,20,,Skin Care,0
+CUST01427,Champions,5,4,2185.26,5,5,5,0.0,0.4,2,1.0,11,2,2,9,Gold,Fragrance,0
+CUST01611,Champions,28,4,2180.72,4,5,5,0.0,0.29,0,0.0,1,0,3,6,Gold,Hair Care,0
+CUST01813,Champions,22,3,2171.56,4,5,5,0.333,0.427,1,1.0,5,1,3,0,Gold,Hair Care,0
+CUST01877,Champions,45,2,2170.97,4,4,5,0.5,0.385,1,1.0,1,0,0,0,,Hair Care,0
+CUST01848,Champions,1,2,2164.85,5,4,5,0.0,0.285,0,0.0,10,5,0,1,,Skin Care,0
+CUST00819,Champions,28,4,2164.49,4,5,5,0.0,0.177,0,0.0,5,3,0,0,,Skin Care,0
+CUST01581,Champions,22,3,2148.76,4,5,5,0.333,0.26,1,1.0,6,3,0,5,,Wellness,0
+CUST01812,Champions,25,3,2134.42,4,5,5,0.0,0.21,0,0.0,16,4,0,0,Platinum,Skin Care,0
+CUST01346,Champions,38,3,2127.53,4,5,5,0.0,0.29,0,0.0,5,1,1,17,Silver,Wellness,0
+CUST00546,Champions,3,2,2127.37,5,4,5,0.0,0.305,0,0.0,12,4,1,0,Silver,Skin Care,0
+CUST01626,Champions,28,3,2085.26,4,5,5,0.0,0.313,0,0.0,6,1,0,1,Silver,Wellness,1
+CUST01905,Champions,2,3,2083.64,5,5,5,0.0,0.153,1,1.0,6,1,3,1,Gold,Baby Care,0
+CUST01729,Champions,8,2,2079.31,5,4,5,0.5,0.34,2,1.0,11,5,1,0,Silver,Makeup,0
+CUST01126,Champions,16,2,2073.54,5,4,5,0.0,0.305,0,0.0,11,6,1,0,,Hair Care,0
+CUST02362,Champions,20,2,2072.46,4,5,5,0.0,0.36,0,0.0,4,0,1,12,Platinum,Makeup,0
+CUST00053,Champions,25,3,2063.87,4,5,5,0.0,0.457,1,1.0,9,2,1,5,Silver,Baby Care,0
+CUST00332,Champions,24,2,2059.8,4,4,5,0.5,0.375,2,1.0,0,0,0,6,Silver,Skin Care,0
+CUST02105,Champions,15,4,2058.2,5,5,5,0.25,0.1,0,0.0,1,0,0,0,,Baby Care,0
+CUST01399,Champions,19,4,2045.41,5,5,5,0.25,0.305,1,1.0,10,1,1,6,Silver,Baby Care,0
+CUST01700,Champions,6,2,2044.9,5,4,5,0.0,0.365,0,0.0,14,6,2,22,,Skin Care,1
+CUST01497,Champions,35,4,2041.04,4,5,5,0.25,0.39,1,1.0,9,0,0,14,,Wellness,0
+CUST01631,Champions,2,3,2040.85,5,5,5,0.0,0.323,1,0.0,14,6,1,0,Gold,Hair Care,0
+CUST01472,Champions,0,4,2039.77,5,5,5,0.0,0.305,1,0.0,3,1,1,0,Silver,Skin Care,0
+CUST01252,Champions,38,2,2038.93,4,4,5,0.0,0.245,0,0.0,1,0,0,18,Gold,Makeup,1
+CUST00653,Champions,32,2,2037.83,4,4,5,0.0,0.235,0,0.0,19,2,0,11,,Fragrance,0
+CUST01703,Champions,7,2,2037.61,5,4,5,0.0,0.115,0,0.0,6,0,0,4,,Hair Care,0
+CUST00279,Champions,12,3,2035.77,5,5,5,0.0,0.323,0,0.0,9,2,2,0,,Skin Care,0
+CUST02172,Champions,17,3,2030.86,5,5,5,0.333,0.257,1,0.0,4,2,0,0,,Baby Care,0
+CUST00403,Champions,21,2,2029.32,4,4,5,0.0,0.12,0,0.0,15,6,1,0,,Hair Care,0
+CUST02108,Champions,9,3,2025.15,5,5,5,0.333,0.243,2,1.0,11,3,0,3,,Wellness,0
+CUST00155,Champions,2,3,2024.8,5,5,5,0.0,0.397,0,0.0,6,2,0,11,,Makeup,0
+CUST02151,Champions,39,2,2018.88,4,4,5,0.0,0.34,1,1.0,9,2,1,10,,Makeup,0
+CUST00495,Champions,45,2,2001.59,4,4,5,0.0,0.32,0,0.0,4,1,0,0,Silver,Baby Care,0
+CUST02357,Champions,30,3,1999.73,4,5,5,0.0,0.157,1,0.0,5,0,1,0,Gold,Skin Care,0
+CUST02377,Champions,32,2,1996.97,4,5,5,0.0,0.445,0,0.0,9,1,3,17,,Hair Care,0
+CUST00873,Champions,3,2,1994.21,5,4,5,0.0,0.09,0,0.0,2,1,0,13,,Skin Care,0
+CUST00148,Champions,4,3,1990.51,5,5,5,0.0,0.25,0,0.0,5,2,1,8,,Skin Care,0
+CUST00919,Champions,10,2,1976.34,5,4,5,0.0,0.23,1,1.0,13,5,0,5,,Hair Care,0
+CUST02002,Champions,27,2,1975.52,4,4,5,0.0,0.35,0,0.0,7,2,2,0,,Baby Care,0
+CUST02063,Champions,38,4,1973.49,4,5,5,0.25,0.28,1,1.0,7,1,1,19,,Skin Care,0
+CUST00905,Champions,30,2,1971.87,4,4,5,0.0,0.31,0,0.0,11,1,1,0,Gold,Fragrance,0
+CUST02213,Champions,43,3,1948.15,4,5,5,0.333,0.267,1,1.0,2,1,1,9,Silver,Makeup,1
+CUST01300,Champions,46,4,1939.2,4,5,5,0.0,0.367,1,0.0,10,3,0,6,,Skin Care,0
+CUST00665,Champions,35,3,1936.8,4,5,5,0.333,0.237,1,1.0,3,1,0,3,,Skin Care,0
+CUST00953,Champions,9,3,1925.94,5,5,5,0.333,0.39,0,0.0,5,3,2,0,Silver,Wellness,0
+CUST00418,Champions,5,2,1919.75,5,4,5,0.0,0.14,1,1.0,8,2,2,0,,Fragrance,0
+CUST00894,Champions,25,2,1903.85,4,4,5,0.0,0.31,1,0.0,2,1,0,9,,Hair Care,1
+CUST01146,Champions,23,2,1903.53,4,4,5,0.0,0.345,0,0.0,12,3,0,6,,Hair Care,0
+CUST00340,Champions,46,3,1900.4,4,5,5,0.333,0.237,0,0.0,8,2,1,10,Gold,Skin Care,0
+CUST00846,Champions,41,3,1899.26,4,5,4,0.333,0.12,1,1.0,15,8,0,0,,Wellness,0
+CUST00337,Champions,7,2,1887.73,5,4,4,0.0,0.385,1,0.0,2,1,0,9,,Makeup,1
+CUST00469,Champions,19,3,1886.95,5,5,4,0.0,0.453,0,0.0,8,1,0,5,,Makeup,0
+CUST02086,Champions,40,2,1886.35,4,4,4,0.0,0.275,0,0.0,8,3,3,1,Silver,Hair Care,0
+CUST00809,Champions,22,3,1886.26,4,5,4,0.333,0.313,1,1.0,12,3,4,1,,Hair Care,0
+CUST01716,Champions,31,2,1884.28,4,4,4,0.5,0.3,1,0.0,1,0,0,6,Gold,Wellness,0
+CUST00033,Champions,12,3,1877.69,5,5,4,0.333,0.403,1,1.0,7,2,0,7,Gold,Fragrance,0
+CUST01331,Champions,14,3,1877.49,5,5,4,0.0,0.227,1,0.0,10,1,1,0,,Hair Care,0
+CUST02284,Champions,35,3,1867.55,4,5,4,0.333,0.303,1,1.0,11,2,2,6,Platinum,Baby Care,1
+CUST02371,Champions,44,3,1863.01,4,5,4,0.0,0.36,1,1.0,4,1,0,12,Silver,Fragrance,0
+CUST01615,Champions,1,3,1862.39,5,5,4,0.0,0.263,1,1.0,3,1,0,3,,Hair Care,0
+CUST00280,Champions,10,2,1858.49,5,4,4,0.0,0.2,0,0.0,6,1,0,4,,Wellness,0
+CUST01166,Champions,41,2,1845.94,4,4,4,0.0,0.175,1,1.0,2,0,0,0,Gold,Skin Care,1
+CUST01794,Champions,26,2,1843.9,4,4,4,0.0,0.44,0,0.0,8,1,1,0,Silver,Makeup,0
+CUST01705,Champions,29,3,1829.77,4,5,4,0.0,0.277,1,1.0,21,2,2,0,Gold,Skin Care,0
+CUST02078,Champions,29,4,1815.21,4,5,4,0.0,0.338,0,0.0,3,1,2,12,Gold,Makeup,0
+CUST00880,Champions,16,3,1801.75,5,5,4,0.0,0.253,0,0.0,11,4,0,21,,Fragrance,0
+CUST02359,Champions,28,2,1800.68,4,5,4,0.0,0.215,0,0.0,17,6,0,2,Gold,Baby Care,0
+CUST01297,Champions,2,4,1798.57,5,5,4,0.0,0.27,1,1.0,6,2,0,4,Silver,Baby Care,0
+CUST00362,Champions,23,3,1795.3,4,5,4,0.0,0.277,0,0.0,12,2,0,7,Gold,Baby Care,0
+CUST00005,Champions,38,3,1781.9,4,5,4,0.0,0.48,0,0.0,18,4,1,9,Gold,Hair Care,0
+CUST01479,Champions,42,4,1777.74,4,5,4,0.0,0.427,0,0.0,0,0,1,9,,Skin Care,0
+CUST01108,Champions,40,2,1775.94,4,4,4,0.0,0.295,0,0.0,2,0,0,0,,Skin Care,0
+CUST02244,Champions,5,3,1772.31,5,5,4,0.0,0.247,0,0.0,5,1,1,0,Silver,Wellness,0
+CUST02386,Champions,0,2,1758.17,5,5,4,0.0,0.145,0,0.0,7,3,1,0,,Skin Care,0
+CUST01385,Champions,0,3,1753.84,5,5,4,0.333,0.367,1,1.0,10,5,4,4,,Skin Care,0
+CUST01955,Champions,25,4,1750.78,4,5,4,0.0,0.365,1,1.0,11,1,4,2,Gold,Skin Care,0
+CUST01790,Champions,40,3,1750.7,4,5,4,0.0,0.357,0,0.0,1,0,0,12,,Hair Care,1
+CUST02030,Champions,7,3,1750.15,5,5,4,0.0,0.333,0,0.0,18,1,2,0,Gold,Baby Care,0
+CUST02079,Champions,19,4,1749.94,5,5,4,0.25,0.365,1,1.0,1,0,0,6,,Baby Care,0
+CUST01488,Champions,33,3,1749.42,4,5,4,0.333,0.297,1,1.0,14,3,2,3,Gold,Wellness,1
+CUST01464,Champions,42,2,1743.4,4,4,4,0.0,0.25,0,0.0,13,6,3,7,Gold,Skin Care,0
+CUST00086,Champions,21,4,1741.15,4,5,4,0.0,0.268,1,1.0,7,2,2,0,Silver,Hair Care,0
+CUST00161,Champions,20,3,1738.05,5,5,4,0.0,0.293,0,0.0,7,4,1,0,Silver,Hair Care,0
+CUST00036,Champions,27,4,1737.33,4,5,4,0.25,0.365,1,0.0,0,0,0,14,Silver,Makeup,1
+CUST01187,Champions,26,3,1729.96,4,5,4,0.0,0.397,1,1.0,3,0,0,13,Silver,Hair Care,0
+CUST00863,Champions,25,2,1710.22,4,4,4,0.0,0.26,0,0.0,6,3,0,4,,Skin Care,0
+CUST00926,Champions,1,3,1704.96,5,5,4,0.0,0.21,1,1.0,5,1,0,2,Platinum,Skin Care,0
+CUST01383,Champions,13,3,1697.28,5,5,4,0.0,0.203,1,1.0,14,1,0,3,Silver,Wellness,0
+CUST00901,Champions,35,3,1694.62,4,5,4,0.0,0.257,2,0.0,9,4,0,11,,Baby Care,0
+CUST02175,Champions,31,3,1684.69,4,5,4,0.0,0.13,0,0.0,6,2,1,6,Gold,Makeup,0
+CUST01706,Champions,6,3,1683.91,5,5,4,0.0,0.293,1,1.0,6,1,0,0,Silver,Hair Care,0
+CUST01724,Champions,39,2,1680.71,4,4,4,0.0,0.31,0,0.0,12,5,0,14,,Skin Care,1
+CUST01140,Champions,22,3,1680.0,4,5,4,0.0,0.32,1,0.0,3,1,0,6,Silver,Hair Care,0
+CUST01982,Champions,36,2,1678.1,4,4,4,0.0,0.235,1,1.0,5,0,0,11,Silver,Wellness,0
+CUST00567,Champions,3,2,1674.78,5,4,4,0.0,0.28,0,0.0,9,1,0,0,,Hair Care,0
+CUST01638,Champions,31,2,1665.11,4,4,4,0.0,0.26,0,0.0,9,0,1,22,,Makeup,0
+CUST00642,Champions,18,3,1654.45,5,5,4,0.0,0.407,0,0.0,4,2,0,12,Silver,Fragrance,0
+CUST00474,Champions,22,3,1652.35,4,5,4,0.333,0.243,0,0.0,5,2,0,1,,Hair Care,0
+CUST00836,Champions,9,2,1640.21,5,4,4,0.0,0.29,0,0.0,7,3,0,0,,Makeup,0
+CUST02036,Champions,38,2,1639.42,4,4,4,0.0,0.275,0,0.0,6,2,0,5,,Hair Care,0
+CUST00061,Champions,14,3,1632.4,5,5,4,0.0,0.407,1,1.0,4,2,1,15,,Skin Care,0
+CUST02159,Champions,9,3,1632.0,5,5,4,0.0,0.467,0,0.0,19,4,0,10,,Fragrance,0
+CUST01050,Champions,5,2,1629.56,5,4,4,0.0,0.095,0,0.0,8,1,0,0,Silver,Skin Care,0
+CUST02068,Champions,7,2,1629.56,5,4,4,0.0,0.28,0,0.0,11,4,4,0,Gold,Makeup,0
+CUST00263,Champions,25,3,1618.39,4,5,4,0.667,0.373,2,0.0,15,5,2,11,Platinum,Wellness,0
+CUST00502,Champions,17,2,1615.24,5,4,4,0.0,0.475,0,0.0,13,2,0,0,,Hair Care,0
+CUST01312,Champions,14,2,1611.51,5,4,4,0.0,0.275,0,0.0,5,3,0,0,Silver,Hair Care,0
+CUST01184,Champions,30,3,1606.64,4,5,4,0.0,0.213,0,0.0,5,2,1,25,,Skin Care,0
+CUST02083,Champions,28,2,1606.4,4,4,4,0.0,0.315,0,0.0,4,2,0,19,,Skin Care,0
+CUST00889,Champions,44,2,1597.41,4,4,4,0.0,0.42,0,0.0,2,0,0,11,,Baby Care,1
+CUST02338,Champions,31,2,1594.45,4,5,4,0.0,0.375,1,1.0,16,7,2,0,Gold,Wellness,0
+CUST00179,Champions,38,3,1585.62,4,5,4,0.0,0.443,2,0.5,11,1,2,21,Silver,Baby Care,0
+CUST02322,Champions,38,2,1583.24,4,5,4,0.0,0.35,0,0.0,6,2,2,0,Silver,Skin Care,0
+CUST01677,Champions,17,3,1571.06,5,5,4,0.0,0.25,0,0.0,3,1,0,6,Gold,Makeup,0
+CUST01594,Champions,43,2,1570.28,4,4,4,0.0,0.28,0,0.0,2,0,0,0,Gold,Makeup,0
+CUST00759,Champions,38,2,1562.24,4,4,4,0.0,0.26,0,0.0,4,1,0,21,Gold,Skin Care,1
+CUST00947,Champions,41,3,1553.36,4,5,4,0.0,0.187,0,0.0,0,0,0,19,,Baby Care,0
+CUST02264,Champions,45,2,1550.17,4,4,4,0.5,0.205,1,1.0,3,2,0,9,Gold,Skin Care,0
+CUST00205,Champions,30,3,1548.05,4,5,4,0.0,0.25,0,0.0,13,4,0,0,,Skin Care,0
+CUST01226,Champions,37,3,1546.94,4,5,4,0.667,0.333,1,1.0,6,2,0,14,Silver,Makeup,1
+CUST00515,Champions,6,2,1540.13,5,4,4,0.0,0.3,0,0.0,2,0,0,2,,Fragrance,0
+CUST01980,Champions,1,2,1535.81,5,4,4,0.0,0.24,0,0.0,10,2,2,3,,Skin Care,0
+CUST00641,Champions,35,3,1518.18,4,5,4,0.0,0.303,0,0.0,5,2,1,0,,Skin Care,0
+CUST00268,Champions,9,2,1517.09,5,4,4,0.0,0.415,1,0.0,6,1,1,8,,Skin Care,0
+CUST00454,Champions,13,3,1507.78,5,5,4,0.0,0.173,2,0.0,17,3,1,0,Platinum,Skin Care,0
+CUST02202,Champions,2,3,1483.73,5,5,4,0.0,0.26,0,0.0,2,0,1,0,,Baby Care,0
+CUST00768,Champions,21,2,1483.56,4,4,4,0.0,0.175,1,1.0,3,1,0,7,,Hair Care,0
+CUST01897,Champions,28,2,1482.82,4,4,4,0.0,0.17,0,0.0,7,3,0,0,,Skin Care,0
+CUST00837,Champions,15,2,1476.76,5,4,4,0.0,0.345,0,0.0,7,1,1,8,,Baby Care,0
+CUST01764,Champions,45,3,1471.84,4,5,4,0.0,0.337,1,1.0,5,1,0,3,,Hair Care,1
+CUST00785,Champions,11,3,1464.91,5,5,4,0.0,0.403,0,0.0,5,1,0,15,,Wellness,0
+CUST01075,Champions,26,2,1464.29,4,4,4,1.0,0.065,2,0.5,1,0,0,0,,Skin Care,1
+CUST01883,Champions,5,2,1461.71,5,4,4,0.5,0.3,1,1.0,2,1,0,0,,Skin Care,0
+CUST01313,Champions,4,2,1457.68,5,4,4,0.0,0.23,0,0.0,6,1,0,0,,Makeup,0
+CUST01741,Champions,29,3,1450.22,4,5,4,0.0,0.393,0,0.0,2,0,0,0,,Wellness,0
+CUST00906,Champions,38,2,1449.41,4,4,4,0.0,0.395,0,0.0,3,0,0,12,,Skin Care,1
+CUST00716,Champions,6,3,1449.24,5,5,4,0.0,0.29,1,1.0,14,2,2,0,Gold,Skin Care,0
+CUST00511,Champions,5,2,1447.75,5,4,4,0.0,0.205,1,1.0,18,1,0,5,Silver,Fragrance,0
+CUST01707,Champions,2,2,1446.76,5,4,4,0.0,0.355,0,0.0,5,0,0,0,Gold,Skin Care,0
+CUST01672,Champions,29,2,1440.35,4,4,4,0.0,0.215,0,0.0,7,2,0,0,Silver,Makeup,1
+CUST01434,Champions,5,4,1436.17,5,5,4,0.25,0.453,1,1.0,6,3,0,4,,Skin Care,0
+CUST01903,Champions,20,2,1434.04,4,4,4,0.0,0.235,0,0.0,8,2,0,0,,Skin Care,0
+CUST00595,Champions,20,3,1431.75,4,5,4,0.0,0.363,0,0.0,9,3,0,6,Silver,Wellness,0
+CUST02096,Champions,5,2,1424.87,5,4,4,0.0,0.265,0,0.0,9,2,0,0,,Skin Care,1
+CUST00271,Champions,32,2,1421.17,4,4,4,0.0,0.19,0,0.0,1,0,0,0,,Wellness,0
+CUST02346,Champions,16,3,1415.13,5,5,4,0.0,0.333,2,1.0,6,3,0,0,,Skin Care,0
+CUST00764,Champions,23,2,1414.13,4,4,4,0.0,0.145,0,0.0,8,3,0,1,Silver,Skin Care,0
+CUST01192,Champions,24,3,1408.4,4,5,4,0.0,0.14,0,0.0,11,2,0,14,,Baby Care,0
+CUST00386,Champions,0,2,1407.41,5,4,4,0.0,0.29,0,0.0,13,6,2,1,,Makeup,0
+CUST00667,Champions,25,2,1406.34,4,4,4,0.5,0.22,0,0.0,7,4,0,9,,Skin Care,0
+CUST01265,Champions,15,2,1398.17,5,4,4,0.0,0.42,0,0.0,12,2,0,10,Silver,Hair Care,0
+CUST00608,Champions,27,2,1397.1,4,4,4,0.0,0.36,1,1.0,7,1,0,5,Gold,Makeup,0
+CUST00320,Champions,25,3,1395.26,4,5,4,0.0,0.297,0,0.0,10,5,1,19,,Skin Care,0
+CUST01227,Champions,43,3,1385.66,4,5,4,0.333,0.317,1,1.0,8,2,0,6,Silver,Wellness,1
+CUST00029,Champions,18,3,1382.04,5,5,4,0.0,0.2,0,0.0,1,0,0,0,,Skin Care,0
+CUST01839,Champions,0,3,1378.5,5,5,4,0.0,0.377,0,0.0,15,5,3,0,Platinum,Wellness,0
+CUST02325,Champions,14,3,1378.42,5,5,4,0.0,0.403,0,0.0,12,2,0,0,Silver,Baby Care,0
+CUST00977,Champions,5,2,1375.45,5,4,4,0.0,0.255,0,0.0,9,1,2,8,,Hair Care,0
+CUST02110,Champions,26,2,1374.82,4,4,4,0.0,0.205,0,0.0,1,0,0,13,Gold,Hair Care,0
+CUST00458,Champions,4,2,1371.81,5,4,4,0.0,0.4,0,0.0,4,1,0,15,Gold,Makeup,0
+CUST00410,Champions,1,2,1365.22,5,4,4,0.0,0.22,1,0.0,16,6,0,0,Gold,Skin Care,0
+CUST01655,Champions,13,2,1358.99,5,4,4,0.0,0.15,0,0.0,2,1,0,7,,Baby Care,1
+CUST01940,Champions,8,2,1355.74,5,4,4,0.0,0.175,0,0.0,12,1,1,14,,Baby Care,0
+CUST02352,Champions,8,2,1349.29,5,5,4,0.0,0.22,0,0.0,3,2,0,15,,Baby Care,0
+CUST00376,Champions,45,2,1345.22,4,4,4,0.0,0.12,0,0.0,5,1,0,12,,Skin Care,1
+CUST00916,Champions,20,2,1344.17,4,4,4,0.0,0.245,1,0.0,9,4,1,0,,Hair Care,0
+CUST01190,Champions,27,3,1339.05,4,5,4,0.0,0.34,0,0.0,3,1,0,0,,Hair Care,0
+CUST02373,Champions,7,2,1336.68,5,5,4,0.0,0.385,1,1.0,2,1,0,0,Gold,Wellness,0
+CUST01602,Champions,22,3,1334.57,4,5,4,0.0,0.407,0,0.0,8,4,1,7,Gold,Makeup,0
+CUST01035,Champions,5,4,1334.0,5,5,4,0.0,0.427,0,0.0,5,0,1,0,,Baby Care,0
+CUST02060,Champions,23,2,1331.01,4,4,4,0.5,0.235,2,0.5,4,2,0,6,,Makeup,1
+CUST01635,Champions,42,2,1322.05,4,4,4,0.5,0.225,1,1.0,10,1,2,5,Silver,Makeup,0
+CUST01708,Champions,5,3,1319.75,5,5,4,0.0,0.373,0,0.0,7,1,0,0,,Fragrance,0
+CUST01394,Champions,16,2,1313.81,5,4,4,0.0,0.365,0,0.0,15,5,1,6,,Skin Care,0
+CUST00055,Champions,3,3,1308.35,5,5,4,0.0,0.247,0,0.0,6,2,2,0,,Makeup,0
+CUST01938,Champions,45,3,1299.72,4,5,4,0.333,0.25,0,0.0,4,1,0,0,,Skin Care,0
+CUST00075,Champions,3,3,1287.45,5,5,4,0.0,0.297,0,0.0,10,2,0,13,,Fragrance,0
+CUST01185,Champions,23,2,1286.63,4,4,4,0.0,0.185,0,0.0,1,0,2,17,Silver,Skin Care,0
+CUST01563,Champions,20,2,1279.74,4,4,4,0.5,0.07,1,1.0,0,0,0,0,,Skin Care,1
+CUST00301,Champions,9,2,1279.6,5,4,4,0.0,0.205,1,1.0,7,1,0,13,Gold,Hair Care,0
+CUST02370,Champions,21,2,1278.67,4,5,4,0.0,0.31,0,0.0,4,2,0,0,,Hair Care,0
+CUST01873,Champions,9,2,1277.58,5,4,4,0.0,0.255,0,0.0,5,2,1,0,,Baby Care,0
+CUST00380,Champions,39,3,1274.45,4,5,4,0.0,0.427,0,0.0,8,4,0,0,Silver,Wellness,0
+CUST01012,Champions,30,2,1273.46,4,4,4,0.0,0.17,1,1.0,7,2,0,8,,Baby Care,0
+CUST00784,Champions,45,2,1269.12,4,4,4,0.0,0.355,0,0.0,11,4,1,0,,Makeup,1
+CUST01859,Champions,15,2,1262.4,5,4,4,0.0,0.225,0,0.0,12,2,5,0,Platinum,Baby Care,0
+CUST02088,Champions,41,2,1254.96,4,4,4,0.0,0.235,1,1.0,1,0,0,11,,Hair Care,1
+CUST01155,Champions,1,2,1251.41,5,4,4,1.0,0.41,2,1.0,12,4,0,5,Gold,Wellness,0
+CUST01907,Champions,32,2,1249.44,4,4,4,0.0,0.155,0,0.0,3,1,1,24,Silver,Hair Care,0
+CUST00735,Champions,12,2,1244.28,5,4,4,0.0,0.42,0,0.0,1,0,0,0,,Skin Care,0
+CUST02167,Champions,43,2,1243.12,4,4,4,0.0,0.355,0,0.0,6,3,0,24,,Wellness,1
+CUST01720,Champions,13,3,1236.77,5,5,4,0.0,0.463,1,0.0,9,3,4,3,,Skin Care,0
+CUST01509,Champions,6,3,1236.7,5,5,4,0.333,0.37,1,1.0,17,8,0,0,,Wellness,0
+CUST01728,Champions,10,2,1236.25,5,4,4,0.0,0.155,0,0.0,5,1,1,0,Platinum,Baby Care,0
+CUST00969,Champions,31,2,1233.07,4,4,4,0.0,0.295,0,0.0,14,1,4,16,Gold,Skin Care,0
+CUST01390,Champions,9,2,1232.27,5,4,4,0.0,0.12,0,0.0,11,5,1,6,,Skin Care,0
+CUST01827,Champions,5,2,1217.56,5,4,4,0.0,0.215,0,0.0,8,3,0,0,Silver,Skin Care,0
+CUST00626,Champions,9,2,1214.38,5,4,4,0.0,0.23,1,0.0,12,5,0,0,Platinum,Hair Care,0
+CUST00891,Champions,13,2,1207.62,5,4,4,0.0,0.38,0,0.0,0,0,0,1,,Makeup,0
+CUST02093,Champions,11,2,1202.49,5,4,4,0.0,0.335,0,0.0,8,1,0,0,Gold,Makeup,0
+CUST00885,Champions,31,2,1199.0,4,4,4,0.5,0.32,0,0.0,10,2,1,21,Platinum,Baby Care,1
+CUST02310,Champions,25,2,1181.73,4,5,4,0.0,0.26,1,0.0,8,2,2,1,,Fragrance,0
+CUST00241,Discount-Sensitive,6,2,2710.93,5,3,5,0.0,0.37,0,0.0,12,1,1,0,,Fragrance,0
+CUST00122,Discount-Sensitive,106,2,2048.93,2,3,5,0.0,0.36,0,0.0,10,1,4,30,Gold,Hair Care,1
+CUST01321,Discount-Sensitive,99,5,1878.1,2,5,4,0.0,0.36,0,0.0,12,1,2,17,,Hair Care,0
+CUST01650,Discount-Sensitive,102,1,1797.67,2,3,4,0.0,0.41,0,0.0,9,2,3,21,Silver,Makeup,0
+CUST00125,Discount-Sensitive,8,2,1698.4,5,3,4,0.0,0.395,0,0.0,0,0,1,0,,Hair Care,0
+CUST00924,Discount-Sensitive,44,1,1642.68,4,2,4,0.0,0.41,0,0.0,1,0,1,17,,Makeup,0
+CUST00445,Discount-Sensitive,26,1,1594.8,4,2,4,0.0,0.43,0,0.0,4,1,1,5,Silver,Skin Care,0
+CUST00089,Discount-Sensitive,165,1,1513.5,1,1,4,0.0,0.4,0,0.0,12,1,3,31,,Hair Care,1
+CUST00464,Discount-Sensitive,106,3,1513.01,2,5,4,0.0,0.357,0,0.0,6,1,1,20,Platinum,Skin Care,1
+CUST01279,Discount-Sensitive,101,1,1494.42,2,2,4,1.0,0.35,0,0.0,3,1,1,31,Silver,Makeup,1
+CUST01981,Discount-Sensitive,84,1,1480.4,3,3,4,0.0,0.48,0,0.0,13,6,2,12,,Baby Care,0
+CUST01793,Discount-Sensitive,48,1,1476.12,3,3,4,0.0,0.41,1,0.0,3,0,1,15,,Baby Care,1
+CUST02158,Discount-Sensitive,101,3,1429.2,2,5,4,0.0,0.38,0,0.0,3,1,2,0,Silver,Skin Care,1
+CUST00847,Discount-Sensitive,4,1,1420.5,5,2,4,0.0,0.5,0,0.0,12,1,5,4,,Skin Care,0
+CUST01992,Discount-Sensitive,50,1,1412.07,3,3,4,0.0,0.38,0,0.0,7,1,1,16,,Makeup,0
+CUST00172,Discount-Sensitive,8,1,1366.0,5,1,4,0.0,0.39,1,0.0,5,1,2,0,Silver,Fragrance,0
+CUST02216,Discount-Sensitive,90,1,1336.58,2,3,4,0.0,0.38,1,1.0,4,1,1,16,Silver,Hair Care,1
+CUST00729,Discount-Sensitive,140,1,1324.83,2,2,4,0.0,0.38,0,0.0,1,0,1,42,,Hair Care,1
+CUST00465,Discount-Sensitive,177,1,1298.74,1,2,4,0.0,0.37,0,0.0,3,1,1,34,,Skin Care,1
+CUST00673,Discount-Sensitive,118,1,1297.2,2,2,4,0.0,0.36,0,0.0,1,0,1,28,Silver,Baby Care,1
+CUST02211,Discount-Sensitive,5,1,1286.02,5,3,4,0.0,0.44,0,0.0,6,1,2,0,Gold,Skin Care,0
+CUST01927,Discount-Sensitive,163,1,1254.25,1,3,4,0.0,0.37,0,0.0,1,0,1,25,Platinum,Skin Care,1
+CUST00245,Discount-Sensitive,73,2,1245.78,3,3,4,0.0,0.36,0,0.0,6,3,4,16,Platinum,Hair Care,0
+CUST02280,Discount-Sensitive,145,1,1244.85,2,3,4,0.0,0.43,0,0.0,8,4,1,32,,Wellness,1
+CUST00910,Discount-Sensitive,127,1,1239.32,2,2,4,0.0,0.39,0,0.0,3,0,1,22,,Fragrance,1
+CUST00888,Discount-Sensitive,108,1,1200.57,2,2,4,0.0,0.36,0,0.0,0,0,1,23,,Baby Care,1
+CUST01544,Discount-Sensitive,113,2,1196.51,2,4,4,0.0,0.37,0,0.0,11,2,2,29,,Makeup,0
+CUST01169,Discount-Sensitive,54,1,1183.74,3,2,4,1.0,0.36,1,1.0,13,6,5,5,Gold,Wellness,0
+CUST00685,Discount-Sensitive,2,1,1158.09,5,2,3,0.0,0.44,0,0.0,3,2,1,0,,Skin Care,0
+CUST02319,Discount-Sensitive,36,1,1156.63,4,3,3,0.0,0.4,0,0.0,6,1,1,21,Silver,Hair Care,0
+CUST00743,Discount-Sensitive,1,1,1124.66,5,2,3,0.0,0.4,0,0.0,3,1,2,18,Silver,Makeup,0
+CUST02099,Discount-Sensitive,107,1,1106.31,2,3,3,0.0,0.47,0,0.0,2,1,1,25,Silver,Hair Care,1
+CUST01194,Discount-Sensitive,85,2,1089.0,2,4,3,0.5,0.365,1,1.0,2,0,1,34,,Hair Care,1
+CUST00632,Discount-Sensitive,61,1,1078.63,3,2,3,0.0,0.45,0,0.0,11,1,1,0,Gold,Baby Care,1
+CUST01689,Discount-Sensitive,62,1,1029.49,3,3,3,0.0,0.39,0,0.0,6,3,1,7,Silver,Skin Care,1
+CUST01216,Discount-Sensitive,107,1,1022.33,2,2,3,0.0,0.35,0,0.0,10,1,2,24,Silver,Skin Care,1
+CUST00635,Discount-Sensitive,134,1,1016.46,2,2,3,0.0,0.35,0,0.0,1,0,1,13,Gold,Wellness,1
+CUST00309,Discount-Sensitive,8,1,1014.02,5,1,3,0.0,0.35,0,0.0,13,2,1,12,,Baby Care,1
+CUST00150,Discount-Sensitive,45,2,1008.65,4,3,3,0.0,0.375,0,0.0,6,1,2,7,,Fragrance,0
+CUST02074,Discount-Sensitive,36,1,1003.93,4,3,3,0.0,0.46,0,0.0,7,1,1,0,Silver,Hair Care,0
+CUST01776,Discount-Sensitive,79,1,962.07,3,3,3,0.0,0.4,0,0.0,4,1,2,12,,Hair Care,1
+CUST00482,Discount-Sensitive,32,1,961.86,4,2,3,0.0,0.39,0,0.0,15,3,1,19,Silver,Skin Care,0
+CUST00509,Discount-Sensitive,21,1,954.21,4,2,3,0.0,0.36,0,0.0,9,1,1,4,,Makeup,0
+CUST00247,Discount-Sensitive,57,2,937.32,3,3,3,0.0,0.5,0,0.0,5,1,2,14,,Hair Care,1
+CUST01997,Discount-Sensitive,23,1,914.23,4,3,3,0.0,0.38,0,0.0,9,4,2,4,Silver,Skin Care,0
+CUST00138,Discount-Sensitive,61,1,905.11,3,1,3,0.0,0.46,0,0.0,5,0,1,24,,Makeup,0
+CUST01664,Discount-Sensitive,75,1,888.92,3,3,3,0.0,0.46,0,0.0,20,4,1,4,,Baby Care,1
+CUST01428,Discount-Sensitive,51,1,888.61,3,2,3,1.0,0.41,1,1.0,15,6,1,13,,Baby Care,0
+CUST00659,Discount-Sensitive,16,1,883.27,5,2,3,0.0,0.37,0,0.0,21,5,4,0,Platinum,Skin Care,0
+CUST02018,Discount-Sensitive,46,1,873.21,4,3,3,0.0,0.36,1,1.0,17,1,1,13,,Skin Care,1
+CUST02091,Discount-Sensitive,19,1,872.98,5,3,3,0.0,0.43,0,0.0,10,2,1,4,,Hair Care,0
+CUST00749,Discount-Sensitive,11,1,872.34,5,2,3,0.0,0.41,0,0.0,13,6,3,11,,Hair Care,0
+CUST00591,Discount-Sensitive,69,1,865.39,3,2,3,0.0,0.41,0,0.0,2,0,4,11,,Skin Care,1
+CUST00868,Discount-Sensitive,20,1,832.57,4,2,3,0.0,0.4,0,0.0,14,4,1,0,Silver,Wellness,0
+CUST00206,Discount-Sensitive,118,2,831.29,2,3,3,0.0,0.375,0,0.0,7,1,2,38,Gold,Makeup,1
+CUST02190,Discount-Sensitive,101,2,818.83,2,4,3,0.0,0.445,0,0.0,2,1,1,17,,Baby Care,0
+CUST00843,Discount-Sensitive,45,1,803.69,4,2,3,1.0,0.4,1,1.0,1,0,2,3,,Skin Care,1
+CUST01730,Discount-Sensitive,120,2,788.7,2,4,3,0.0,0.54,0,0.0,7,2,3,15,Gold,Makeup,1
+CUST00920,Discount-Sensitive,66,1,761.95,3,2,3,1.0,0.37,1,1.0,12,2,3,12,,Hair Care,1
+CUST01694,Discount-Sensitive,38,1,759.46,4,3,3,0.0,0.43,0,0.0,10,2,2,2,,Skin Care,1
+CUST00224,Discount-Sensitive,89,1,747.2,2,1,3,0.0,0.4,0,0.0,1,0,1,13,,Hair Care,0
+CUST02157,Discount-Sensitive,48,1,736.31,3,3,3,0.0,0.35,0,0.0,8,1,1,12,Gold,Skin Care,1
+CUST00392,Discount-Sensitive,133,1,716.98,2,1,3,0.0,0.39,0,0.0,4,1,1,34,Silver,Hair Care,1
+CUST01834,Discount-Sensitive,2,1,715.74,5,3,3,0.0,0.39,0,0.0,5,1,2,0,Gold,Makeup,0
+CUST01153,Discount-Sensitive,33,1,714.43,4,2,3,1.0,0.4,1,1.0,7,4,1,2,Gold,Baby Care,1
+CUST00676,Discount-Sensitive,6,1,714.17,5,2,3,0.0,0.4,1,0.0,9,3,2,0,,Hair Care,0
+CUST01715,Discount-Sensitive,121,1,703.76,2,3,3,0.0,0.7,0,0.0,4,1,1,35,Platinum,Hair Care,1
+CUST01188,Discount-Sensitive,92,2,688.52,2,4,2,0.5,0.57,1,1.0,14,3,3,8,Gold,Skin Care,1
+CUST00448,Discount-Sensitive,136,1,678.51,2,2,2,0.0,0.39,0,0.0,11,4,3,18,,Makeup,1
+CUST02066,Discount-Sensitive,48,1,656.93,3,3,2,0.0,0.39,1,1.0,9,1,2,5,,Hair Care,0
+CUST00944,Discount-Sensitive,74,1,630.93,3,2,2,1.0,0.42,1,1.0,1,0,1,15,Gold,Skin Care,1
+CUST02045,Discount-Sensitive,92,1,626.4,2,3,2,0.0,0.48,0,0.0,5,2,3,31,,Hair Care,1
+CUST01032,Discount-Sensitive,11,1,624.38,5,2,2,0.0,0.41,0,0.0,5,2,2,6,Silver,Fragrance,0
+CUST01505,Discount-Sensitive,64,1,608.83,3,3,2,0.0,0.4,0,0.0,2,1,2,1,,Skin Care,0
+CUST00545,Discount-Sensitive,1,1,603.57,5,2,2,0.0,0.35,1,1.0,9,5,2,0,Silver,Fragrance,0
+CUST01825,Discount-Sensitive,16,1,561.93,5,3,2,0.0,0.35,1,0.0,14,4,1,0,Platinum,Fragrance,0
+CUST01978,Discount-Sensitive,156,1,549.68,1,3,2,0.0,0.39,0,0.0,2,1,1,27,Platinum,Wellness,1
+CUST01892,Discount-Sensitive,39,1,547.55,4,3,2,0.0,0.43,0,0.0,5,1,1,7,Gold,Hair Care,0
+CUST00946,Discount-Sensitive,173,1,542.29,1,2,2,0.0,0.39,0,0.0,4,2,5,35,,Baby Care,1
+CUST01731,Discount-Sensitive,102,1,531.75,2,3,2,0.0,0.36,0,0.0,1,0,2,15,,Fragrance,1
+CUST00388,Discount-Sensitive,37,1,528.39,4,1,2,0.0,0.37,0,0.0,6,0,3,0,Silver,Baby Care,1
+CUST00025,Discount-Sensitive,165,1,517.97,1,1,2,0.0,0.38,0,0.0,11,2,1,29,,Baby Care,1
+CUST00596,Discount-Sensitive,50,1,503.66,3,2,2,0.0,0.48,1,1.0,13,2,1,9,Gold,Skin Care,1
+CUST00187,Discount-Sensitive,149,1,491.11,1,1,2,0.0,0.5,0,0.0,0,0,1,17,,Skin Care,0
+CUST00589,Discount-Sensitive,71,1,479.6,3,2,2,0.0,0.38,1,1.0,4,1,1,0,Silver,Skin Care,1
+CUST01692,Discount-Sensitive,176,1,456.23,1,3,2,1.0,0.36,0,0.0,6,2,1,27,,Baby Care,1
+CUST00370,Discount-Sensitive,172,1,452.14,1,1,2,0.0,0.42,0,0.0,8,1,1,29,Platinum,Hair Care,1
+CUST02314,Discount-Sensitive,0,1,443.94,5,3,2,0.0,0.35,0,0.0,16,1,1,0,,Skin Care,0
+CUST00629,Discount-Sensitive,44,1,442.4,4,2,2,0.0,0.42,0,0.0,2,0,1,3,Gold,Skin Care,0
+CUST00672,Discount-Sensitive,141,1,434.37,2,2,2,0.0,0.47,0,0.0,10,4,3,18,,Skin Care,1
+CUST00731,Discount-Sensitive,136,1,433.67,2,2,2,0.0,0.42,0,0.0,2,1,1,18,Gold,Makeup,1
+CUST00569,Discount-Sensitive,113,1,430.0,2,2,2,0.0,0.38,0,0.0,7,3,3,23,,Wellness,0
+CUST02043,Discount-Sensitive,10,1,429.28,5,3,2,0.0,0.42,0,0.0,6,3,1,8,,Skin Care,0
+CUST02383,Discount-Sensitive,108,1,424.58,2,3,2,0.0,0.37,0,0.0,7,1,3,23,,Baby Care,1
+CUST01516,Discount-Sensitive,172,1,421.68,1,3,2,0.0,0.41,0,0.0,15,1,2,34,,Hair Care,1
+CUST01251,Discount-Sensitive,52,1,420.63,3,2,2,0.0,0.38,0,0.0,3,2,1,10,,Hair Care,1
+CUST00779,Discount-Sensitive,6,1,416.15,5,2,2,0.0,0.49,0,0.0,3,1,1,0,,Fragrance,0
+CUST01806,Discount-Sensitive,50,1,411.72,3,3,2,0.0,0.43,0,0.0,8,3,2,1,Gold,Skin Care,0
+CUST01080,Discount-Sensitive,117,1,410.76,2,2,2,1.0,0.4,0,0.0,0,0,1,16,,Hair Care,1
+CUST00942,Discount-Sensitive,7,1,407.18,5,2,2,1.0,0.35,1,1.0,4,2,1,5,,Wellness,1
+CUST01018,Discount-Sensitive,4,1,403.76,5,2,2,0.0,0.36,1,0.0,10,2,1,7,,Baby Care,0
+CUST00838,Discount-Sensitive,9,1,402.67,5,2,2,0.0,0.51,1,1.0,11,4,1,12,,Skin Care,1
+CUST00049,Discount-Sensitive,8,1,380.83,5,1,2,0.0,0.47,0,0.0,4,1,1,0,,Hair Care,0
+CUST01362,Discount-Sensitive,80,1,378.18,3,2,2,0.0,0.35,0,0.0,16,3,1,6,Silver,Wellness,1
+CUST01061,Discount-Sensitive,2,1,375.42,5,2,2,0.0,0.58,0,0.0,11,5,1,0,Silver,Skin Care,0
+CUST00095,Discount-Sensitive,65,1,372.65,3,1,1,0.0,0.41,1,1.0,10,1,1,7,,Skin Care,1
+CUST01801,Discount-Sensitive,24,1,371.61,4,3,1,0.0,0.45,1,0.0,10,3,1,15,,Hair Care,1
+CUST00327,Discount-Sensitive,2,1,367.29,5,1,1,0.0,0.41,0,0.0,7,1,1,14,Gold,Skin Care,1
+CUST00041,Discount-Sensitive,54,1,366.99,3,1,1,0.0,0.44,0,0.0,5,1,2,22,Silver,Hair Care,1
+CUST01088,Discount-Sensitive,0,1,361.44,5,2,1,0.0,0.42,0,0.0,8,4,1,0,,Makeup,0
+CUST00892,Discount-Sensitive,9,1,360.98,5,2,1,0.0,0.48,0,0.0,5,1,1,5,,Wellness,0
+CUST01058,Discount-Sensitive,110,1,358.99,2,2,1,0.0,0.38,0,0.0,1,0,1,25,,Skin Care,1
+CUST01070,Discount-Sensitive,11,1,353.84,5,2,1,0.0,0.37,0,0.0,1,0,1,4,,Baby Care,0
+CUST01319,Discount-Sensitive,111,1,336.29,2,2,1,0.0,0.48,0,0.0,10,4,1,14,,Fragrance,0
+CUST00018,Discount-Sensitive,111,1,329.21,2,1,1,0.0,0.36,0,0.0,3,1,2,37,Silver,Skin Care,1
+CUST02125,Discount-Sensitive,140,1,321.85,2,3,1,0.0,0.47,0,0.0,13,1,5,30,Gold,Fragrance,1
+CUST00864,Discount-Sensitive,138,1,316.53,2,2,1,0.0,0.41,0,0.0,2,1,1,24,,Fragrance,1
+CUST01636,Discount-Sensitive,16,1,310.14,5,3,1,0.0,0.44,0,0.0,10,4,2,9,,Hair Care,0
+CUST01109,Discount-Sensitive,25,1,304.94,4,2,1,0.0,0.44,0,0.0,7,0,1,8,,Skin Care,0
+CUST00163,Discount-Sensitive,70,1,275.41,3,1,1,0.0,0.37,0,0.0,3,1,2,19,Silver,Hair Care,0
+CUST00692,Discount-Sensitive,58,1,269.14,3,2,1,0.0,0.48,0,0.0,0,0,1,16,,Baby Care,1
+CUST02017,Discount-Sensitive,77,1,260.56,3,3,1,0.0,0.4,0,0.0,12,4,2,20,Gold,Skin Care,1
+CUST01063,Discount-Sensitive,20,1,259.22,4,2,1,1.0,0.5,1,1.0,2,1,1,4,,Hair Care,0
+CUST00249,Discount-Sensitive,162,1,244.33,1,1,1,0.0,0.38,0,0.0,5,2,1,31,Silver,Hair Care,1
+CUST00628,Discount-Sensitive,59,1,232.57,3,2,1,0.0,0.58,1,1.0,9,5,1,15,,Makeup,0
+CUST01026,Discount-Sensitive,65,1,220.88,3,2,1,0.0,0.43,0,0.0,9,1,1,17,,Hair Care,1
+CUST01262,Discount-Sensitive,25,1,195.09,4,2,1,0.0,0.57,0,0.0,11,6,2,9,Silver,Skin Care,1
+CUST00207,Discount-Sensitive,18,1,193.1,5,1,1,0.0,0.62,0,0.0,11,5,2,7,,Wellness,1
+CUST00535,Discount-Sensitive,138,1,192.93,2,2,1,0.0,0.49,0,0.0,5,1,1,23,Silver,Skin Care,1
+CUST01896,Discount-Sensitive,70,1,177.86,3,3,1,0.0,0.53,0,0.0,10,2,2,23,,Fragrance,0
+CUST00602,Discount-Sensitive,91,1,171.18,2,2,1,0.0,0.57,0,0.0,5,2,1,21,Gold,Makeup,1
+CUST00895,Discount-Sensitive,54,1,168.81,3,2,1,0.0,0.43,1,1.0,14,4,1,21,Silver,Wellness,1
+CUST02374,Discount-Sensitive,80,1,158.59,3,3,1,0.0,0.43,0,0.0,2,1,2,20,,Hair Care,0
+CUST01748,Discount-Sensitive,36,1,150.03,4,3,1,0.0,0.58,0,0.0,4,2,3,10,Silver,Skin Care,1
+CUST00016,Dormant,215,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,1,32,,Skin Care,1
+CUST00017,Dormant,286,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,4,47,,Hair Care,1
+CUST00020,Dormant,368,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,,Skin Care,1
+CUST00047,Dormant,204,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,1,36,Gold,Baby Care,1
+CUST00051,Dormant,210,0,0.0,1,1,1,0.0,0.0,0,0.0,6,2,2,35,,Skin Care,1
+CUST00063,Dormant,216,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,24,,Fragrance,1
+CUST00066,Dormant,320,0,0.0,1,1,1,0.0,0.0,0,0.0,11,2,1,60,,Hair Care,1
+CUST00068,Dormant,346,0,0.0,1,1,1,0.0,0.0,0,0.0,5,0,1,60,Silver,Baby Care,1
+CUST00079,Dormant,191,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,31,Silver,Hair Care,1
+CUST00082,Dormant,254,0,0.0,1,1,1,0.0,0.0,0,0.0,7,2,3,44,,Baby Care,1
+CUST00094,Dormant,183,0,0.0,1,1,1,0.0,0.0,0,0.0,6,2,1,60,,Wellness,1
+CUST00098,Dormant,184,0,0.0,1,1,1,0.0,0.0,0,0.0,8,0,0,49,,Fragrance,1
+CUST00114,Dormant,239,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,41,,Hair Care,1
+CUST00124,Dormant,194,0,0.0,1,1,1,0.0,0.0,0,0.0,5,2,0,43,,Makeup,1
+CUST00135,Dormant,333,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,60,,Skin Care,1
+CUST00159,Dormant,474,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,Silver,Makeup,1
+CUST00164,Dormant,222,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,57,Platinum,Baby Care,1
+CUST00167,Dormant,219,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,1,31,,Hair Care,1
+CUST00169,Dormant,222,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,45,Gold,Hair Care,1
+CUST00209,Dormant,279,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,46,,Fragrance,1
+CUST00212,Dormant,204,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,45,,Hair Care,1
+CUST00222,Dormant,186,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,22,,Skin Care,1
+CUST00233,Dormant,361,0,0.0,1,1,1,0.0,0.0,0,0.0,5,0,1,60,,Makeup,1
+CUST00239,Dormant,320,0,0.0,1,1,1,0.0,0.0,0,0.0,4,2,0,60,Silver,Makeup,1
+CUST00252,Dormant,190,0,0.0,1,1,1,0.0,0.0,0,0.0,4,0,2,23,Silver,Makeup,1
+CUST00253,Dormant,191,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,34,Platinum,Skin Care,1
+CUST00254,Dormant,183,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,1,26,,Skin Care,1
+CUST00256,Dormant,181,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,34,,Hair Care,1
+CUST00259,Dormant,192,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,31,,Fragrance,1
+CUST00275,Dormant,241,0,0.0,1,1,1,0.0,0.0,0,0.0,5,1,1,51,Silver,Skin Care,1
+CUST00282,Dormant,296,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,60,,Skin Care,1
+CUST00284,Dormant,291,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,1,60,Silver,Baby Care,1
+CUST00286,Dormant,369,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,1,60,Silver,Skin Care,1
+CUST00293,Dormant,230,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,59,Gold,Hair Care,1
+CUST00298,Dormant,201,0,0.0,1,1,1,0.0,0.0,0,0.0,6,3,2,50,,Hair Care,1
+CUST00299,Dormant,343,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,,Hair Care,1
+CUST00324,Dormant,274,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,,Hair Care,1
+CUST00328,Dormant,322,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,60,,Hair Care,1
+CUST00344,Dormant,189,0,0.0,1,1,1,0.0,0.0,0,0.0,5,2,0,41,Silver,Wellness,0
+CUST00347,Dormant,184,0,0.0,1,1,1,0.0,0.0,0,0.0,8,2,1,45,,Fragrance,1
+CUST00364,Dormant,359,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,,Makeup,1
+CUST00367,Dormant,212,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,33,Silver,Makeup,1
+CUST00374,Dormant,219,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,3,44,,Makeup,1
+CUST00381,Dormant,182,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,32,Gold,Baby Care,1
+CUST00399,Dormant,262,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,45,Silver,Makeup,1
+CUST00404,Dormant,193,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,31,Gold,Skin Care,1
+CUST00411,Dormant,253,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,54,,Skin Care,1
+CUST00412,Dormant,529,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,,Skin Care,1
+CUST00434,Dormant,293,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,1,47,,Skin Care,0
+CUST00435,Dormant,200,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,48,Silver,Baby Care,1
+CUST00441,Dormant,211,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,33,Silver,Baby Care,1
+CUST00443,Dormant,265,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,54,,Hair Care,1
+CUST00444,Dormant,232,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,51,,Hair Care,1
+CUST00449,Dormant,209,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,60,,Skin Care,1
+CUST00452,Dormant,256,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,53,,Hair Care,1
+CUST00455,Dormant,273,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,51,,Hair Care,1
+CUST00457,Dormant,321,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,60,,Skin Care,1
+CUST00459,Dormant,237,0,0.0,1,1,1,0.0,0.0,0,0.0,5,2,0,49,,Wellness,1
+CUST00461,Dormant,194,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,1,41,,Skin Care,1
+CUST00468,Dormant,198,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,36,Platinum,Baby Care,1
+CUST00479,Dormant,269,0,0.0,1,1,1,0.0,0.0,0,0.0,5,1,0,42,,Baby Care,1
+CUST00485,Dormant,228,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,1,49,,Hair Care,1
+CUST00488,Dormant,217,0,0.0,1,1,1,0.0,0.0,0,0.0,8,2,1,51,Silver,Skin Care,1
+CUST00489,Dormant,210,0,0.0,1,1,1,0.0,0.0,0,0.0,10,5,0,32,Gold,Fragrance,1
+CUST00522,Dormant,462,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,2,60,,Fragrance,1
+CUST00525,Dormant,220,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,56,,Wellness,1
+CUST00543,Dormant,197,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,2,37,,Baby Care,1
+CUST00553,Dormant,293,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,56,,Skin Care,1
+CUST00558,Dormant,399,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,60,,Hair Care,1
+CUST00560,Dormant,231,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,51,,Baby Care,1
+CUST00562,Dormant,259,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,45,,Hair Care,1
+CUST00578,Dormant,376,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,2,60,,Wellness,1
+CUST00582,Dormant,286,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,2,60,,Hair Care,1
+CUST00583,Dormant,263,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,51,,Skin Care,1
+CUST00600,Dormant,263,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,53,,Baby Care,1
+CUST00607,Dormant,249,0,0.0,1,1,1,0.0,0.0,0,0.0,9,2,0,55,,Makeup,1
+CUST00611,Dormant,235,0,0.0,1,1,1,0.0,0.0,0,0.0,5,2,0,60,,Hair Care,1
+CUST00614,Dormant,196,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,38,Gold,Skin Care,1
+CUST00624,Dormant,232,0,0.0,1,1,1,0.0,0.0,0,0.0,4,2,0,60,Silver,Makeup,1
+CUST00639,Dormant,369,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,58,,Makeup,1
+CUST00645,Dormant,252,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,47,,Hair Care,1
+CUST00658,Dormant,219,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,29,,Fragrance,1
+CUST00670,Dormant,242,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,1,52,,Wellness,1
+CUST00678,Dormant,196,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,26,,Skin Care,1
+CUST00680,Dormant,215,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,41,Gold,Skin Care,1
+CUST00681,Dormant,211,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,35,,Skin Care,1
+CUST00695,Dormant,198,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,48,,Makeup,1
+CUST00697,Dormant,247,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,47,,Hair Care,0
+CUST00707,Dormant,189,0,0.0,1,1,1,0.0,0.0,0,0.0,10,4,0,19,,Skin Care,0
+CUST00720,Dormant,291,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,53,Gold,Skin Care,1
+CUST00730,Dormant,232,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,43,,Hair Care,0
+CUST00740,Dormant,261,0,0.0,1,1,1,0.0,0.0,0,0.0,5,2,2,59,,Fragrance,1
+CUST00741,Dormant,225,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,1,52,Gold,Hair Care,0
+CUST00755,Dormant,200,0,0.0,1,1,1,0.0,0.0,0,0.0,12,1,2,45,,Fragrance,1
+CUST00761,Dormant,193,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,41,,Makeup,1
+CUST00763,Dormant,188,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,47,Silver,Baby Care,1
+CUST00772,Dormant,190,0,0.0,1,1,1,0.0,0.0,0,0.0,9,1,1,27,Silver,Skin Care,1
+CUST00778,Dormant,331,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,57,Silver,Skin Care,1
+CUST00782,Dormant,194,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,2,41,Silver,Skin Care,1
+CUST00783,Dormant,232,0,0.0,1,1,1,0.0,0.0,0,0.0,3,2,2,49,,Skin Care,1
+CUST00791,Dormant,230,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,46,,Hair Care,1
+CUST00802,Dormant,201,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,48,Silver,Skin Care,1
+CUST00810,Dormant,217,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,2,37,,Fragrance,0
+CUST00811,Dormant,184,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,1,30,Gold,Baby Care,1
+CUST00812,Dormant,189,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,27,Silver,Skin Care,1
+CUST00820,Dormant,189,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,2,46,,Hair Care,1
+CUST00854,Dormant,279,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,44,Silver,Hair Care,1
+CUST00855,Dormant,292,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,52,,Skin Care,1
+CUST00862,Dormant,453,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,60,,Makeup,1
+CUST00884,Dormant,271,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,55,,Skin Care,1
+CUST00898,Dormant,339,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,1,60,,Fragrance,1
+CUST00899,Dormant,187,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,47,Silver,Skin Care,1
+CUST00907,Dormant,220,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,60,,Makeup,1
+CUST00909,Dormant,185,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,32,,Hair Care,1
+CUST00913,Dormant,183,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,38,,Skin Care,1
+CUST00917,Dormant,286,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,60,,Skin Care,1
+CUST00918,Dormant,236,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,43,,Hair Care,1
+CUST00921,Dormant,195,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,49,Gold,Baby Care,1
+CUST00927,Dormant,343,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,60,Platinum,Skin Care,1
+CUST00928,Dormant,229,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,2,60,,Hair Care,1
+CUST00933,Dormant,205,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,41,Silver,Makeup,1
+CUST00940,Dormant,236,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,49,,Baby Care,0
+CUST00941,Dormant,183,0,0.0,1,1,1,0.0,0.0,0,0.0,6,0,1,46,,Wellness,1
+CUST00943,Dormant,346,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,60,Silver,Hair Care,1
+CUST00950,Dormant,209,0,0.0,1,1,1,0.0,0.0,0,0.0,5,1,0,50,,Fragrance,1
+CUST00964,Dormant,219,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,47,,Fragrance,1
+CUST00967,Dormant,218,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,53,,Baby Care,1
+CUST00970,Dormant,188,0,0.0,1,1,1,0.0,0.0,0,0.0,6,2,3,15,,Hair Care,1
+CUST00978,Dormant,307,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,56,,Hair Care,1
+CUST00983,Dormant,256,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,43,,Hair Care,1
+CUST00992,Dormant,272,0,0.0,1,1,1,0.0,0.0,0,0.0,6,2,3,46,,Baby Care,1
+CUST01001,Dormant,313,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,2,57,Silver,Skin Care,1
+CUST01004,Dormant,215,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,49,,Skin Care,1
+CUST01008,Dormant,269,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,50,,Hair Care,1
+CUST01011,Dormant,365,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,60,,Skin Care,1
+CUST01013,Dormant,307,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,53,,Skin Care,1
+CUST01019,Dormant,290,0,0.0,1,1,1,0.0,0.0,0,0.0,4,2,3,59,,Baby Care,1
+CUST01022,Dormant,252,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,40,,Hair Care,1
+CUST01023,Dormant,204,0,0.0,1,1,1,0.0,0.0,0,0.0,8,4,0,47,Gold,Fragrance,1
+CUST01055,Dormant,206,0,0.0,1,1,1,0.0,0.0,0,0.0,12,2,3,37,,Skin Care,1
+CUST01062,Dormant,294,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,2,50,Silver,Baby Care,1
+CUST01072,Dormant,183,0,0.0,1,1,1,0.0,0.0,0,0.0,8,1,3,40,,Hair Care,1
+CUST01083,Dormant,236,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,2,49,,Makeup,1
+CUST01085,Dormant,358,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,1,60,Gold,Hair Care,1
+CUST01092,Dormant,196,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,15,,Fragrance,1
+CUST01093,Dormant,285,0,0.0,1,1,1,0.0,0.0,0,0.0,5,2,0,60,,Skin Care,0
+CUST01097,Dormant,233,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,45,,Fragrance,1
+CUST01098,Dormant,198,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,33,,Skin Care,1
+CUST01110,Dormant,260,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,60,,Hair Care,1
+CUST01123,Dormant,182,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,29,,Wellness,1
+CUST01125,Dormant,245,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,1,54,,Hair Care,1
+CUST01128,Dormant,182,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,36,,Hair Care,1
+CUST01145,Dormant,183,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,1,38,Platinum,Skin Care,1
+CUST01163,Dormant,375,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,60,Silver,Skin Care,1
+CUST01176,Dormant,215,0,0.0,1,1,1,0.0,0.0,0,0.0,6,3,1,44,,Skin Care,1
+CUST01193,Dormant,457,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,Silver,Wellness,1
+CUST01199,Dormant,359,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,60,Silver,Baby Care,1
+CUST01205,Dormant,262,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,38,,Hair Care,1
+CUST01210,Dormant,266,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,1,54,Silver,Makeup,1
+CUST01228,Dormant,212,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,28,Silver,Makeup,1
+CUST01231,Dormant,226,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,41,,Hair Care,0
+CUST01232,Dormant,183,0,0.0,1,1,1,0.0,0.0,0,0.0,8,3,0,39,,Skin Care,1
+CUST01239,Dormant,193,0,0.0,1,1,1,0.0,0.0,0,0.0,7,2,0,35,Silver,Hair Care,0
+CUST01245,Dormant,255,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,60,,Baby Care,1
+CUST01246,Dormant,262,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,3,60,Silver,Fragrance,0
+CUST01256,Dormant,286,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,56,,Baby Care,1
+CUST01258,Dormant,250,0,0.0,1,1,1,0.0,0.0,0,0.0,7,2,0,60,Silver,Hair Care,1
+CUST01281,Dormant,215,0,0.0,1,1,1,0.0,0.0,0,0.0,4,2,0,43,,Wellness,1
+CUST01284,Dormant,192,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,25,,Makeup,1
+CUST01286,Dormant,226,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,45,Platinum,Baby Care,0
+CUST01291,Dormant,193,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,29,,Skin Care,0
+CUST01298,Dormant,329,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,,Skin Care,1
+CUST01307,Dormant,234,0,0.0,1,1,1,0.0,0.0,0,0.0,4,2,2,38,,Baby Care,1
+CUST01315,Dormant,222,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,52,,Wellness,1
+CUST01317,Dormant,256,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,48,Silver,Baby Care,1
+CUST01323,Dormant,276,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,46,,Skin Care,1
+CUST01324,Dormant,227,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,35,,Wellness,1
+CUST01325,Dormant,186,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,43,,Baby Care,0
+CUST01344,Dormant,395,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,60,,Makeup,1
+CUST01350,Dormant,190,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,26,Gold,Skin Care,1
+CUST01365,Dormant,247,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,47,,Makeup,1
+CUST01368,Dormant,308,0,0.0,1,1,1,0.0,0.0,0,0.0,8,3,3,60,,Hair Care,1
+CUST01379,Dormant,186,0,0.0,1,1,1,0.0,0.0,0,0.0,6,2,1,40,Silver,Wellness,1
+CUST01402,Dormant,254,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,2,47,,Wellness,1
+CUST01403,Dormant,329,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,53,,Baby Care,1
+CUST01404,Dormant,202,0,0.0,1,1,1,0.0,0.0,0,0.0,12,4,1,24,Gold,Hair Care,1
+CUST01406,Dormant,222,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,46,Gold,Skin Care,1
+CUST01408,Dormant,307,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,Silver,Baby Care,1
+CUST01411,Dormant,183,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,51,,Fragrance,0
+CUST01413,Dormant,234,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,39,,Skin Care,1
+CUST01435,Dormant,186,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,25,Gold,Hair Care,1
+CUST01437,Dormant,246,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,58,Silver,Skin Care,1
+CUST01441,Dormant,322,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,2,60,,Wellness,1
+CUST01448,Dormant,233,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,36,Silver,Makeup,1
+CUST01455,Dormant,335,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,Gold,Makeup,1
+CUST01457,Dormant,248,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,46,,Fragrance,1
+CUST01463,Dormant,356,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,60,,Hair Care,1
+CUST01470,Dormant,241,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,60,,Skin Care,1
+CUST01480,Dormant,347,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,60,,Baby Care,1
+CUST01487,Dormant,232,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,45,,Skin Care,1
+CUST01494,Dormant,265,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,56,,Wellness,1
+CUST01518,Dormant,485,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,60,,Fragrance,1
+CUST01527,Dormant,326,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,60,,Baby Care,1
+CUST01529,Dormant,194,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,39,,Skin Care,1
+CUST01530,Dormant,182,0,0.0,1,1,1,0.0,0.0,0,0.0,7,3,2,35,Silver,Makeup,1
+CUST01531,Dormant,222,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,48,,Baby Care,1
+CUST01540,Dormant,195,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,1,29,Silver,Skin Care,1
+CUST01558,Dormant,210,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,38,,Skin Care,1
+CUST01564,Dormant,236,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,45,Silver,Makeup,1
+CUST01567,Dormant,345,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,60,Silver,Wellness,1
+CUST01571,Dormant,253,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,51,,Baby Care,1
+CUST01572,Dormant,227,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,45,Platinum,Wellness,1
+CUST01583,Dormant,261,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,2,42,Silver,Fragrance,1
+CUST01612,Dormant,283,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,0,60,,Hair Care,1
+CUST01613,Dormant,255,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,1,60,,Skin Care,1
+CUST01623,Dormant,359,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,,Hair Care,1
+CUST01627,Dormant,295,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,53,,Skin Care,1
+CUST01643,Dormant,182,0,0.0,1,1,1,0.0,0.0,0,0.0,5,0,2,30,,Fragrance,1
+CUST01649,Dormant,243,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,56,,Wellness,1
+CUST01657,Dormant,328,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,60,Silver,Hair Care,1
+CUST01666,Dormant,318,0,0.0,1,1,1,0.0,0.0,0,0.0,5,0,4,57,,Fragrance,1
+CUST01682,Dormant,227,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,49,,Fragrance,1
+CUST01685,Dormant,278,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,49,,Makeup,1
+CUST01699,Dormant,242,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,60,,Hair Care,1
+CUST01702,Dormant,209,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,31,,Fragrance,1
+CUST01745,Dormant,204,0,0.0,1,1,1,0.0,0.0,0,0.0,6,2,2,45,,Skin Care,1
+CUST01746,Dormant,239,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,2,48,,Skin Care,1
+CUST01749,Dormant,190,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,36,Silver,Skin Care,1
+CUST01765,Dormant,265,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,1,51,,Wellness,1
+CUST01772,Dormant,254,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,53,,Baby Care,1
+CUST01773,Dormant,196,0,0.0,1,1,1,0.0,0.0,0,0.0,5,2,2,41,Gold,Fragrance,1
+CUST01781,Dormant,241,0,0.0,1,1,1,0.0,0.0,0,0.0,3,2,2,53,,Hair Care,1
+CUST01816,Dormant,189,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,45,Silver,Baby Care,1
+CUST01824,Dormant,201,0,0.0,1,1,1,0.0,0.0,0,0.0,4,2,1,37,,Makeup,1
+CUST01851,Dormant,355,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,1,60,,Skin Care,1
+CUST01856,Dormant,211,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,44,Platinum,Baby Care,1
+CUST01863,Dormant,188,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,47,,Hair Care,1
+CUST01864,Dormant,221,0,0.0,1,1,1,0.0,0.0,0,0.0,3,2,0,44,,Fragrance,0
+CUST01880,Dormant,231,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,50,,Makeup,1
+CUST01882,Dormant,219,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,41,Gold,Skin Care,1
+CUST01884,Dormant,234,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,51,,Wellness,1
+CUST01890,Dormant,226,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,3,40,,Hair Care,1
+CUST01891,Dormant,217,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,30,,Fragrance,1
+CUST01894,Dormant,195,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,2,23,Silver,Makeup,1
+CUST01895,Dormant,329,0,0.0,1,1,1,0.0,0.0,0,0.0,7,2,3,60,Silver,Hair Care,1
+CUST01898,Dormant,218,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,50,,Skin Care,1
+CUST01908,Dormant,216,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,49,,Fragrance,1
+CUST01915,Dormant,273,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,57,,Fragrance,1
+CUST01917,Dormant,196,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,0,37,Silver,Baby Care,1
+CUST01920,Dormant,215,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,48,Silver,Skin Care,1
+CUST01942,Dormant,249,0,0.0,1,1,1,0.0,0.0,0,0.0,4,0,2,41,,Skin Care,1
+CUST01952,Dormant,313,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,59,,Wellness,1
+CUST01957,Dormant,210,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,50,Gold,Fragrance,1
+CUST01965,Dormant,196,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,39,,Skin Care,1
+CUST01996,Dormant,206,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,1,51,Gold,Fragrance,0
+CUST02008,Dormant,228,0,0.0,1,1,1,0.0,0.0,0,0.0,3,2,0,39,,Fragrance,1
+CUST02015,Dormant,212,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,47,,Wellness,1
+CUST02032,Dormant,342,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,60,,Hair Care,1
+CUST02038,Dormant,262,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,1,57,Platinum,Wellness,1
+CUST02046,Dormant,282,0,0.0,1,1,1,0.0,0.0,0,0.0,6,1,2,52,Platinum,Skin Care,1
+CUST02048,Dormant,187,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,26,Silver,Skin Care,1
+CUST02056,Dormant,195,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,1,35,Gold,Fragrance,1
+CUST02069,Dormant,315,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,57,,Hair Care,1
+CUST02075,Dormant,271,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,59,,Wellness,1
+CUST02076,Dormant,213,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,35,,Hair Care,1
+CUST02098,Dormant,223,0,0.0,1,1,1,0.0,0.0,0,0.0,8,1,0,32,Silver,Baby Care,1
+CUST02111,Dormant,184,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,34,Silver,Wellness,1
+CUST02112,Dormant,335,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,60,Silver,Baby Care,1
+CUST02113,Dormant,194,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,37,,Hair Care,1
+CUST02115,Dormant,277,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,50,,Hair Care,0
+CUST02122,Dormant,244,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,45,,Skin Care,0
+CUST02126,Dormant,206,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,44,,Skin Care,1
+CUST02127,Dormant,210,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,1,38,Gold,Skin Care,1
+CUST02134,Dormant,192,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,44,Silver,Fragrance,0
+CUST02138,Dormant,194,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,36,,Baby Care,1
+CUST02150,Dormant,245,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,2,55,,Makeup,1
+CUST02155,Dormant,197,0,0.0,1,1,1,0.0,0.0,0,0.0,10,1,0,45,,Baby Care,1
+CUST02156,Dormant,214,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,2,40,,Fragrance,1
+CUST02177,Dormant,197,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,42,,Baby Care,1
+CUST02185,Dormant,210,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,44,,Hair Care,1
+CUST02187,Dormant,217,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,1,40,,Skin Care,1
+CUST02205,Dormant,236,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,43,,Baby Care,0
+CUST02206,Dormant,278,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,0,45,Gold,Hair Care,1
+CUST02214,Dormant,213,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,1,22,Gold,Baby Care,1
+CUST02224,Dormant,197,0,0.0,1,1,1,0.0,0.0,0,0.0,0,0,3,42,,Skin Care,1
+CUST02225,Dormant,251,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,0,45,Silver,Baby Care,0
+CUST02251,Dormant,182,0,0.0,1,1,1,0.0,0.0,0,0.0,8,3,1,22,Silver,Makeup,1
+CUST02258,Dormant,198,0,0.0,1,1,1,0.0,0.0,0,0.0,8,4,1,39,,Baby Care,1
+CUST02267,Dormant,207,0,0.0,1,1,1,0.0,0.0,0,0.0,5,1,1,35,,Baby Care,0
+CUST02276,Dormant,265,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,50,Gold,Makeup,0
+CUST02277,Dormant,218,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,49,,Makeup,1
+CUST02286,Dormant,242,0,0.0,1,1,1,0.0,0.0,0,0.0,2,1,1,58,,Hair Care,1
+CUST02291,Dormant,214,0,0.0,1,1,1,0.0,0.0,0,0.0,3,1,0,31,Silver,Fragrance,1
+CUST02293,Dormant,287,0,0.0,1,1,1,0.0,0.0,0,0.0,4,2,0,44,,Wellness,1
+CUST02309,Dormant,562,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,1,60,,Hair Care,1
+CUST02311,Dormant,200,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,2,38,,Hair Care,1
+CUST02312,Dormant,205,0,0.0,1,1,1,0.0,0.0,0,0.0,3,0,2,48,Silver,Skin Care,1
+CUST02351,Dormant,239,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,56,,Fragrance,1
+CUST02366,Dormant,219,0,0.0,1,1,1,0.0,0.0,0,0.0,4,1,0,34,,Fragrance,0
+CUST02390,Dormant,282,0,0.0,1,1,1,0.0,0.0,0,0.0,2,0,0,60,Silver,Hair Care,1
+CUST02395,Dormant,364,0,0.0,1,1,1,0.0,0.0,0,0.0,1,0,0,60,,Makeup,1
+CUST02399,Dormant,276,0,0.0,1,1,1,0.0,0.0,0,0.0,1,1,1,60,,Wellness,1
+CUST02330,Loyal Customers,75,4,5029.91,3,5,5,0.25,0.225,1,0.0,4,1,0,3,Platinum,Hair Care,0
+CUST02067,Loyal Customers,55,3,5011.96,3,5,5,0.0,0.177,1,1.0,5,1,0,9,Gold,Skin Care,0
+CUST02047,Loyal Customers,61,5,4826.18,3,5,5,0.0,0.224,0,0.0,1,0,0,16,,Wellness,0
+CUST00133,Loyal Customers,54,6,4776.26,3,5,5,0.0,0.365,0,0.0,5,0,1,12,,Wellness,0
+CUST02253,Loyal Customers,67,6,4749.22,3,5,5,0.0,0.245,0,0.0,9,2,0,15,Gold,Skin Care,0
+CUST02194,Loyal Customers,67,2,4687.47,3,4,5,0.0,0.18,0,0.0,11,3,0,12,Gold,Skin Care,0
+CUST00689,Loyal Customers,70,4,4514.31,3,5,5,0.0,0.1,0,0.0,13,6,0,19,Gold,Hair Care,0
+CUST00536,Loyal Customers,55,4,4432.75,3,5,5,0.0,0.182,0,0.0,14,7,1,1,,Baby Care,0
+CUST00539,Loyal Customers,65,3,4301.82,3,5,5,0.0,0.207,0,0.0,1,0,1,11,Silver,Baby Care,0
+CUST01698,Loyal Customers,68,4,4139.24,3,5,5,0.25,0.345,1,1.0,5,1,1,0,,Baby Care,0
+CUST01027,Loyal Customers,58,4,4029.95,3,5,5,0.0,0.175,1,1.0,11,4,0,12,,Skin Care,0
+CUST01990,Loyal Customers,59,4,3877.77,3,5,5,0.0,0.225,0,0.0,11,3,1,7,Silver,Skin Care,1
+CUST00026,Loyal Customers,72,3,3561.39,3,5,5,0.333,0.163,1,1.0,14,3,0,26,,Wellness,0
+CUST01684,Loyal Customers,63,3,3554.18,3,5,5,0.0,0.177,0,0.0,4,2,0,8,Silver,Skin Care,0
+CUST01658,Loyal Customers,56,4,3534.31,3,5,5,0.0,0.273,2,0.0,3,2,0,13,,Hair Care,0
+CUST01943,Loyal Customers,52,3,3506.41,3,5,5,0.0,0.183,0,0.0,10,3,0,23,Gold,Skin Care,0
+CUST00276,Loyal Customers,47,2,3495.3,3,4,5,0.0,0.215,0,0.0,9,4,1,14,Silver,Makeup,0
+CUST01238,Loyal Customers,68,3,3438.43,3,5,5,0.0,0.253,1,1.0,1,0,1,14,,Skin Care,0
+CUST01327,Loyal Customers,83,3,3429.24,3,5,5,0.0,0.14,0,0.0,10,4,2,4,,Skin Care,0
+CUST00129,Loyal Customers,83,3,3369.08,3,5,5,0.333,0.313,1,0.0,7,3,0,2,,Wellness,0
+CUST02238,Loyal Customers,57,6,3352.75,3,5,5,0.167,0.33,1,1.0,2,0,0,4,Gold,Wellness,1
+CUST01306,Loyal Customers,54,2,3337.79,3,4,5,0.0,0.205,0,0.0,2,1,2,6,,Baby Care,0
+CUST00840,Loyal Customers,58,3,3328.28,3,5,5,0.0,0.29,0,0.0,3,2,0,0,,Skin Care,0
+CUST01671,Loyal Customers,79,3,3295.24,3,5,5,0.333,0.407,1,1.0,1,0,0,22,,Fragrance,0
+CUST00829,Loyal Customers,62,4,3162.52,3,5,5,0.0,0.278,0,0.0,9,1,3,6,Silver,Skin Care,0
+CUST01769,Loyal Customers,55,2,3149.49,3,4,5,0.0,0.13,0,0.0,10,5,3,11,,Baby Care,0
+CUST02149,Loyal Customers,64,2,3065.53,3,4,5,0.0,0.245,0,0.0,8,4,1,7,Gold,Skin Care,1
+CUST01134,Loyal Customers,78,2,3034.1,3,4,5,0.0,0.385,0,0.0,13,5,0,9,,Wellness,0
+CUST01811,Loyal Customers,69,4,3016.58,3,5,5,0.0,0.31,1,0.0,7,2,2,22,Silver,Wellness,0
+CUST00974,Loyal Customers,79,3,3016.38,3,5,5,0.0,0.273,0,0.0,11,6,0,12,Gold,Skin Care,0
+CUST02290,Loyal Customers,76,3,3009.11,3,5,5,0.333,0.293,1,1.0,6,2,0,7,,Hair Care,0
+CUST00998,Loyal Customers,63,3,3005.34,3,5,5,0.0,0.147,0,0.0,6,1,0,23,Silver,Makeup,0
+CUST01760,Loyal Customers,69,3,2991.54,3,5,5,0.0,0.117,0,0.0,2,1,0,5,,Hair Care,0
+CUST00006,Loyal Customers,51,4,2989.58,3,5,5,0.25,0.38,2,1.0,2,1,0,1,Silver,Baby Care,0
+CUST01485,Loyal Customers,69,3,2973.96,3,5,5,0.333,0.2,0,0.0,6,2,1,17,,Skin Care,1
+CUST00194,Loyal Customers,80,3,2967.67,3,5,5,0.333,0.407,1,0.0,13,4,3,3,,Makeup,0
+CUST02052,Loyal Customers,55,2,2935.75,3,4,5,0.0,0.125,0,0.0,2,1,0,12,Silver,Skin Care,0
+CUST01420,Loyal Customers,67,3,2895.91,3,5,5,0.0,0.353,1,0.0,14,6,1,14,,Baby Care,0
+CUST02064,Loyal Customers,69,3,2866.45,3,5,5,0.333,0.307,1,1.0,2,0,0,0,,Wellness,1
+CUST00151,Loyal Customers,62,3,2844.17,3,5,5,0.0,0.173,0,0.0,7,3,0,4,,Wellness,0
+CUST01941,Loyal Customers,47,4,2815.2,3,5,5,0.25,0.278,1,1.0,11,5,0,14,,Skin Care,0
+CUST00147,Loyal Customers,84,3,2809.32,3,5,5,0.0,0.183,0,0.0,1,0,0,29,Platinum,Makeup,0
+CUST01554,Loyal Customers,75,2,2807.29,3,4,5,0.0,0.315,0,0.0,8,0,1,4,,Baby Care,0
+CUST01416,Loyal Customers,50,3,2785.86,3,5,5,0.667,0.223,3,0.333,11,3,2,20,Gold,Baby Care,0
+CUST00669,Loyal Customers,57,3,2774.76,3,5,5,0.0,0.243,0,0.0,1,0,0,0,,Hair Care,0
+CUST01645,Loyal Customers,74,3,2748.62,3,5,5,0.0,0.26,0,0.0,9,5,1,14,,Baby Care,0
+CUST01249,Loyal Customers,57,4,2733.47,3,5,5,0.0,0.203,0,0.0,12,7,4,11,Platinum,Skin Care,0
+CUST00816,Loyal Customers,59,2,2688.92,3,4,5,0.0,0.3,1,1.0,7,4,1,15,,Skin Care,0
+CUST01056,Loyal Customers,64,3,2638.62,3,5,5,0.333,0.177,1,1.0,3,1,0,3,,Fragrance,0
+CUST01788,Loyal Customers,54,3,2627.07,3,5,5,0.333,0.35,1,0.0,4,1,0,0,Silver,Hair Care,0
+CUST02055,Loyal Customers,73,4,2614.46,3,5,5,0.0,0.212,0,0.0,1,0,0,13,,Skin Care,0
+CUST00748,Loyal Customers,58,3,2603.35,3,5,5,0.0,0.123,0,0.0,5,2,0,0,,Skin Care,0
+CUST01610,Loyal Customers,69,4,2593.45,3,5,5,0.25,0.348,0,0.0,4,1,2,12,,Skin Care,0
+CUST00971,Loyal Customers,62,4,2566.58,3,5,5,0.0,0.29,0,0.0,20,3,2,9,,Hair Care,0
+CUST00287,Loyal Customers,69,2,2536.41,3,4,5,0.0,0.185,0,0.0,8,3,1,15,Silver,Baby Care,0
+CUST01914,Loyal Customers,83,2,2531.95,3,4,5,0.0,0.31,0,0.0,7,1,0,15,Platinum,Hair Care,0
+CUST00674,Loyal Customers,56,5,2521.51,3,5,5,0.0,0.28,0,0.0,14,4,0,12,,Wellness,1
+CUST01646,Loyal Customers,66,4,2483.29,3,5,5,0.0,0.213,0,0.0,10,3,0,5,Silver,Wellness,0
+CUST01473,Loyal Customers,48,3,2475.68,3,5,5,0.0,0.26,0,0.0,5,0,1,9,Silver,Fragrance,0
+CUST00679,Loyal Customers,83,3,2474.75,3,5,5,0.0,0.337,0,0.0,3,1,3,18,,Wellness,0
+CUST00438,Loyal Customers,64,3,2466.39,3,5,5,1.0,0.16,2,1.0,6,1,2,22,Platinum,Baby Care,1
+CUST01254,Loyal Customers,76,2,2465.71,3,4,5,0.0,0.445,1,1.0,3,1,0,4,Silver,Skin Care,0
+CUST01573,Loyal Customers,78,3,2463.27,3,5,5,0.0,0.29,1,1.0,7,4,0,13,,Wellness,0
+CUST01471,Loyal Customers,77,4,2450.75,3,5,5,0.0,0.36,0,0.0,8,0,0,21,Silver,Wellness,1
+CUST00048,Loyal Customers,61,4,2450.45,3,5,5,0.25,0.312,0,0.0,12,2,0,12,Silver,Makeup,0
+CUST02059,Loyal Customers,53,3,2449.99,3,5,5,0.0,0.313,1,1.0,2,0,1,7,,Wellness,0
+CUST00008,Loyal Customers,47,3,2449.11,3,5,5,0.0,0.217,0,0.0,2,1,0,16,Silver,Skin Care,0
+CUST01266,Loyal Customers,51,3,2447.06,3,5,5,0.0,0.137,0,0.0,8,3,0,17,,Skin Care,0
+CUST01349,Loyal Customers,83,2,2446.67,3,4,5,0.0,0.205,0,0.0,0,0,2,22,,Hair Care,0
+CUST01624,Loyal Customers,75,4,2439.45,3,5,5,0.25,0.27,0,0.0,11,2,0,11,Silver,Hair Care,0
+CUST00572,Loyal Customers,51,4,2434.63,3,5,5,0.0,0.28,0,0.0,8,1,0,24,,Skin Care,1
+CUST00787,Loyal Customers,48,3,2376.36,3,5,5,0.0,0.33,0,0.0,2,1,0,7,,Baby Care,0
+CUST01335,Loyal Customers,75,2,2371.6,3,4,5,0.0,0.26,1,1.0,6,3,0,0,Platinum,Skin Care,0
+CUST00226,Loyal Customers,54,3,2345.42,3,5,5,0.333,0.157,1,1.0,6,2,0,34,Silver,Hair Care,0
+CUST02141,Loyal Customers,77,2,2337.84,3,4,5,0.0,0.225,0,0.0,16,6,2,11,,Makeup,1
+CUST00930,Loyal Customers,59,4,2336.49,3,5,5,0.25,0.355,1,1.0,9,1,0,8,Gold,Skin Care,0
+CUST01454,Loyal Customers,70,3,2311.47,3,5,5,0.0,0.317,0,0.0,2,0,2,13,,Makeup,0
+CUST00192,Loyal Customers,55,3,2263.95,3,5,5,0.0,0.28,0,0.0,8,3,1,30,,Makeup,0
+CUST02261,Loyal Customers,55,3,2248.93,3,5,5,0.0,0.447,0,0.0,4,2,1,17,,Hair Care,1
+CUST00503,Loyal Customers,48,3,2246.7,3,5,5,0.0,0.3,2,0.5,4,1,0,7,Gold,Baby Care,0
+CUST02183,Loyal Customers,51,2,2206.5,3,4,5,0.0,0.36,0,0.0,2,1,1,0,,Skin Care,1
+CUST00242,Loyal Customers,82,3,2195.42,3,5,5,0.0,0.317,0,0.0,11,2,5,5,,Wellness,0
+CUST00650,Loyal Customers,59,2,2193.25,3,4,5,0.0,0.345,0,0.0,6,2,0,5,Silver,Makeup,1
+CUST00699,Loyal Customers,47,4,2191.51,3,5,5,0.0,0.383,0,0.0,15,1,0,20,,Hair Care,0
+CUST00349,Loyal Customers,74,3,2183.21,3,5,5,0.0,0.243,0,0.0,2,1,0,18,Silver,Fragrance,0
+CUST01492,Loyal Customers,62,2,2179.26,3,4,5,0.0,0.12,1,0.0,10,5,0,18,Silver,Baby Care,0
+CUST00994,Loyal Customers,52,2,2173.23,3,4,5,0.0,0.425,0,0.0,8,4,1,5,Silver,Skin Care,0
+CUST01175,Loyal Customers,48,3,2166.05,3,5,5,0.0,0.287,0,0.0,9,1,1,7,,Skin Care,0
+CUST00636,Loyal Customers,72,2,2158.95,3,4,5,0.0,0.195,0,0.0,1,0,0,24,Silver,Skin Care,0
+CUST02245,Loyal Customers,83,2,2156.53,3,4,5,0.0,0.35,0,0.0,7,4,1,29,Silver,Hair Care,1
+CUST02288,Loyal Customers,58,3,2146.98,3,5,5,0.333,0.233,0,0.0,1,0,0,21,Gold,Hair Care,0
+CUST01177,Loyal Customers,56,3,2144.58,3,5,5,0.0,0.277,0,0.0,0,0,0,8,,Makeup,0
+CUST00652,Loyal Customers,75,2,2138.43,3,4,5,0.0,0.505,0,0.0,13,2,2,13,Gold,Skin Care,0
+CUST00612,Loyal Customers,48,2,2120.98,3,4,5,0.0,0.35,0,0.0,9,3,0,1,Platinum,Skin Care,1
+CUST01822,Loyal Customers,50,2,2116.75,3,4,5,0.0,0.255,1,0.0,1,1,0,11,,Makeup,0
+CUST00803,Loyal Customers,53,2,2106.41,3,4,5,0.0,0.325,0,0.0,2,1,2,16,,Hair Care,0
+CUST02367,Loyal Customers,70,3,2102.99,3,5,5,0.0,0.363,1,0.0,5,2,4,15,Platinum,Skin Care,0
+CUST02042,Loyal Customers,68,4,2102.49,3,5,5,0.0,0.35,1,1.0,6,3,1,0,,Baby Care,0
+CUST00436,Loyal Customers,49,3,2100.42,3,5,5,0.0,0.24,0,0.0,2,0,0,23,,Baby Care,0
+CUST02306,Loyal Customers,74,2,2087.32,3,5,5,0.0,0.155,1,0.0,5,2,0,9,,Fragrance,0
+CUST02049,Loyal Customers,81,3,2043.23,3,5,5,0.0,0.233,0,0.0,6,1,1,21,Silver,Skin Care,0
+CUST01855,Loyal Customers,72,2,2034.53,3,4,5,0.0,0.295,1,1.0,11,4,2,5,,Wellness,0
+CUST01328,Loyal Customers,54,2,2001.3,3,4,5,0.0,0.235,0,0.0,5,1,0,13,Silver,Hair Care,0
+CUST01401,Loyal Customers,75,2,1991.48,3,4,5,0.0,0.19,0,0.0,3,1,0,23,,Makeup,0
+CUST02019,Loyal Customers,55,3,1976.35,3,5,5,0.333,0.173,1,1.0,7,1,0,14,,Skin Care,0
+CUST01154,Loyal Customers,55,2,1966.93,3,4,5,0.0,0.255,0,0.0,11,1,3,10,Gold,Wellness,0
+CUST00090,Loyal Customers,80,4,1966.31,3,5,5,0.0,0.375,0,0.0,5,3,0,36,Platinum,Baby Care,0
+CUST00303,Loyal Customers,48,2,1965.56,3,4,5,0.0,0.175,0,0.0,6,1,1,12,,Hair Care,0
+CUST00038,Loyal Customers,51,3,1955.61,3,5,5,0.0,0.317,1,0.0,5,1,0,14,,Baby Care,0
+CUST01112,Loyal Customers,57,2,1951.21,3,4,5,0.0,0.36,1,0.0,5,1,1,7,,Hair Care,0
+CUST01826,Loyal Customers,57,3,1929.3,3,5,5,0.0,0.29,0,0.0,0,0,0,15,Silver,Skin Care,1
+CUST01900,Loyal Customers,75,3,1920.74,3,5,5,0.0,0.247,0,0.0,9,1,2,0,,Hair Care,0
+CUST00318,Loyal Customers,47,2,1908.68,3,4,5,0.0,0.27,0,0.0,2,1,0,8,Silver,Hair Care,0
+CUST02272,Loyal Customers,59,3,1907.8,3,5,5,0.333,0.2,2,0.5,13,3,2,2,,Fragrance,0
+CUST00385,Loyal Customers,63,3,1877.75,3,5,4,0.0,0.323,0,0.0,6,2,1,25,Silver,Makeup,0
+CUST01459,Loyal Customers,68,3,1869.62,3,5,4,0.0,0.193,0,0.0,4,1,0,18,Silver,Hair Care,0
+CUST02226,Loyal Customers,49,4,1862.57,3,5,4,0.0,0.385,1,1.0,5,1,0,10,Gold,Hair Care,0
+CUST00663,Loyal Customers,64,3,1861.9,3,5,4,0.0,0.4,0,0.0,14,2,0,26,,Hair Care,1
+CUST00857,Loyal Customers,67,2,1852.15,3,4,4,0.0,0.365,1,1.0,3,1,1,4,,Makeup,0
+CUST01977,Loyal Customers,68,2,1844.12,3,4,4,0.0,0.28,1,1.0,8,2,0,8,,Baby Care,0
+CUST00530,Loyal Customers,57,2,1840.55,3,4,4,0.0,0.19,0,0.0,2,1,0,13,Gold,Skin Care,0
+CUST02137,Loyal Customers,47,2,1833.41,3,4,4,0.0,0.115,0,0.0,5,1,3,7,,Baby Care,0
+CUST01477,Loyal Customers,55,3,1828.06,3,5,4,0.0,0.37,0,0.0,3,0,2,13,Silver,Hair Care,0
+CUST00842,Loyal Customers,71,2,1823.97,3,4,4,0.0,0.33,1,0.0,1,0,0,1,,Skin Care,0
+CUST02349,Loyal Customers,54,3,1811.6,3,5,4,0.0,0.22,0,0.0,9,1,1,8,,Fragrance,0
+CUST01596,Loyal Customers,60,3,1798.04,3,5,4,0.333,0.313,0,0.0,7,3,1,13,,Skin Care,0
+CUST02229,Loyal Customers,75,2,1770.82,3,4,4,0.0,0.245,0,0.0,9,3,1,19,Silver,Skin Care,0
+CUST01060,Loyal Customers,52,2,1762.54,3,4,4,0.0,0.265,1,0.0,2,0,0,10,Silver,Skin Care,0
+CUST00013,Loyal Customers,61,3,1754.44,3,5,4,0.0,0.23,0,0.0,4,1,0,21,,Fragrance,0
+CUST01819,Loyal Customers,82,2,1750.57,3,4,4,0.5,0.145,1,0.0,2,1,0,19,Silver,Hair Care,1
+CUST00484,Loyal Customers,62,2,1741.75,3,4,4,0.0,0.15,1,1.0,9,1,0,16,,Skin Care,0
+CUST00736,Loyal Customers,66,3,1727.68,3,5,4,0.0,0.353,0,0.0,3,0,0,15,,Hair Care,1
+CUST02342,Loyal Customers,57,2,1718.39,3,5,4,0.0,0.24,1,0.0,5,3,0,0,Silver,Hair Care,0
+CUST00625,Loyal Customers,66,3,1716.26,3,5,4,0.0,0.387,0,0.0,2,1,0,0,,Skin Care,1
+CUST00822,Loyal Customers,76,3,1713.47,3,5,4,0.0,0.327,1,0.0,10,1,0,30,,Skin Care,0
+CUST01309,Loyal Customers,73,3,1704.79,3,5,4,0.0,0.423,0,0.0,2,1,0,5,,Baby Care,0
+CUST01094,Loyal Customers,72,3,1690.19,3,5,4,0.0,0.2,0,0.0,1,1,0,15,Silver,Skin Care,0
+CUST01807,Loyal Customers,74,2,1672.74,3,4,4,0.5,0.28,0,0.0,3,1,1,18,Silver,Baby Care,0
+CUST01784,Loyal Customers,67,2,1646.49,3,4,4,0.0,0.095,0,0.0,12,6,0,20,,Makeup,0
+CUST01969,Loyal Customers,80,2,1641.0,3,4,4,0.0,0.27,1,0.0,3,0,0,23,,Skin Care,0
+CUST00390,Loyal Customers,54,2,1639.43,3,4,4,0.0,0.35,1,1.0,4,2,1,5,Silver,Skin Care,1
+CUST01617,Loyal Customers,71,2,1632.85,3,4,4,0.0,0.23,1,1.0,9,4,0,6,Silver,Wellness,1
+CUST01697,Loyal Customers,62,2,1630.57,3,4,4,0.0,0.195,0,0.0,5,1,1,14,,Fragrance,0
+CUST00373,Loyal Customers,73,2,1612.89,3,4,4,0.0,0.3,0,0.0,9,4,1,20,Silver,Hair Care,1
+CUST01899,Loyal Customers,53,2,1576.16,3,4,4,0.0,0.435,1,1.0,2,1,0,7,,Hair Care,1
+CUST01889,Loyal Customers,71,2,1553.42,3,4,4,0.0,0.315,0,0.0,5,2,0,20,Silver,Fragrance,0
+CUST01869,Loyal Customers,52,3,1551.23,3,5,4,0.0,0.5,0,0.0,13,1,0,17,Silver,Baby Care,0
+CUST00308,Loyal Customers,66,2,1535.15,3,4,4,0.0,0.26,0,0.0,7,1,1,27,Platinum,Fragrance,0
+CUST00581,Loyal Customers,76,2,1527.79,3,4,4,0.0,0.185,0,0.0,0,0,0,11,Gold,Fragrance,1
+CUST01525,Loyal Customers,56,2,1514.06,3,4,4,0.0,0.235,0,0.0,1,0,0,19,,Fragrance,0
+CUST00801,Loyal Customers,76,2,1510.24,3,4,4,0.0,0.22,1,1.0,1,0,0,15,,Skin Care,1
+CUST00798,Loyal Customers,57,2,1507.09,3,4,4,0.0,0.225,0,0.0,8,4,1,5,Gold,Skin Care,0
+CUST00865,Loyal Customers,50,2,1503.11,3,4,4,0.0,0.38,1,0.0,10,2,2,15,,Hair Care,0
+CUST02384,Loyal Customers,68,2,1501.14,3,5,4,0.5,0.335,1,1.0,7,2,0,28,Silver,Wellness,0
+CUST01466,Loyal Customers,56,2,1494.87,3,4,4,0.0,0.185,0,0.0,2,1,1,4,Silver,Fragrance,1
+CUST01084,Loyal Customers,76,3,1482.72,3,5,4,0.0,0.193,0,0.0,3,1,0,25,Gold,Wellness,0
+CUST01771,Loyal Customers,58,2,1481.07,3,4,4,0.0,0.165,0,0.0,14,1,1,0,Gold,Baby Care,0
+CUST00477,Loyal Customers,60,2,1480.16,3,4,4,0.0,0.465,0,0.0,2,1,1,11,,Fragrance,0
+CUST02106,Loyal Customers,46,2,1477.23,3,4,4,0.5,0.275,1,1.0,7,3,1,14,Gold,Fragrance,0
+CUST01243,Loyal Customers,74,3,1470.48,3,5,4,0.0,0.297,0,0.0,8,4,0,14,,Skin Care,1
+CUST01514,Loyal Customers,82,3,1466.5,3,5,4,0.0,0.233,0,0.0,5,1,3,23,,Hair Care,0
+CUST01086,Loyal Customers,71,2,1458.11,3,4,4,0.5,0.33,1,1.0,8,2,0,0,Silver,Skin Care,0
+CUST01159,Loyal Customers,68,2,1438.23,3,4,4,0.0,0.32,0,0.0,2,1,0,7,,Fragrance,0
+CUST01429,Loyal Customers,53,2,1434.61,3,4,4,0.0,0.34,0,0.0,4,1,2,3,,Wellness,0
+CUST01865,Loyal Customers,60,2,1418.31,3,4,4,0.0,0.175,1,0.0,4,2,1,13,,Wellness,1
+CUST01604,Loyal Customers,49,3,1407.27,3,5,4,0.0,0.33,0,0.0,17,6,1,33,Silver,Skin Care,0
+CUST00409,Loyal Customers,58,3,1404.08,3,5,4,0.333,0.29,1,0.0,11,3,1,4,,Skin Care,1
+CUST01389,Loyal Customers,70,2,1396.82,3,4,4,0.0,0.11,0,0.0,5,1,2,3,,Hair Care,0
+CUST00377,Loyal Customers,80,3,1386.54,3,5,4,0.0,0.313,0,0.0,10,3,0,16,,Skin Care,1
+CUST02182,Loyal Customers,71,2,1385.99,3,4,4,0.0,0.35,1,1.0,5,2,0,7,,Hair Care,0
+CUST01991,Loyal Customers,65,2,1375.81,3,4,4,0.5,0.14,1,1.0,8,2,0,13,Silver,Skin Care,1
+CUST01038,Loyal Customers,52,3,1370.19,3,5,4,0.0,0.22,1,1.0,4,1,1,5,,Skin Care,1
+CUST00656,Loyal Customers,67,2,1360.96,3,4,4,0.0,0.24,0,0.0,16,3,0,6,,Skin Care,0
+CUST01453,Loyal Customers,82,2,1354.88,3,4,4,0.0,0.225,0,0.0,7,3,1,9,,Baby Care,1
+CUST01105,Loyal Customers,84,3,1353.63,3,5,4,0.0,0.21,0,0.0,6,2,1,17,,Wellness,1
+CUST01422,Loyal Customers,58,3,1353.3,3,5,4,0.333,0.2,1,1.0,3,1,0,17,Silver,Skin Care,0
+CUST01970,Loyal Customers,84,2,1351.58,3,4,4,0.0,0.12,0,0.0,14,4,2,17,Gold,Hair Care,0
+CUST00228,Loyal Customers,82,3,1343.2,3,5,4,0.0,0.33,0,0.0,6,0,2,11,Silver,Baby Care,1
+CUST01502,Loyal Customers,80,2,1331.42,3,4,4,0.5,0.205,0,0.0,15,1,1,5,,Makeup,0
+CUST01770,Loyal Customers,58,3,1327.79,3,5,4,0.333,0.24,2,1.0,2,0,0,4,Gold,Hair Care,1
+CUST00330,Loyal Customers,74,3,1307.8,3,5,4,0.0,0.33,1,0.0,1,0,0,12,Gold,Makeup,0
+CUST00538,Loyal Customers,70,2,1306.09,3,4,4,0.0,0.145,0,0.0,5,3,2,10,,Baby Care,0
+CUST01178,Loyal Customers,67,3,1298.14,3,5,4,0.0,0.32,0,0.0,10,2,1,23,,Makeup,1
+CUST01735,Loyal Customers,61,2,1287.08,3,4,4,0.5,0.215,0,0.0,6,3,1,4,,Baby Care,1
+CUST01562,Loyal Customers,51,2,1271.3,3,4,4,0.5,0.25,1,1.0,17,7,0,4,Silver,Wellness,0
+CUST01868,Loyal Customers,80,2,1267.91,3,4,4,0.0,0.26,0,0.0,4,1,1,15,,Baby Care,1
+CUST01329,Loyal Customers,61,3,1252.03,3,5,4,0.333,0.287,0,0.0,5,2,0,9,Silver,Skin Care,0
+CUST00900,Loyal Customers,58,2,1242.65,3,4,4,0.0,0.25,1,1.0,1,0,1,10,Gold,Wellness,1
+CUST00631,Loyal Customers,68,3,1238.87,3,5,4,0.0,0.49,0,0.0,0,0,0,5,Silver,Hair Care,1
+CUST01710,Loyal Customers,58,3,1236.27,3,5,4,0.0,0.41,1,1.0,10,2,1,0,Silver,Wellness,0
+CUST01215,Loyal Customers,80,2,1232.11,3,4,4,0.0,0.215,0,0.0,0,0,2,25,,Makeup,0
+CUST00691,Loyal Customers,61,2,1222.65,3,4,4,0.0,0.52,0,0.0,14,7,3,18,,Wellness,0
+CUST01002,Loyal Customers,71,2,1215.2,3,4,4,0.0,0.205,0,0.0,11,2,0,12,Silver,Hair Care,0
+CUST00923,Loyal Customers,57,2,1201.76,3,4,4,0.0,0.19,1,1.0,8,4,0,16,Silver,Skin Care,1
+CUST01954,Loyal Customers,50,2,1200.01,3,4,4,0.0,0.29,0,0.0,2,1,0,12,,Hair Care,0
+CUST00248,Loyal Customers,71,3,1182.12,3,5,4,0.0,0.31,0,0.0,2,0,0,15,,Skin Care,0
+CUST00914,Loyal Customers,36,2,1175.85,4,4,3,0.0,0.39,0,0.0,13,1,0,8,Gold,Skin Care,0
+CUST00957,Loyal Customers,37,2,1174.32,4,4,3,0.0,0.275,0,0.0,5,2,0,6,,Skin Care,0
+CUST02398,Loyal Customers,49,2,1168.26,3,5,3,0.0,0.295,0,0.0,4,1,0,10,,Hair Care,0
+CUST01695,Loyal Customers,72,3,1167.59,3,5,3,0.0,0.297,0,0.0,22,12,4,2,Gold,Hair Care,0
+CUST01290,Loyal Customers,53,2,1164.42,3,4,3,0.0,0.26,0,0.0,9,0,0,15,,Makeup,0
+CUST00281,Loyal Customers,35,2,1161.06,4,4,3,0.0,0.335,0,0.0,3,1,0,9,,Wellness,1
+CUST02356,Loyal Customers,34,2,1160.46,4,5,3,0.0,0.225,0,0.0,13,2,1,0,Silver,Makeup,0
+CUST00354,Loyal Customers,36,2,1158.36,4,4,3,0.0,0.365,0,0.0,4,1,1,16,,Makeup,0
+CUST00336,Loyal Customers,29,2,1156.25,4,4,3,0.0,0.135,0,0.0,5,2,0,2,,Hair Care,0
+CUST02029,Loyal Customers,80,2,1154.39,3,4,3,0.0,0.255,1,0.0,0,0,2,9,Silver,Skin Care,0
+CUST02102,Loyal Customers,17,2,1151.43,5,4,3,0.0,0.39,0,0.0,19,3,1,10,Platinum,Makeup,0
+CUST00830,Loyal Customers,19,2,1150.55,5,4,3,0.0,0.355,0,0.0,11,2,1,6,,Skin Care,0
+CUST00442,Loyal Customers,69,3,1148.99,3,5,3,0.0,0.387,0,0.0,2,1,0,22,Gold,Hair Care,1
+CUST01619,Loyal Customers,2,3,1148.84,5,5,3,0.0,0.36,0,0.0,8,2,1,5,,Makeup,0
+CUST01304,Loyal Customers,27,2,1145.58,4,4,3,0.0,0.17,0,0.0,8,3,0,0,Silver,Hair Care,0
+CUST02178,Loyal Customers,36,2,1144.85,4,4,3,0.5,0.45,1,1.0,9,2,1,11,,Fragrance,0
+CUST01081,Loyal Customers,19,2,1142.41,5,4,3,0.0,0.31,0,0.0,0,0,1,19,,Fragrance,0
+CUST02378,Loyal Customers,2,2,1141.79,5,5,3,0.0,0.315,0,0.0,13,3,0,0,Platinum,Fragrance,0
+CUST00616,Loyal Customers,36,2,1139.91,4,4,3,0.0,0.165,1,1.0,10,4,0,16,,Wellness,1
+CUST01582,Loyal Customers,58,2,1139.38,3,4,3,0.5,0.235,1,1.0,5,1,1,14,,Skin Care,0
+CUST01930,Loyal Customers,19,2,1131.91,5,4,3,0.0,0.21,0,0.0,2,1,0,12,,Skin Care,0
+CUST01375,Loyal Customers,64,2,1131.64,3,4,3,0.0,0.245,0,0.0,4,2,3,27,Silver,Skin Care,0
+CUST00758,Loyal Customers,78,3,1129.62,3,5,3,0.0,0.31,0,0.0,13,5,1,19,,Skin Care,0
+CUST00555,Loyal Customers,45,2,1122.75,4,4,3,0.0,0.135,1,1.0,3,1,1,2,Gold,Baby Care,0
+CUST01775,Loyal Customers,49,2,1120.32,3,4,3,0.0,0.045,1,1.0,6,1,0,14,,Hair Care,0
+CUST01629,Loyal Customers,81,2,1120.0,3,4,3,0.0,0.295,0,0.0,1,0,0,18,Silver,Baby Care,1
+CUST00744,Loyal Customers,65,2,1108.58,3,4,3,0.0,0.14,0,0.0,2,1,2,25,,Baby Care,1
+CUST01912,Loyal Customers,43,2,1106.5,4,4,3,0.0,0.345,0,0.0,13,2,0,10,,Skin Care,0
+CUST02130,Loyal Customers,84,2,1106.1,3,4,3,0.0,0.335,1,1.0,4,1,0,9,Silver,Baby Care,1
+CUST01584,Loyal Customers,0,2,1098.94,5,4,3,0.0,0.28,0,0.0,6,0,0,0,,Makeup,0
+CUST01444,Loyal Customers,32,2,1096.85,4,4,3,0.0,0.375,0,0.0,2,1,1,3,,Hair Care,1
+CUST02200,Loyal Customers,3,3,1089.4,5,5,3,0.0,0.407,0,0.0,5,1,0,9,,Skin Care,0
+CUST01409,Loyal Customers,26,3,1087.52,4,5,3,0.0,0.447,0,0.0,1,0,0,0,Gold,Wellness,0
+CUST00704,Loyal Customers,22,2,1084.34,4,4,3,0.0,0.345,0,0.0,12,4,0,0,,Skin Care,1
+CUST01343,Loyal Customers,4,3,1079.78,5,5,3,0.0,0.173,0,0.0,3,1,0,7,,Wellness,0
+CUST02376,Loyal Customers,4,2,1078.26,5,5,3,0.0,0.29,0,0.0,1,0,0,0,,Fragrance,0
+CUST02053,Loyal Customers,61,2,1075.67,3,4,3,0.0,0.375,0,0.0,0,0,0,0,,Hair Care,0
+CUST01147,Loyal Customers,1,3,1074.03,5,5,3,0.0,0.48,0,0.0,12,5,0,3,,Fragrance,0
+CUST01783,Loyal Customers,21,2,1070.9,4,4,3,0.0,0.18,0,0.0,1,0,0,0,,Baby Care,0
+CUST00285,Loyal Customers,13,2,1070.21,5,4,3,0.0,0.38,0,0.0,10,1,0,16,,Hair Care,0
+CUST01521,Loyal Customers,10,2,1070.14,5,4,3,0.0,0.2,0,0.0,2,0,0,0,,Skin Care,0
+CUST01311,Loyal Customers,43,2,1069.71,4,4,3,0.0,0.37,0,0.0,1,0,0,19,,Hair Care,0
+CUST00986,Loyal Customers,62,2,1068.02,3,4,3,0.0,0.405,0,0.0,1,0,0,3,,Baby Care,0
+CUST01314,Loyal Customers,1,2,1066.73,5,4,3,0.0,0.28,0,0.0,5,2,0,0,,Skin Care,0
+CUST01881,Loyal Customers,8,2,1058.59,5,4,3,0.0,0.235,1,1.0,0,0,0,6,Platinum,Skin Care,0
+CUST00577,Loyal Customers,72,2,1058.36,3,4,3,0.0,0.18,0,0.0,7,1,2,26,Platinum,Hair Care,0
+CUST00984,Loyal Customers,44,2,1055.25,4,4,3,0.0,0.23,0,0.0,3,1,0,3,Silver,Hair Care,0
+CUST02103,Loyal Customers,44,2,1052.31,4,4,3,0.0,0.4,1,0.0,0,0,0,0,Platinum,Skin Care,1
+CUST01342,Loyal Customers,84,2,1049.9,3,4,3,0.0,0.25,0,0.0,10,1,0,23,,Skin Care,1
+CUST01354,Loyal Customers,2,2,1041.99,5,4,3,0.0,0.355,1,0.0,10,1,0,0,Platinum,Makeup,0
+CUST00714,Loyal Customers,40,3,1036.94,4,5,3,0.333,0.497,1,1.0,2,1,1,0,Silver,Hair Care,0
+CUST00433,Loyal Customers,36,2,1032.26,4,4,3,0.0,0.435,1,0.0,10,1,0,6,Silver,Fragrance,0
+CUST01601,Loyal Customers,49,2,1021.85,3,4,3,0.0,0.21,1,0.0,6,3,0,1,Gold,Fragrance,0
+CUST00416,Loyal Customers,28,2,1020.28,4,4,3,0.0,0.285,1,0.0,4,1,0,11,Silver,Makeup,0
+CUST00534,Loyal Customers,74,2,1020.2,3,4,3,0.0,0.1,0,0.0,4,2,0,18,Silver,Skin Care,1
+CUST01149,Loyal Customers,72,2,1019.31,3,4,3,0.0,0.36,0,0.0,0,0,0,20,Silver,Skin Care,0
+CUST01560,Loyal Customers,8,2,1018.83,5,4,3,0.5,0.345,0,0.0,14,6,2,6,,Wellness,0
+CUST02292,Loyal Customers,4,2,1017.41,5,5,3,0.5,0.34,1,1.0,2,1,0,4,,Hair Care,1
+CUST01076,Loyal Customers,83,2,1016.25,3,4,3,0.0,0.295,0,0.0,2,1,0,6,Silver,Fragrance,0
+CUST01142,Loyal Customers,40,2,1015.42,4,4,3,0.0,0.26,0,0.0,19,1,1,6,Silver,Skin Care,0
+CUST00724,Loyal Customers,8,2,1014.94,5,4,3,0.0,0.12,0,0.0,8,3,2,0,Silver,Skin Care,0
+CUST01021,Loyal Customers,15,2,1013.42,5,4,3,0.5,0.36,1,1.0,6,1,2,0,,Wellness,0
+CUST01662,Loyal Customers,33,2,1004.65,4,4,3,0.0,0.215,0,0.0,3,2,0,6,,Makeup,1
+CUST00406,Loyal Customers,10,3,997.27,5,5,3,0.0,0.343,1,0.0,10,1,0,5,,Hair Care,0
+CUST02124,Loyal Customers,40,2,995.22,4,4,3,0.0,0.435,0,0.0,15,2,4,6,Silver,Baby Care,0
+CUST00831,Loyal Customers,6,2,994.83,5,4,3,0.0,0.375,2,1.0,11,4,1,0,Platinum,Baby Care,0
+CUST01382,Loyal Customers,4,2,987.37,5,4,3,0.5,0.19,1,1.0,5,1,1,0,,Skin Care,1
+CUST02050,Loyal Customers,15,2,985.3,5,4,3,0.0,0.425,1,0.0,4,2,2,0,,Makeup,0
+CUST00557,Loyal Customers,16,2,977.03,5,4,3,0.0,0.2,0,0.0,17,6,1,16,Silver,Skin Care,0
+CUST01931,Loyal Customers,10,2,975.78,5,4,3,0.0,0.32,0,0.0,11,4,0,6,,Baby Care,0
+CUST02203,Loyal Customers,52,2,973.8,3,4,3,0.0,0.38,0,0.0,3,1,2,2,,Hair Care,0
+CUST01236,Loyal Customers,6,3,971.97,5,5,3,0.0,0.31,0,0.0,8,3,0,0,Gold,Hair Care,0
+CUST00769,Loyal Customers,18,2,971.74,5,4,3,0.0,0.275,0,0.0,2,0,0,0,Silver,Skin Care,1
+CUST00498,Loyal Customers,24,2,970.31,4,4,3,0.0,0.145,0,0.0,3,1,0,0,,Baby Care,0
+CUST01173,Loyal Customers,78,2,969.44,3,4,3,0.0,0.23,0,0.0,9,2,0,18,,Fragrance,0
+CUST00270,Loyal Customers,75,2,968.72,3,4,3,0.0,0.24,0,0.0,8,4,2,7,Silver,Skin Care,0
+CUST00750,Loyal Customers,49,2,962.3,3,4,3,0.0,0.39,0,0.0,8,3,1,4,,Skin Care,0
+CUST01474,Loyal Customers,61,2,959.29,3,4,3,0.5,0.205,2,1.0,8,1,0,0,,Hair Care,1
+CUST02295,Loyal Customers,24,2,958.62,4,5,3,0.0,0.35,1,0.0,3,0,0,0,,Baby Care,0
+CUST00715,Loyal Customers,25,3,954.63,4,5,3,0.0,0.517,0,0.0,4,1,0,14,Silver,Baby Care,0
+CUST00668,Loyal Customers,42,2,952.41,4,4,3,0.0,0.16,0,0.0,3,2,0,10,,Baby Care,1
+CUST02315,Loyal Customers,39,2,952.22,4,5,3,0.0,0.19,1,1.0,12,5,0,22,,Skin Care,0
+CUST00876,Loyal Customers,36,2,938.71,4,4,3,0.0,0.39,1,1.0,6,2,1,13,,Wellness,1
+CUST00852,Loyal Customers,66,2,935.26,3,4,3,0.0,0.39,0,0.0,1,0,1,15,Gold,Makeup,0
+CUST00481,Loyal Customers,43,2,934.12,4,4,3,0.0,0.19,0,0.0,10,2,1,4,Gold,Skin Care,0
+CUST01916,Loyal Customers,10,2,934.02,5,4,3,0.0,0.29,0,0.0,3,1,1,0,Silver,Hair Care,0
+CUST00619,Loyal Customers,2,2,925.36,5,4,3,0.0,0.215,0,0.0,8,3,0,12,,Skin Care,0
+CUST02259,Loyal Customers,42,2,917.25,4,4,3,0.0,0.3,0,0.0,17,8,1,8,Gold,Fragrance,0
+CUST01860,Loyal Customers,1,2,914.93,5,4,3,0.5,0.135,2,0.5,9,3,0,19,,Hair Care,0
+CUST01753,Loyal Customers,43,2,912.81,4,4,3,0.0,0.21,0,0.0,4,1,0,6,Gold,Skin Care,0
+CUST01580,Loyal Customers,18,2,912.24,5,4,3,0.0,0.315,0,0.0,14,1,1,10,,Baby Care,0
+CUST01336,Loyal Customers,1,2,910.67,5,4,3,0.0,0.23,0,0.0,0,0,0,0,Gold,Skin Care,1
+CUST00973,Loyal Customers,22,2,908.68,4,4,3,0.0,0.21,0,0.0,4,1,0,4,Silver,Skin Care,0
+CUST02335,Loyal Customers,40,2,902.71,4,5,3,0.0,0.2,0,0.0,7,3,1,13,,Fragrance,0
+CUST01103,Loyal Customers,76,2,899.6,3,4,3,0.0,0.16,1,1.0,0,0,1,15,,Makeup,1
+CUST01064,Loyal Customers,6,2,898.36,5,4,3,0.0,0.155,0,0.0,9,5,0,14,Silver,Baby Care,0
+CUST02209,Loyal Customers,22,2,890.68,4,4,3,0.0,0.27,0,0.0,11,3,0,0,,Wellness,0
+CUST01622,Loyal Customers,15,2,888.17,5,4,3,0.0,0.44,0,0.0,6,1,2,4,,Baby Care,0
+CUST01016,Loyal Customers,0,2,879.15,5,4,3,0.0,0.245,0,0.0,6,3,0,1,Gold,Makeup,0
+CUST02250,Loyal Customers,15,2,878.2,5,4,3,1.0,0.41,2,1.0,10,1,0,18,Silver,Hair Care,0
+CUST01967,Loyal Customers,28,2,874.98,4,4,3,0.0,0.19,1,0.0,12,2,0,2,,Fragrance,1
+CUST01449,Loyal Customers,3,2,874.09,5,4,3,0.0,0.315,1,1.0,5,1,2,0,,Wellness,0
+CUST02077,Loyal Customers,78,2,869.81,3,4,3,0.0,0.345,0,0.0,3,1,0,27,Silver,Wellness,1
+CUST01293,Loyal Customers,15,2,866.63,5,4,3,0.0,0.38,0,0.0,0,0,0,1,Gold,Hair Care,0
+CUST00478,Loyal Customers,31,2,862.04,4,4,3,0.0,0.395,0,0.0,8,3,1,0,Silver,Wellness,0
+CUST01633,Loyal Customers,55,2,859.67,3,4,3,0.0,0.39,1,1.0,3,1,1,19,,Makeup,0
+CUST01727,Loyal Customers,1,2,845.58,5,4,3,0.0,0.32,0,0.0,13,5,0,1,Silver,Skin Care,0
+CUST02237,Loyal Customers,38,2,841.55,4,4,3,0.0,0.27,0,0.0,10,2,2,0,Gold,Fragrance,0
+CUST01423,Loyal Customers,41,2,840.35,4,4,3,0.0,0.29,0,0.0,5,2,0,11,Silver,Skin Care,0
+CUST00877,Loyal Customers,63,2,831.49,3,4,3,0.0,0.23,0,0.0,7,1,0,24,Silver,Makeup,1
+CUST02360,Loyal Customers,39,2,830.94,4,5,3,0.0,0.365,0,0.0,5,2,1,12,,Wellness,1
+CUST00475,Loyal Customers,39,2,822.87,4,4,3,0.0,0.145,0,0.0,2,1,0,6,,Makeup,0
+CUST00289,Loyal Customers,5,2,811.06,5,4,3,0.0,0.36,0,0.0,5,1,0,0,,Baby Care,0
+CUST00428,Loyal Customers,74,2,810.98,3,4,3,0.0,0.32,0,0.0,1,0,0,10,,Fragrance,0
+CUST01493,Loyal Customers,10,2,807.45,5,4,3,0.0,0.26,0,0.0,0,0,0,16,,Skin Care,0
+CUST01156,Loyal Customers,7,2,807.15,5,4,3,0.0,0.39,0,0.0,5,2,0,5,Platinum,Hair Care,0
+CUST01754,Loyal Customers,13,2,806.9,5,4,3,0.0,0.25,0,0.0,4,1,1,0,,Hair Care,0
+CUST01274,Loyal Customers,25,2,802.94,4,4,3,0.0,0.415,0,0.0,15,6,0,0,Gold,Skin Care,0
+CUST00696,Loyal Customers,40,2,796.15,4,4,3,0.0,0.315,0,0.0,1,0,0,8,Silver,Wellness,0
+CUST01278,Loyal Customers,65,2,791.53,3,4,3,0.0,0.225,0,0.0,1,0,0,6,Silver,Wellness,0
+CUST02294,Loyal Customers,19,2,785.84,5,5,3,0.5,0.34,1,1.0,1,1,1,7,Silver,Skin Care,0
+CUST01483,Loyal Customers,7,2,783.94,5,4,3,0.5,0.34,0,0.0,5,2,0,7,Silver,Baby Care,0
+CUST01133,Loyal Customers,36,2,779.15,4,4,3,0.0,0.3,0,0.0,9,5,0,2,,Makeup,1
+CUST02336,Loyal Customers,78,2,777.17,3,5,3,0.0,0.225,0,0.0,13,7,2,4,,Fragrance,0
+CUST01838,Loyal Customers,64,2,775.96,3,4,3,0.0,0.285,0,0.0,7,3,0,16,,Baby Care,1
+CUST02153,Loyal Customers,78,2,775.08,3,4,3,0.0,0.41,1,1.0,3,0,0,12,,Wellness,1
+CUST00954,Loyal Customers,25,2,769.86,4,4,3,0.0,0.475,0,0.0,12,5,2,5,,Fragrance,0
+CUST01267,Loyal Customers,58,2,769.57,3,4,3,0.0,0.25,1,1.0,2,1,1,26,Silver,Hair Care,0
+CUST00382,Loyal Customers,45,2,766.55,4,4,3,0.0,0.105,0,0.0,6,2,0,7,Gold,Baby Care,0
+CUST01257,Loyal Customers,27,2,765.27,4,4,3,0.5,0.28,1,1.0,4,0,0,4,Silver,Makeup,1
+CUST01999,Loyal Customers,70,2,762.25,3,4,3,0.0,0.34,0,0.0,4,0,1,14,Gold,Baby Care,1
+CUST00554,Loyal Customers,7,2,750.58,5,4,3,0.0,0.45,0,0.0,10,3,0,8,Platinum,Baby Care,0
+CUST00955,Loyal Customers,63,2,748.92,3,4,3,0.0,0.145,0,0.0,4,1,0,16,,Hair Care,1
+CUST01000,Loyal Customers,52,2,746.93,3,4,3,0.0,0.325,0,0.0,3,1,0,19,,Baby Care,0
+CUST00799,Loyal Customers,56,2,738.93,3,4,3,0.0,0.365,0,0.0,2,1,0,7,Gold,Hair Care,1
+CUST01380,Loyal Customers,44,2,729.75,4,4,3,0.0,0.285,0,0.0,1,0,1,11,,Hair Care,0
+CUST01556,Loyal Customers,37,2,729.47,4,4,3,0.0,0.27,0,0.0,1,0,2,0,,Hair Care,0
+CUST00540,Loyal Customers,56,2,718.07,3,4,3,0.0,0.265,0,0.0,3,1,0,16,Gold,Hair Care,0
+CUST00644,Loyal Customers,78,2,715.36,3,4,3,0.0,0.285,0,0.0,0,0,3,25,,Baby Care,1
+CUST01625,Loyal Customers,10,2,679.18,5,4,2,0.0,0.27,1,0.0,7,1,1,3,Silver,Skin Care,0
+CUST00657,Loyal Customers,63,2,674.97,3,4,2,0.5,0.38,1,1.0,5,2,1,8,Silver,Hair Care,1
+CUST01209,Loyal Customers,14,2,674.55,5,4,2,0.0,0.41,0,0.0,5,2,1,1,,Skin Care,0
+CUST01465,Loyal Customers,10,2,670.57,5,4,2,0.0,0.335,0,0.0,16,4,0,0,,Baby Care,0
+CUST02165,Loyal Customers,39,2,667.69,4,4,2,0.0,0.185,0,0.0,3,0,0,0,,Wellness,0
+CUST02005,Loyal Customers,7,2,660.44,5,4,2,0.0,0.235,0,0.0,6,3,2,0,,Skin Care,0
+CUST00531,Loyal Customers,43,2,648.41,4,4,2,0.0,0.48,1,0.0,1,0,0,19,,Hair Care,1
+CUST01501,Loyal Customers,66,2,646.43,3,4,2,0.0,0.51,2,1.0,6,1,0,7,,Skin Care,1
+CUST00959,Loyal Customers,63,2,644.14,3,4,2,0.5,0.38,0,0.0,0,0,0,20,Silver,Hair Care,1
+CUST01888,Loyal Customers,27,3,626.1,4,5,2,0.0,0.487,0,0.0,3,1,1,3,Gold,Baby Care,0
+CUST01546,Loyal Customers,22,2,599.02,4,4,2,0.0,0.42,2,0.5,4,1,1,0,,Wellness,0
+CUST01902,Loyal Customers,53,2,549.93,3,4,2,0.0,0.48,0,0.0,1,0,0,19,Silver,Skin Care,0
+CUST00965,Loyal Customers,8,2,507.14,5,4,2,0.0,0.31,2,0.5,5,1,0,1,Silver,Fragrance,0
+CUST01197,Loyal Customers,77,2,406.22,3,4,2,0.0,0.46,0,0.0,3,0,3,18,,Baby Care,1
+CUST00427,Loyal Customers,1,2,331.53,5,4,1,0.5,0.415,1,1.0,4,2,0,6,Silver,Skin Care,1
+CUST00042,Service-Recovery Needed,87,5,4306.0,2,5,5,0.0,0.2,2,0.5,3,1,2,14,Silver,Hair Care,0
+CUST01976,Service-Recovery Needed,100,4,3483.16,2,5,5,0.25,0.152,1,1.0,15,8,1,25,,Baby Care,0
+CUST00208,Service-Recovery Needed,91,4,3282.3,2,5,5,0.0,0.18,1,1.0,2,1,1,24,,Fragrance,1
+CUST00197,Service-Recovery Needed,15,2,2989.16,5,3,5,0.0,0.305,1,1.0,11,1,0,10,Silver,Makeup,0
+CUST01073,Service-Recovery Needed,80,1,2726.65,3,2,5,1.0,0.13,1,1.0,5,1,0,29,,Makeup,1
+CUST01495,Service-Recovery Needed,89,3,2084.73,2,5,5,0.0,0.26,1,1.0,0,0,0,7,Silver,Skin Care,0
+CUST00071,Service-Recovery Needed,32,1,2062.5,4,1,5,0.0,0.08,1,1.0,1,0,2,12,,Hair Care,1
+CUST01255,Service-Recovery Needed,78,1,2060.75,3,2,5,0.0,0.11,1,1.0,8,2,0,15,,Baby Care,0
+CUST01116,Service-Recovery Needed,54,1,2054.97,3,2,5,0.0,0.24,1,1.0,7,3,0,17,,Hair Care,0
+CUST02199,Service-Recovery Needed,96,3,2042.03,2,5,5,0.333,0.2,1,1.0,3,1,0,16,,Skin Care,1
+CUST01780,Service-Recovery Needed,5,1,2015.96,5,3,5,0.0,0.29,1,1.0,8,4,0,0,,Wellness,0
+CUST01576,Service-Recovery Needed,82,1,1953.76,3,3,5,1.0,0.1,1,1.0,10,3,0,23,Silver,Makeup,1
+CUST00938,Service-Recovery Needed,26,1,1882.4,4,2,4,0.0,0.4,1,1.0,2,1,0,0,,Skin Care,1
+CUST00188,Service-Recovery Needed,29,2,1880.31,4,3,4,0.0,0.23,1,1.0,11,1,0,5,Gold,Fragrance,1
+CUST00987,Service-Recovery Needed,7,1,1720.99,5,2,4,0.0,0.31,1,1.0,2,1,0,0,Gold,Makeup,0
+CUST00139,Service-Recovery Needed,28,2,1715.4,4,3,4,0.0,0.295,2,1.0,5,3,0,10,,Skin Care,0
+CUST01653,Service-Recovery Needed,87,2,1706.87,2,4,4,0.0,0.21,1,1.0,0,0,0,5,Silver,Skin Care,1
+CUST00936,Service-Recovery Needed,35,1,1697.0,4,2,4,0.0,0.14,1,1.0,3,2,1,3,Silver,Fragrance,0
+CUST01398,Service-Recovery Needed,57,1,1672.19,3,2,4,1.0,0.12,1,1.0,6,3,0,0,,Skin Care,1
+CUST00178,Service-Recovery Needed,5,2,1583.88,5,3,4,1.0,0.165,2,1.0,10,3,0,0,,Baby Care,0
+CUST00034,Service-Recovery Needed,50,2,1460.21,3,3,4,0.0,0.185,1,1.0,7,4,2,0,Gold,Hair Care,0
+CUST01247,Service-Recovery Needed,3,1,1439.66,5,2,4,0.0,0.24,1,1.0,12,5,2,0,,Skin Care,0
+CUST00216,Service-Recovery Needed,48,1,1349.42,3,1,4,1.0,0.27,1,1.0,7,2,0,16,Silver,Fragrance,1
+CUST01968,Service-Recovery Needed,59,1,1323.58,3,3,4,1.0,0.19,1,1.0,2,0,1,3,Platinum,Makeup,1
+CUST02358,Service-Recovery Needed,72,1,1296.04,3,3,4,0.0,0.32,1,1.0,1,0,1,0,Silver,Skin Care,1
+CUST00196,Service-Recovery Needed,24,2,1272.38,4,3,4,0.0,0.28,1,1.0,1,0,0,12,,Skin Care,1
+CUST00213,Service-Recovery Needed,86,1,1266.34,2,1,4,1.0,0.09,1,1.0,2,0,0,15,,Hair Care,1
+CUST00597,Service-Recovery Needed,52,1,1256.0,3,2,4,0.0,0.35,1,1.0,0,0,0,9,Silver,Hair Care,1
+CUST00397,Service-Recovery Needed,79,1,1203.27,3,1,4,0.0,0.3,1,1.0,3,1,2,22,,Skin Care,1
+CUST01421,Service-Recovery Needed,46,1,1155.37,4,2,3,1.0,0.25,1,1.0,16,8,0,30,,Skin Care,1
+CUST00529,Service-Recovery Needed,63,1,1129.52,3,2,3,0.0,0.24,1,1.0,11,3,2,0,,Skin Care,0
+CUST00747,Service-Recovery Needed,11,1,1123.87,5,2,3,0.0,0.31,1,1.0,13,3,0,7,,Hair Care,0
+CUST00108,Service-Recovery Needed,44,1,1074.5,4,1,3,1.0,0.22,1,1.0,5,0,0,11,,Skin Care,1
+CUST00021,Service-Recovery Needed,77,2,1059.3,3,3,3,0.0,0.435,1,1.0,3,1,0,18,Silver,Makeup,1
+CUST00251,Service-Recovery Needed,41,1,966.73,4,1,3,1.0,0.37,1,1.0,14,6,0,9,,Wellness,1
+CUST00556,Service-Recovery Needed,26,1,936.16,4,2,3,0.0,0.25,1,1.0,1,0,0,0,,Makeup,1
+CUST00144,Service-Recovery Needed,86,2,928.58,2,3,3,0.0,0.295,1,1.0,8,3,2,17,Gold,Skin Care,0
+CUST01057,Service-Recovery Needed,2,1,916.36,5,2,3,0.0,0.18,1,1.0,3,1,2,10,,Baby Care,0
+CUST01431,Service-Recovery Needed,12,1,903.63,5,2,3,1.0,0.12,1,1.0,6,2,1,5,Silver,Baby Care,1
+CUST00338,Service-Recovery Needed,12,1,887.38,5,1,3,1.0,0.27,1,1.0,6,2,0,8,,Skin Care,0
+CUST01111,Service-Recovery Needed,95,2,876.58,2,4,3,0.0,0.29,1,1.0,1,0,1,17,,Fragrance,1
+CUST00705,Service-Recovery Needed,12,1,872.61,5,2,3,1.0,0.0,1,1.0,1,0,0,5,,Wellness,1
+CUST00246,Service-Recovery Needed,52,2,852.1,3,3,3,0.0,0.24,1,1.0,6,3,1,13,Silver,Makeup,0
+CUST01087,Service-Recovery Needed,2,1,839.43,5,2,3,1.0,0.3,1,1.0,2,0,1,0,Silver,Wellness,1
+CUST01219,Service-Recovery Needed,86,2,832.04,2,4,3,0.0,0.35,1,1.0,5,1,0,20,,Wellness,0
+CUST00074,Service-Recovery Needed,7,1,824.34,5,1,3,1.0,0.23,1,1.0,14,3,1,22,Platinum,Baby Care,0
+CUST01872,Service-Recovery Needed,41,1,817.34,4,3,3,0.0,0.05,1,1.0,4,1,0,4,,Skin Care,0
+CUST00375,Service-Recovery Needed,85,2,812.45,2,4,3,0.0,0.435,1,1.0,2,1,0,17,,Hair Care,1
+CUST00083,Service-Recovery Needed,89,2,806.87,2,3,3,0.5,0.335,1,1.0,9,2,0,17,,Skin Care,1
+CUST02257,Service-Recovery Needed,60,1,791.33,3,3,3,0.0,0.38,1,1.0,3,1,0,2,Silver,Baby Care,1
+CUST01586,Service-Recovery Needed,25,1,788.8,4,3,3,0.0,0.25,1,1.0,7,1,1,0,,Makeup,0
+CUST02227,Service-Recovery Needed,28,1,778.26,4,3,3,0.0,0.31,1,1.0,4,1,0,14,,Hair Care,1
+CUST00845,Service-Recovery Needed,96,1,777.67,2,2,3,0.0,0.56,1,1.0,4,1,0,20,,Makeup,1
+CUST02391,Service-Recovery Needed,52,1,767.26,3,3,3,0.0,0.32,1,1.0,1,0,0,18,,Skin Care,1
+CUST00985,Service-Recovery Needed,85,1,734.6,2,2,3,0.0,0.15,1,1.0,5,0,0,20,,Baby Care,1
+CUST01879,Service-Recovery Needed,24,1,709.74,4,3,3,1.0,0.14,1,1.0,5,1,2,4,Gold,Baby Care,1
+CUST01763,Service-Recovery Needed,8,1,705.53,5,3,3,1.0,0.0,1,1.0,3,2,0,0,,Hair Care,1
+CUST01259,Service-Recovery Needed,94,1,694.35,2,2,3,1.0,0.32,1,1.0,0,0,0,10,Silver,Skin Care,1
+CUST00932,Service-Recovery Needed,83,1,688.68,3,2,2,1.0,0.2,1,1.0,12,3,0,29,Gold,Baby Care,1
+CUST01799,Service-Recovery Needed,74,1,659.32,3,3,2,0.0,0.15,1,1.0,0,0,0,12,Silver,Baby Care,1
+CUST00195,Service-Recovery Needed,23,1,654.27,4,1,2,0.0,0.17,1,1.0,5,3,0,0,,Wellness,0
+CUST00903,Service-Recovery Needed,42,1,632.18,4,2,2,0.0,0.34,1,1.0,13,6,0,11,Silver,Fragrance,1
+CUST01725,Service-Recovery Needed,44,1,632.03,4,3,2,0.0,0.24,1,1.0,8,4,0,20,Silver,Hair Care,1
+CUST01225,Service-Recovery Needed,97,1,620.28,2,2,2,0.0,0.03,1,1.0,3,2,0,13,,Skin Care,1
+CUST01353,Service-Recovery Needed,73,1,597.26,3,2,2,0.0,0.23,1,1.0,1,0,1,19,,Skin Care,0
+CUST01691,Service-Recovery Needed,89,1,591.46,2,3,2,1.0,0.31,1,1.0,8,1,0,17,Gold,Skin Care,1
+CUST01131,Service-Recovery Needed,22,1,590.57,4,2,2,0.0,0.31,1,1.0,4,1,2,4,,Makeup,0
+CUST02303,Service-Recovery Needed,24,1,590.19,4,3,2,1.0,0.01,1,1.0,12,6,0,0,,Wellness,0
+CUST01814,Service-Recovery Needed,43,1,579.84,4,3,2,0.0,0.24,1,1.0,6,0,0,6,,Hair Care,0
+CUST02160,Service-Recovery Needed,3,1,579.07,5,3,2,0.0,0.25,1,1.0,2,1,0,0,,Wellness,0
+CUST00310,Service-Recovery Needed,22,1,578.27,4,1,2,1.0,0.2,1,1.0,5,2,0,8,,Hair Care,0
+CUST02296,Service-Recovery Needed,73,1,576.15,3,3,2,0.0,0.22,1,1.0,11,4,1,3,,Skin Care,0
+CUST01852,Service-Recovery Needed,48,1,572.93,3,3,2,0.0,0.18,1,1.0,2,0,3,0,Silver,Fragrance,1
+CUST00490,Service-Recovery Needed,7,1,557.54,5,2,2,1.0,0.13,1,1.0,8,4,1,11,,Hair Care,0
+CUST02070,Service-Recovery Needed,80,1,557.51,3,3,2,0.0,0.32,1,1.0,11,4,2,32,,Skin Care,1
+CUST00968,Service-Recovery Needed,98,1,551.82,2,2,2,0.0,0.35,1,1.0,12,2,0,4,,Baby Care,1
+CUST00575,Service-Recovery Needed,83,1,548.72,3,2,2,0.0,0.3,1,1.0,6,2,1,32,Silver,Hair Care,1
+CUST00738,Service-Recovery Needed,78,1,545.24,3,2,2,1.0,0.18,1,1.0,8,1,2,25,Silver,Baby Care,1
+CUST01351,Service-Recovery Needed,30,1,542.87,4,2,2,1.0,0.42,1,1.0,7,1,0,0,,Fragrance,1
+CUST01858,Service-Recovery Needed,20,1,522.62,4,3,2,0.0,0.2,1,1.0,9,3,1,4,,Skin Care,0
+CUST00357,Service-Recovery Needed,42,1,513.15,4,1,2,0.0,0.29,1,1.0,9,4,1,2,Silver,Skin Care,1
+CUST01866,Service-Recovery Needed,70,1,510.52,3,3,2,0.0,0.27,1,1.0,16,2,0,0,,Skin Care,1
+CUST01091,Service-Recovery Needed,87,1,505.4,2,2,2,0.0,0.29,1,1.0,7,2,0,8,,Hair Care,1
+CUST02249,Service-Recovery Needed,75,1,502.63,3,3,2,0.0,0.32,1,1.0,10,2,0,28,Platinum,Hair Care,1
+CUST02090,Service-Recovery Needed,80,1,483.82,3,3,2,1.0,0.2,1,1.0,1,0,0,6,Silver,Fragrance,1
+CUST00190,Service-Recovery Needed,6,1,482.88,5,1,2,0.0,0.13,1,1.0,6,1,0,5,,Hair Care,0
+CUST01369,Service-Recovery Needed,24,1,477.43,4,2,2,1.0,0.2,1,1.0,10,4,2,11,Silver,Baby Care,0
+CUST01268,Service-Recovery Needed,19,1,471.22,5,2,2,1.0,0.06,1,1.0,5,2,2,2,,Hair Care,1
+CUST00767,Service-Recovery Needed,75,1,468.97,3,2,2,0.0,0.32,1,1.0,7,1,3,18,Gold,Wellness,1
+CUST00790,Service-Recovery Needed,78,1,458.83,3,2,2,0.0,0.19,1,1.0,9,4,1,20,Gold,Baby Care,1
+CUST00771,Service-Recovery Needed,90,1,456.76,2,2,2,0.0,0.41,1,1.0,8,2,0,0,Gold,Wellness,1
+CUST01414,Service-Recovery Needed,30,1,453.66,4,2,2,0.0,0.34,1,1.0,10,3,1,17,Silver,Makeup,0
+CUST00620,Service-Recovery Needed,90,1,449.48,2,2,2,0.0,0.26,1,1.0,17,5,2,30,Silver,Skin Care,0
+CUST01831,Service-Recovery Needed,11,1,448.22,5,3,2,0.0,0.21,1,1.0,13,6,0,3,,Fragrance,0
+CUST00615,Service-Recovery Needed,34,1,446.03,4,2,2,1.0,0.17,1,1.0,4,1,1,6,,Baby Care,1
+CUST00808,Service-Recovery Needed,53,1,444.73,3,2,2,0.0,0.39,1,1.0,16,2,0,21,Silver,Hair Care,0
+CUST00429,Service-Recovery Needed,6,1,432.48,5,2,2,0.0,0.26,1,1.0,13,2,2,9,Silver,Hair Care,0
+CUST00867,Service-Recovery Needed,15,1,424.64,5,2,2,0.0,0.55,1,1.0,6,3,0,22,,Skin Care,1
+CUST00363,Service-Recovery Needed,27,1,413.99,4,1,2,0.0,0.32,1,1.0,2,1,0,5,,Makeup,0
+CUST02037,Service-Recovery Needed,1,1,405.47,5,3,2,1.0,0.19,1,1.0,3,0,1,2,Gold,Makeup,1
+CUST00394,Service-Recovery Needed,1,1,404.19,5,1,2,0.0,0.21,1,1.0,12,2,0,4,Gold,Fragrance,0
+CUST00732,Service-Recovery Needed,6,1,402.61,5,2,2,0.0,0.13,1,1.0,6,2,1,4,,Hair Care,0
+CUST00728,Service-Recovery Needed,66,1,396.38,3,2,2,1.0,0.22,1,1.0,6,1,0,17,,Makeup,1
+CUST01377,Service-Recovery Needed,9,1,387.27,5,2,2,0.0,0.39,1,1.0,10,1,0,0,,Makeup,0
+CUST01367,Service-Recovery Needed,56,1,363.62,3,2,1,0.0,0.23,1,1.0,8,2,1,16,Silver,Skin Care,1
+CUST00702,Service-Recovery Needed,77,1,357.55,3,2,1,0.0,0.11,1,1.0,2,0,0,16,Silver,Fragrance,1
+CUST00962,Service-Recovery Needed,22,1,349.41,4,2,1,1.0,0.26,1,1.0,9,2,0,19,,Baby Care,1
+CUST00368,Service-Recovery Needed,55,1,348.81,3,1,1,1.0,0.25,1,1.0,7,2,0,12,,Skin Care,1
+CUST02022,Service-Recovery Needed,44,1,329.75,4,3,1,0.0,0.44,1,1.0,1,0,0,4,,Makeup,0
+CUST01555,Service-Recovery Needed,30,1,329.17,4,3,1,0.0,0.28,1,1.0,5,1,2,9,,Wellness,0
+CUST00440,Service-Recovery Needed,64,1,325.03,3,2,1,0.0,0.56,1,1.0,5,3,0,8,Silver,Skin Care,1
+CUST02387,Service-Recovery Needed,97,1,324.03,2,3,1,0.0,0.28,1,1.0,9,4,2,23,,Hair Care,0
+CUST02254,Service-Recovery Needed,91,1,321.87,2,3,1,0.0,0.35,1,1.0,4,2,0,9,Silver,Fragrance,1
+CUST00853,Service-Recovery Needed,61,1,318.94,3,2,1,0.0,0.47,1,1.0,9,3,0,13,,Baby Care,1
+CUST00414,Service-Recovery Needed,3,1,311.44,5,2,1,1.0,0.32,1,1.0,5,3,1,0,,Baby Care,1
+CUST01270,Service-Recovery Needed,57,1,309.87,3,2,1,0.0,0.43,1,1.0,4,2,0,20,,Skin Care,0
+CUST02282,Service-Recovery Needed,7,1,300.59,5,3,1,0.0,0.29,1,1.0,1,0,0,10,,Wellness,1
+CUST01356,Service-Recovery Needed,42,1,287.51,4,2,1,0.0,0.27,1,1.0,0,0,0,17,,Wellness,1
+CUST00405,Service-Recovery Needed,2,1,282.03,5,1,1,1.0,0.5,1,1.0,4,2,0,5,,Fragrance,1
+CUST01830,Service-Recovery Needed,27,1,258.18,4,3,1,0.0,0.43,1,1.0,2,0,0,4,,Fragrance,1
+CUST00722,Service-Recovery Needed,30,1,256.54,4,2,1,1.0,0.6,1,1.0,1,0,0,0,,Makeup,1
+CUST00290,Service-Recovery Needed,9,1,251.16,5,1,1,0.0,0.34,1,1.0,6,3,0,1,Silver,Wellness,0
+CUST01338,Service-Recovery Needed,7,1,232.88,5,2,1,1.0,0.43,1,1.0,14,5,0,0,,Skin Care,1
+CUST00413,Service-Recovery Needed,26,1,220.96,4,2,1,0.0,0.48,1,1.0,16,8,0,0,Platinum,Baby Care,0
+CUST00533,Service-Recovery Needed,4,1,149.0,5,2,1,0.0,0.56,1,1.0,9,1,0,0,,Makeup,0
+CUST00841,Steady Nurture,99,6,5236.09,2,5,5,0.167,0.19,0,0.0,2,1,0,29,,Hair Care,0
+CUST00726,Steady Nurture,98,4,4849.51,2,5,5,0.25,0.34,0,0.0,10,4,0,19,,Skin Care,0
+CUST00156,Steady Nurture,34,2,4241.75,4,3,5,0.5,0.145,1,0.0,14,2,0,0,,Skin Care,0
+CUST02287,Steady Nurture,100,2,4208.86,2,5,5,0.0,0.19,0,0.0,0,0,1,12,,Skin Care,0
+CUST02154,Steady Nurture,106,4,3939.57,2,5,5,0.0,0.122,0,0.0,10,2,2,24,Gold,Skin Care,0
+CUST00366,Steady Nurture,92,2,3930.92,2,4,5,0.0,0.235,0,0.0,2,1,0,26,,Hair Care,0
+CUST02010,Steady Nurture,97,2,3814.95,2,4,5,0.0,0.185,0,0.0,6,2,3,24,,Skin Care,0
+CUST02241,Steady Nurture,114,4,3532.06,2,5,5,0.0,0.147,0,0.0,0,0,0,31,Gold,Makeup,1
+CUST00814,Steady Nurture,88,2,3500.93,2,4,5,0.0,0.245,0,0.0,14,6,0,16,,Skin Care,0
+CUST01761,Steady Nurture,89,4,3303.61,2,5,5,0.0,0.297,0,0.0,2,1,1,21,,Baby Care,0
+CUST01519,Steady Nurture,105,3,3216.75,2,5,5,0.0,0.167,0,0.0,0,0,0,20,,Skin Care,0
+CUST02195,Steady Nurture,119,5,3072.43,2,5,5,0.0,0.296,0,0.0,3,1,1,26,,Hair Care,1
+CUST02169,Steady Nurture,94,4,3065.81,2,5,5,0.0,0.167,0,0.0,9,4,1,16,Gold,Hair Care,0
+CUST01515,Steady Nurture,96,3,3057.74,2,5,5,0.0,0.217,0,0.0,4,0,0,20,,Skin Care,0
+CUST02300,Steady Nurture,104,3,3051.79,2,5,5,0.0,0.143,0,0.0,1,1,1,29,,Skin Care,0
+CUST00211,Steady Nurture,90,2,3032.55,2,3,5,0.0,0.38,0,0.0,4,2,0,9,,Makeup,0
+CUST01388,Steady Nurture,70,1,2996.98,3,2,5,0.0,0.25,0,0.0,1,0,0,11,,Skin Care,1
+CUST01135,Steady Nurture,93,2,2933.65,2,4,5,0.0,0.275,0,0.0,2,1,0,18,,Fragrance,1
+CUST02289,Steady Nurture,93,3,2844.33,2,5,5,0.0,0.327,0,0.0,6,2,0,6,,Skin Care,0
+CUST02189,Steady Nurture,87,4,2813.78,2,5,5,0.0,0.263,0,0.0,6,0,0,17,,Wellness,0
+CUST01028,Steady Nurture,173,1,2809.6,1,2,5,0.0,0.26,0,0.0,6,3,0,45,Silver,Fragrance,1
+CUST00687,Steady Nurture,117,3,2804.77,2,5,5,0.0,0.31,0,0.0,1,0,0,34,,Makeup,1
+CUST00507,Steady Nurture,120,1,2716.4,2,2,5,0.0,0.31,0,0.0,1,0,0,26,Silver,Wellness,1
+CUST01829,Steady Nurture,101,3,2668.19,2,5,5,0.0,0.22,0,0.0,4,1,0,17,Gold,Baby Care,1
+CUST02388,Steady Nurture,49,1,2614.56,3,3,5,0.0,0.35,0,0.0,5,1,0,9,Silver,Hair Care,0
+CUST01511,Steady Nurture,88,4,2601.14,2,5,5,0.0,0.135,0,0.0,11,4,1,28,,Fragrance,0
+CUST02240,Steady Nurture,19,1,2577.76,5,3,5,0.0,0.09,0,0.0,6,1,0,4,,Makeup,0
+CUST00225,Steady Nurture,88,2,2563.85,2,3,5,0.0,0.335,0,0.0,3,1,0,19,Silver,Wellness,1
+CUST02061,Steady Nurture,102,4,2511.93,2,5,5,0.0,0.168,0,0.0,7,2,1,13,Platinum,Wellness,0
+CUST00121,Steady Nurture,27,2,2496.03,4,3,5,0.0,0.19,0,0.0,5,2,1,2,Gold,Hair Care,0
+CUST01345,Steady Nurture,38,1,2465.11,4,2,5,0.0,0.26,0,0.0,7,4,0,3,,Skin Care,0
+CUST02051,Steady Nurture,85,2,2426.54,2,4,5,0.0,0.18,1,0.0,0,0,0,23,Gold,Skin Care,1
+CUST02329,Steady Nurture,90,3,2353.05,2,5,5,0.0,0.107,0,0.0,7,3,3,17,Silver,Baby Care,0
+CUST01424,Steady Nurture,93,1,2318.97,2,2,5,0.0,0.43,0,0.0,3,1,0,24,Gold,Hair Care,0
+CUST01832,Steady Nurture,95,3,2313.58,2,5,5,0.0,0.28,0,0.0,3,1,0,30,,Fragrance,1
+CUST00432,Steady Nurture,112,2,2306.14,2,4,5,0.0,0.18,0,0.0,9,4,0,18,,Hair Care,1
+CUST00240,Steady Nurture,56,2,2277.31,3,3,5,0.0,0.18,1,0.0,4,0,0,16,Silver,Makeup,0
+CUST01139,Steady Nurture,21,1,2270.63,4,2,5,0.0,0.28,0,0.0,4,1,0,0,Gold,Hair Care,0
+CUST00765,Steady Nurture,98,2,2264.58,2,4,5,0.0,0.385,0,0.0,2,1,0,12,,Wellness,1
+CUST01196,Steady Nurture,111,2,2239.79,2,4,5,0.5,0.285,0,0.0,9,2,1,16,,Makeup,1
+CUST00856,Steady Nurture,135,1,2235.84,2,2,5,0.0,0.19,0,0.0,1,0,3,27,Silver,Wellness,0
+CUST00870,Steady Nurture,86,3,2224.05,2,5,5,0.0,0.297,0,0.0,13,4,0,37,,Makeup,0
+CUST02298,Steady Nurture,100,3,2204.46,2,5,5,0.0,0.413,0,0.0,13,7,0,36,Gold,Baby Care,1
+CUST02035,Steady Nurture,93,3,2201.39,2,5,5,0.0,0.22,0,0.0,0,0,1,23,Gold,Wellness,1
+CUST00966,Steady Nurture,40,1,2196.79,4,2,5,0.0,0.3,1,0.0,4,1,2,19,,Skin Care,0
+CUST01668,Steady Nurture,106,3,2195.57,2,5,5,0.0,0.37,0,0.0,7,4,0,14,Silver,Skin Care,1
+CUST00168,Steady Nurture,85,2,2194.93,3,3,5,0.0,0.01,0,0.0,2,0,0,29,Platinum,Makeup,0
+CUST01442,Steady Nurture,105,3,2184.02,2,5,5,0.333,0.217,0,0.0,9,2,1,18,Gold,Hair Care,0
+CUST01733,Steady Nurture,92,3,2167.49,2,5,5,0.667,0.15,0,0.0,2,0,0,18,,Fragrance,1
+CUST00131,Steady Nurture,67,1,2157.15,3,1,5,0.0,0.17,0,0.0,4,2,0,14,,Hair Care,1
+CUST01044,Steady Nurture,84,1,2141.49,3,2,5,0.0,0.22,0,0.0,2,1,0,21,,Skin Care,0
+CUST01762,Steady Nurture,66,1,2131.17,3,3,5,0.0,0.25,0,0.0,1,0,0,16,,Baby Care,0
+CUST01053,Steady Nurture,146,1,2124.84,2,2,5,0.0,0.0,0,0.0,0,0,0,32,Silver,Skin Care,1
+CUST00123,Steady Nurture,102,4,2117.52,2,5,5,0.0,0.335,0,0.0,2,1,0,23,Silver,Baby Care,0
+CUST01264,Steady Nurture,51,1,2114.74,3,2,5,0.0,0.34,0,0.0,6,1,1,16,Silver,Wellness,1
+CUST01136,Steady Nurture,97,3,2094.46,2,5,5,0.333,0.24,1,0.0,1,0,0,31,,Hair Care,0
+CUST01524,Steady Nurture,19,1,2078.4,5,3,5,0.0,0.0,1,0.0,5,3,1,0,,Skin Care,0
+CUST02348,Steady Nurture,115,1,2063.46,2,3,5,0.0,0.22,0,0.0,6,1,1,33,,Fragrance,0
+CUST00105,Steady Nurture,46,1,2052.43,4,1,5,0.0,0.18,0,0.0,1,0,0,3,,Makeup,0
+CUST01253,Steady Nurture,99,2,2035.62,2,4,5,0.0,0.15,0,0.0,13,4,1,27,,Makeup,1
+CUST00050,Steady Nurture,0,2,2026.54,5,3,5,0.5,0.3,0,0.0,3,1,1,0,Gold,Hair Care,0
+CUST00734,Steady Nurture,89,2,2020.81,2,4,5,0.0,0.38,0,0.0,6,3,0,30,,Skin Care,0
+CUST01759,Steady Nurture,89,2,1973.57,2,4,5,0.0,0.38,0,0.0,3,1,0,21,,Baby Care,1
+CUST01445,Steady Nurture,115,2,1969.1,2,4,5,0.5,0.305,0,0.0,2,1,0,29,,Hair Care,1
+CUST00630,Steady Nurture,93,2,1967.63,2,4,5,0.0,0.285,0,0.0,20,9,1,13,Platinum,Skin Care,0
+CUST00709,Steady Nurture,129,1,1966.47,2,2,5,0.0,0.13,0,0.0,0,0,0,17,,Fragrance,1
+CUST00623,Steady Nurture,108,4,1945.71,2,5,5,0.25,0.323,0,0.0,18,2,2,15,Silver,Skin Care,0
+CUST00527,Steady Nurture,113,1,1920.65,2,2,5,0.0,0.32,0,0.0,1,0,0,23,Silver,Hair Care,0
+CUST00065,Steady Nurture,6,1,1911.67,5,1,5,0.0,0.0,0,0.0,3,0,2,0,,Skin Care,0
+CUST01491,Steady Nurture,87,2,1889.89,2,4,4,0.0,0.245,0,0.0,6,2,0,16,Silver,Fragrance,0
+CUST02006,Steady Nurture,99,1,1872.67,2,3,4,0.0,0.23,0,0.0,2,0,0,12,,Fragrance,0
+CUST00982,Steady Nurture,90,4,1862.89,2,5,4,0.0,0.33,0,0.0,4,2,2,11,,Makeup,0
+CUST01272,Steady Nurture,44,1,1860.0,4,2,4,0.0,0.27,0,0.0,1,0,0,8,,Makeup,0
+CUST01550,Steady Nurture,109,4,1841.6,2,5,4,0.0,0.27,0,0.0,5,3,0,37,,Baby Care,1
+CUST02131,Steady Nurture,93,3,1836.28,2,5,4,0.0,0.337,0,0.0,2,0,0,29,,Skin Care,0
+CUST01079,Steady Nurture,177,1,1832.92,1,2,4,0.0,0.1,0,0.0,5,1,0,33,,Skin Care,1
+CUST02262,Steady Nurture,97,2,1826.68,2,4,4,0.0,0.27,0,0.0,0,0,0,30,Silver,Hair Care,1
+CUST00165,Steady Nurture,103,3,1825.77,2,5,4,0.0,0.31,0,0.0,2,0,0,15,Gold,Skin Care,0
+CUST00260,Steady Nurture,2,2,1820.81,5,3,4,0.0,0.395,0,0.0,7,1,0,7,,Skin Care,0
+CUST00052,Steady Nurture,55,2,1820.53,3,3,4,0.0,0.19,0,0.0,7,2,0,8,Silver,Skin Care,1
+CUST01234,Steady Nurture,115,2,1809.4,2,4,4,0.0,0.215,0,0.0,3,1,1,32,,Hair Care,1
+CUST00981,Steady Nurture,103,2,1804.73,2,4,4,0.0,0.29,0,0.0,6,3,0,22,Gold,Fragrance,0
+CUST00419,Steady Nurture,98,2,1795.1,2,4,4,0.0,0.3,0,0.0,12,3,1,30,,Skin Care,1
+CUST01787,Steady Nurture,75,1,1770.53,3,3,4,0.0,0.19,0,0.0,6,2,1,16,Gold,Fragrance,0
+CUST00493,Steady Nurture,108,2,1757.06,2,4,4,0.5,0.285,0,0.0,10,4,3,21,Silver,Makeup,1
+CUST02228,Steady Nurture,87,2,1733.9,2,4,4,0.5,0.325,1,0.0,4,1,0,3,Silver,Baby Care,1
+CUST00360,Steady Nurture,2,1,1731.67,5,1,4,0.0,0.33,0,0.0,1,0,0,0,,Wellness,0
+CUST00793,Steady Nurture,113,1,1730.51,2,2,4,0.0,0.26,0,0.0,1,0,1,4,Silver,Baby Care,1
+CUST00472,Steady Nurture,114,1,1728.07,2,2,4,0.0,0.04,0,0.0,0,0,0,29,,Fragrance,0
+CUST00497,Steady Nurture,159,1,1724.62,1,2,4,0.0,0.14,0,0.0,1,0,2,32,,Hair Care,1
+CUST00128,Steady Nurture,19,2,1716.68,5,3,4,0.0,0.42,0,0.0,15,6,0,0,,Skin Care,0
+CUST00057,Steady Nurture,136,1,1713.34,2,1,4,0.0,0.14,0,0.0,7,1,1,29,,Hair Care,1
+CUST00291,Steady Nurture,58,1,1708.29,3,1,4,0.0,0.2,1,0.0,4,1,1,23,Gold,Hair Care,1
+CUST00170,Steady Nurture,9,2,1708.22,5,3,4,0.0,0.22,0,0.0,5,2,0,0,,Skin Care,0
+CUST00869,Steady Nurture,93,3,1700.01,2,5,4,0.0,0.347,0,0.0,0,0,0,4,,Skin Care,1
+CUST00827,Steady Nurture,57,1,1699.04,3,2,4,0.0,0.16,0,0.0,4,1,2,2,,Skin Care,0
+CUST02281,Steady Nurture,120,2,1698.68,2,5,4,0.0,0.24,0,0.0,8,1,0,28,,Baby Care,1
+CUST00072,Steady Nurture,90,2,1697.84,2,3,4,0.0,0.21,0,0.0,7,3,1,26,,Skin Care,1
+CUST00183,Steady Nurture,152,1,1689.98,1,1,4,0.0,0.18,0,0.0,1,0,1,26,,Fragrance,1
+CUST00304,Steady Nurture,87,2,1687.98,2,4,4,0.0,0.205,0,0.0,4,1,3,5,,Baby Care,1
+CUST02118,Steady Nurture,93,1,1687.7,2,3,4,0.0,0.45,0,0.0,5,2,0,19,Silver,Skin Care,1
+CUST00972,Steady Nurture,64,1,1679.36,3,2,4,0.0,0.24,0,0.0,5,2,4,8,,Skin Care,0
+CUST02345,Steady Nurture,33,1,1676.2,4,3,4,0.0,0.03,0,0.0,1,0,0,9,,Wellness,0
+CUST00107,Steady Nurture,12,2,1658.13,5,3,4,0.0,0.125,0,0.0,2,1,0,10,,Baby Care,0
+CUST00378,Steady Nurture,99,1,1622.32,2,1,4,0.0,0.29,0,0.0,4,2,0,1,,Skin Care,1
+CUST00109,Steady Nurture,92,2,1622.28,2,3,4,0.0,0.255,0,0.0,1,0,1,16,Silver,Skin Care,0
+CUST00132,Steady Nurture,117,1,1621.76,2,1,4,0.0,0.18,0,0.0,1,0,0,24,,Skin Care,1
+CUST00633,Steady Nurture,33,1,1619.36,4,2,4,0.0,0.17,0,0.0,4,1,1,0,,Makeup,0
+CUST00004,Steady Nurture,131,1,1604.04,2,1,4,0.0,0.16,0,0.0,1,0,0,14,,Fragrance,1
+CUST00113,Steady Nurture,28,2,1601.31,4,3,4,0.0,0.385,0,0.0,17,2,0,2,Silver,Hair Care,0
+CUST00960,Steady Nurture,146,1,1599.13,2,2,4,1.0,0.08,0,0.0,1,0,0,16,,Skin Care,1
+CUST00019,Steady Nurture,9,2,1598.93,5,3,4,0.0,0.105,0,0.0,5,2,1,0,Gold,Skin Care,0
+CUST01797,Steady Nurture,117,1,1593.85,2,3,4,1.0,0.0,0,0.0,6,3,0,31,Silver,Baby Care,1
+CUST02145,Steady Nurture,111,1,1591.08,2,3,4,0.0,0.19,0,0.0,2,0,0,23,,Skin Care,1
+CUST00496,Steady Nurture,35,1,1586.18,4,2,4,0.0,0.43,0,0.0,4,0,0,10,,Makeup,0
+CUST01779,Steady Nurture,167,1,1574.84,1,3,4,0.0,0.21,0,0.0,3,0,2,37,,Fragrance,1
+CUST00180,Steady Nurture,96,2,1570.85,2,3,4,0.5,0.26,0,0.0,9,1,0,18,,Hair Care,1
+CUST00618,Steady Nurture,92,2,1570.53,2,4,4,0.0,0.215,0,0.0,8,3,3,2,Gold,Wellness,0
+CUST00407,Steady Nurture,18,1,1569.01,5,1,4,0.0,0.36,0,0.0,0,0,0,11,,Makeup,0
+CUST01756,Steady Nurture,90,2,1557.58,2,4,4,0.0,0.215,0,0.0,12,4,2,8,Silver,Skin Care,0
+CUST00499,Steady Nurture,18,1,1553.47,5,2,4,0.0,0.02,0,0.0,1,0,0,9,Silver,Hair Care,0
+CUST00421,Steady Nurture,0,1,1547.12,5,2,4,0.0,0.36,0,0.0,4,1,0,0,,Skin Care,0
+CUST00134,Steady Nurture,35,2,1527.11,4,3,4,0.5,0.3,0,0.0,11,1,0,4,,Fragrance,0
+CUST00358,Steady Nurture,101,2,1523.36,2,4,4,0.0,0.335,0,0.0,4,1,0,1,,Hair Care,1
+CUST00015,Steady Nurture,35,2,1523.14,4,3,4,0.0,0.285,0,0.0,6,2,0,11,Gold,Hair Care,0
+CUST01734,Steady Nurture,160,1,1515.59,1,3,4,0.0,0.22,0,0.0,2,0,0,39,Silver,Makeup,1
+CUST01607,Steady Nurture,155,1,1515.3,1,3,4,0.0,0.23,0,0.0,7,1,0,37,,Fragrance,1
+CUST01499,Steady Nurture,133,1,1510.54,2,3,4,0.0,0.25,0,0.0,3,0,0,28,Silver,Makeup,1
+CUST01918,Steady Nurture,170,1,1508.27,1,3,4,0.0,0.22,0,0.0,1,0,1,39,,Hair Care,1
+CUST00425,Steady Nurture,113,2,1502.44,2,4,4,0.0,0.195,0,0.0,12,4,2,25,,Hair Care,0
+CUST01893,Steady Nurture,50,1,1501.3,3,3,4,0.0,0.31,0,0.0,2,1,1,4,,Fragrance,0
+CUST01747,Steady Nurture,24,1,1498.03,4,3,4,0.0,0.3,0,0.0,7,4,1,5,Gold,Fragrance,0
+CUST02117,Steady Nurture,92,1,1497.9,2,3,4,0.0,0.22,0,0.0,6,3,2,18,,Fragrance,0
+CUST02382,Steady Nurture,89,2,1493.47,2,5,4,0.0,0.21,0,0.0,4,0,2,7,Silver,Makeup,0
+CUST02136,Steady Nurture,84,1,1483.04,3,3,4,0.0,0.31,0,0.0,4,1,0,9,,Makeup,1
+CUST01632,Steady Nurture,6,1,1472.62,5,3,4,0.0,0.33,0,0.0,4,2,0,11,,Baby Care,1
+CUST00860,Steady Nurture,79,1,1472.26,3,2,4,0.0,0.27,1,0.0,7,1,4,23,,Wellness,0
+CUST00103,Steady Nurture,21,1,1469.96,4,1,4,0.0,0.08,0,0.0,6,2,1,0,,Makeup,0
+CUST02392,Steady Nurture,96,2,1468.46,2,5,4,0.0,0.335,0,0.0,2,1,1,20,,Makeup,1
+CUST01458,Steady Nurture,52,1,1462.88,3,2,4,0.0,0.13,0,0.0,1,0,0,0,Silver,Baby Care,1
+CUST02107,Steady Nurture,90,2,1460.48,2,4,4,0.0,0.25,0,0.0,8,1,1,30,,Skin Care,1
+CUST01639,Steady Nurture,166,1,1450.38,1,3,4,0.0,0.0,0,0.0,3,1,0,29,Silver,Skin Care,1
+CUST01871,Steady Nurture,100,1,1448.69,2,3,4,0.0,0.06,0,0.0,1,0,0,30,,Hair Care,1
+CUST00059,Steady Nurture,2,2,1447.55,5,3,4,0.0,0.32,0,0.0,3,1,0,2,Silver,Hair Care,0
+CUST01069,Steady Nurture,55,1,1446.51,3,2,4,0.0,0.26,0,0.0,3,1,1,13,Gold,Hair Care,0
+CUST01223,Steady Nurture,118,3,1444.4,2,5,4,0.0,0.387,0,0.0,1,0,0,29,Gold,Hair Care,1
+CUST02184,Steady Nurture,110,2,1434.1,2,4,4,0.0,0.385,0,0.0,2,0,0,22,,Skin Care,1
+CUST00214,Steady Nurture,64,1,1427.16,3,1,4,0.0,0.22,0,0.0,3,1,0,14,,Hair Care,1
+CUST00234,Steady Nurture,17,2,1421.1,5,3,4,0.0,0.135,0,0.0,6,1,0,0,,Skin Care,0
+CUST01392,Steady Nurture,16,1,1415.53,5,2,4,0.0,0.25,0,0.0,2,1,1,3,,Skin Care,0
+CUST00096,Steady Nurture,61,2,1414.75,3,3,4,0.5,0.325,0,0.0,12,2,0,15,,Makeup,0
+CUST01326,Steady Nurture,131,1,1411.39,2,2,4,0.0,0.29,0,0.0,3,0,0,23,,Fragrance,1
+CUST01870,Steady Nurture,91,2,1401.02,2,4,4,0.0,0.3,0,0.0,9,4,1,7,,Fragrance,0
+CUST01659,Steady Nurture,98,2,1400.57,2,4,4,0.0,0.26,0,0.0,8,4,0,13,,Hair Care,0
+CUST00887,Steady Nurture,9,1,1399.24,5,2,4,0.0,0.23,0,0.0,0,0,2,6,,Skin Care,0
+CUST00792,Steady Nurture,148,1,1395.21,1,2,4,0.0,0.18,0,0.0,4,1,0,39,Platinum,Skin Care,1
+CUST01248,Steady Nurture,103,1,1386.38,2,2,4,0.0,0.31,0,0.0,5,0,1,15,,Fragrance,0
+CUST00076,Steady Nurture,20,2,1385.27,5,3,4,0.0,0.22,0,0.0,17,7,0,8,,Wellness,0
+CUST00014,Steady Nurture,51,2,1382.39,3,3,4,0.0,0.145,0,0.0,11,3,0,17,,Fragrance,0
+CUST00175,Steady Nurture,59,2,1378.77,3,3,4,0.0,0.21,0,0.0,5,2,0,14,,Wellness,1
+CUST00622,Steady Nurture,180,1,1369.13,1,2,4,0.0,0.18,0,0.0,1,0,3,41,,Baby Care,1
+CUST01614,Steady Nurture,103,2,1352.11,2,4,4,0.5,0.3,0,0.0,4,2,0,4,,Wellness,0
+CUST01575,Steady Nurture,165,1,1350.03,1,3,4,0.0,0.14,0,0.0,1,0,0,42,,Hair Care,1
+CUST01711,Steady Nurture,110,2,1341.5,2,4,4,0.0,0.155,0,0.0,2,0,2,27,,Skin Care,0
+CUST00311,Steady Nurture,48,1,1336.82,3,1,4,0.0,0.1,0,0.0,4,2,0,0,Silver,Baby Care,1
+CUST01842,Steady Nurture,161,1,1332.91,1,3,4,0.0,0.32,0,0.0,0,0,1,31,,Hair Care,1
+CUST02142,Steady Nurture,79,1,1330.95,3,3,4,0.0,0.38,0,0.0,1,0,0,25,,Baby Care,1
+CUST01005,Steady Nurture,144,1,1329.67,2,2,4,0.0,0.18,0,0.0,4,1,0,19,,Skin Care,1
+CUST00752,Steady Nurture,97,2,1319.55,2,4,4,0.0,0.235,0,0.0,2,1,0,33,,Wellness,1
+CUST00902,Steady Nurture,6,1,1318.64,5,2,4,0.0,0.29,0,0.0,5,2,1,0,,Baby Care,0
+CUST00262,Steady Nurture,9,2,1318.44,5,3,4,0.0,0.12,0,0.0,5,1,0,9,Silver,Skin Care,0
+CUST01559,Steady Nurture,93,3,1317.97,2,5,4,0.333,0.347,1,0.0,5,3,2,8,,Baby Care,1
+CUST01768,Steady Nurture,101,2,1316.76,2,4,4,0.0,0.145,0,0.0,10,2,3,28,,Baby Care,0
+CUST01130,Steady Nurture,99,2,1316.25,2,4,4,0.0,0.46,0,0.0,6,2,0,27,,Makeup,1
+CUST01469,Steady Nurture,44,1,1313.43,4,2,4,0.0,0.17,0,0.0,0,0,1,0,Silver,Skin Care,0
+CUST00648,Steady Nurture,31,1,1298.17,4,2,4,0.0,0.13,0,0.0,3,1,3,16,,Hair Care,0
+CUST01847,Steady Nurture,16,1,1293.93,5,3,4,0.0,0.15,0,0.0,2,1,0,1,,Makeup,0
+CUST00866,Steady Nurture,26,1,1280.71,4,2,4,0.0,0.06,0,0.0,5,1,0,1,,Makeup,1
+CUST00166,Steady Nurture,15,1,1269.41,5,1,4,0.0,0.37,1,0.0,1,0,0,7,Silver,Skin Care,0
+CUST00858,Steady Nurture,90,2,1268.61,2,4,4,0.0,0.27,0,0.0,1,0,0,13,Silver,Wellness,1
+CUST01795,Steady Nurture,89,1,1266.99,2,3,4,0.0,0.17,1,0.0,7,1,1,12,,Wellness,1
+CUST01961,Steady Nurture,79,1,1265.7,3,3,4,0.0,0.25,0,0.0,1,1,1,16,,Skin Care,1
+CUST01364,Steady Nurture,148,1,1261.0,1,2,4,0.0,0.2,0,0.0,3,1,0,35,Silver,Fragrance,1
+CUST00483,Steady Nurture,107,2,1258.46,2,4,4,0.0,0.29,0,0.0,3,1,0,10,Gold,Makeup,0
+CUST00085,Steady Nurture,14,1,1257.8,5,1,4,0.0,0.2,0,0.0,8,0,0,0,,Skin Care,1
+CUST01074,Steady Nurture,114,2,1253.47,2,4,4,0.0,0.16,0,0.0,12,4,0,18,Gold,Skin Care,1
+CUST00912,Steady Nurture,138,1,1252.31,2,2,4,0.0,0.31,0,0.0,0,0,2,35,,Baby Care,1
+CUST00993,Steady Nurture,164,1,1246.69,1,2,4,0.0,0.0,0,0.0,1,1,0,39,,Fragrance,1
+CUST00067,Steady Nurture,63,2,1246.44,3,3,4,0.5,0.2,1,0.0,1,0,2,5,Silver,Baby Care,1
+CUST02248,Steady Nurture,93,1,1245.24,2,3,4,0.0,0.2,0,0.0,2,0,0,17,,Skin Care,1
+CUST01237,Steady Nurture,103,2,1243.5,2,4,4,0.0,0.325,0,0.0,1,0,0,10,,Skin Care,1
+CUST00101,Steady Nurture,108,2,1240.21,2,3,4,0.0,0.255,0,0.0,2,1,0,27,,Baby Care,1
+CUST00682,Steady Nurture,19,1,1238.23,5,2,4,0.0,0.17,1,0.0,6,1,1,7,Silver,Hair Care,0
+CUST01007,Steady Nurture,86,2,1237.64,2,4,4,0.0,0.235,0,0.0,5,2,2,9,Silver,Hair Care,0
+CUST00415,Steady Nurture,120,1,1236.13,2,2,4,0.0,0.21,0,0.0,1,0,2,11,,Skin Care,1
+CUST01578,Steady Nurture,10,1,1222.13,5,3,4,0.0,0.12,0,0.0,4,1,3,0,,Skin Care,0
+CUST01273,Steady Nurture,149,1,1219.74,1,2,4,0.0,0.37,0,0.0,1,0,0,22,,Hair Care,1
+CUST01461,Steady Nurture,107,2,1214.31,2,4,4,0.0,0.29,0,0.0,3,1,0,35,Silver,Fragrance,0
+CUST02210,Steady Nurture,154,1,1211.39,1,3,4,0.0,0.15,0,0.0,1,0,0,23,Silver,Wellness,1
+CUST01122,Steady Nurture,6,1,1209.05,5,2,4,0.0,0.23,0,0.0,7,1,0,16,Gold,Skin Care,0
+CUST01102,Steady Nurture,79,1,1201.95,3,2,4,0.0,0.13,0,0.0,7,2,0,20,Gold,Hair Care,0
+CUST01222,Steady Nurture,18,1,1199.39,5,2,4,0.0,0.04,0,0.0,0,0,1,14,Silver,Fragrance,0
+CUST00162,Steady Nurture,91,2,1194.59,2,3,4,0.0,0.29,0,0.0,2,0,0,28,Gold,Hair Care,1
+CUST00881,Steady Nurture,4,1,1185.63,5,2,4,0.0,0.27,0,0.0,6,0,0,9,,Hair Care,0
+CUST01120,Steady Nurture,61,1,1184.85,3,2,4,0.0,0.2,0,0.0,7,1,2,22,,Wellness,0
+CUST01082,Steady Nurture,35,1,1181.66,4,2,3,0.0,0.34,0,0.0,4,1,0,0,,Skin Care,1
+CUST01616,Steady Nurture,160,1,1177.41,1,3,3,0.0,0.19,0,0.0,4,0,2,17,,Skin Care,1
+CUST01960,Steady Nurture,25,1,1173.93,4,3,3,0.0,0.13,0,0.0,4,1,0,3,,Skin Care,0
+CUST00039,Steady Nurture,15,2,1173.55,5,3,3,0.0,0.21,0,0.0,6,1,1,4,,Wellness,0
+CUST02094,Steady Nurture,96,2,1171.49,2,4,3,0.0,0.07,0,0.0,1,0,0,33,Gold,Baby Care,1
+CUST00088,Steady Nurture,98,2,1169.14,2,3,3,0.0,0.43,0,0.0,9,2,0,18,Gold,Makeup,1
+CUST02004,Steady Nurture,1,1,1164.15,5,3,3,0.0,0.14,0,0.0,6,3,1,6,,Skin Care,0
+CUST01456,Steady Nurture,17,1,1158.71,5,2,3,0.0,0.2,1,0.0,7,4,0,0,Silver,Skin Care,0
+CUST01287,Steady Nurture,89,2,1153.33,2,4,3,0.0,0.46,0,0.0,3,1,0,14,,Skin Care,0
+CUST00073,Steady Nurture,8,2,1150.72,5,3,3,0.0,0.235,0,0.0,7,1,1,0,,Hair Care,0
+CUST01425,Steady Nurture,48,1,1148.76,3,2,3,0.0,0.32,0,0.0,3,1,1,5,Silver,Makeup,1
+CUST00945,Steady Nurture,4,1,1143.18,5,2,3,0.0,0.14,0,0.0,5,1,0,0,,Hair Care,0
+CUST00833,Steady Nurture,67,1,1142.84,3,2,3,0.0,0.49,0,0.0,6,3,0,4,Gold,Skin Care,1
+CUST01823,Steady Nurture,32,1,1142.69,4,3,3,0.0,0.27,0,0.0,6,3,0,0,,Skin Care,0
+CUST00111,Steady Nurture,178,1,1135.09,1,1,3,0.0,0.23,0,0.0,3,0,0,33,Silver,Skin Care,1
+CUST00526,Steady Nurture,2,1,1131.41,5,2,3,0.0,0.38,0,0.0,6,2,0,0,Silver,Fragrance,0
+CUST02144,Steady Nurture,173,1,1131.2,1,3,3,0.0,0.26,0,0.0,0,0,0,40,Silver,Wellness,0
+CUST02270,Steady Nurture,91,2,1121.39,2,5,3,0.0,0.125,0,0.0,14,2,1,13,,Skin Care,0
+CUST01743,Steady Nurture,90,2,1117.05,2,4,3,0.0,0.245,1,0.0,6,1,0,14,Platinum,Makeup,0
+CUST00321,Steady Nurture,116,2,1114.17,2,4,3,0.0,0.31,0,0.0,1,0,2,20,Silver,Baby Care,1
+CUST02062,Steady Nurture,161,1,1113.22,1,3,3,0.0,0.24,0,0.0,0,0,0,22,Silver,Skin Care,1
+CUST01419,Steady Nurture,41,1,1111.02,4,2,3,0.0,0.21,0,0.0,1,0,0,11,,Hair Care,0
+CUST00181,Steady Nurture,6,1,1107.73,5,1,3,0.0,0.0,0,0.0,7,2,1,0,Silver,Skin Care,0
+CUST02368,Steady Nurture,157,1,1107.44,1,3,3,0.0,0.27,0,0.0,2,0,0,33,Silver,Wellness,1
+CUST02347,Steady Nurture,92,1,1102.94,2,3,3,0.0,0.28,0,0.0,3,1,2,20,,Makeup,0
+CUST02271,Steady Nurture,119,1,1102.16,2,3,3,0.0,0.28,0,0.0,4,2,2,27,,Fragrance,0
+CUST01803,Steady Nurture,104,2,1100.86,2,4,3,0.0,0.38,0,0.0,1,0,0,15,Silver,Skin Care,0
+CUST01798,Steady Nurture,103,1,1100.62,2,3,3,0.0,0.15,0,0.0,5,2,0,2,Platinum,Wellness,1
+CUST00288,Steady Nurture,110,2,1096.1,2,4,3,0.0,0.255,0,0.0,1,0,0,20,,Skin Care,1
+CUST01220,Steady Nurture,98,1,1095.74,2,2,3,0.0,0.23,0,0.0,1,1,0,25,,Wellness,1
+CUST01077,Steady Nurture,68,1,1080.77,3,2,3,0.0,0.45,0,0.0,1,0,0,22,,Fragrance,1
+CUST00316,Steady Nurture,97,2,1079.82,2,4,3,0.5,0.32,0,0.0,1,0,2,30,Silver,Skin Care,1
+CUST02343,Steady Nurture,24,1,1077.84,4,3,3,0.0,0.13,0,0.0,7,2,2,0,Silver,Baby Care,0
+CUST01654,Steady Nurture,99,1,1073.19,2,3,3,0.0,0.24,0,0.0,2,0,2,26,,Baby Care,0
+CUST00227,Steady Nurture,153,1,1070.42,1,1,3,0.0,0.37,0,0.0,0,0,0,29,Silver,Skin Care,1
+CUST01214,Steady Nurture,124,1,1069.42,2,2,3,0.0,0.25,0,0.0,2,0,0,31,Silver,Makeup,1
+CUST02171,Steady Nurture,120,1,1067.07,2,3,3,0.0,0.21,0,0.0,1,0,1,11,,Hair Care,0
+CUST02299,Steady Nurture,101,1,1062.37,2,3,3,0.0,0.16,0,0.0,7,4,1,19,,Hair Care,0
+CUST01513,Steady Nurture,131,1,1062.28,2,3,3,0.0,0.41,0,0.0,0,0,0,35,,Hair Care,1
+CUST01536,Steady Nurture,7,1,1059.82,5,3,3,0.0,0.3,1,0.0,2,0,0,0,,Hair Care,0
+CUST01433,Steady Nurture,108,2,1057.64,2,4,3,0.5,0.35,0,0.0,8,3,0,36,Gold,Fragrance,1
+CUST01605,Steady Nurture,20,1,1057.43,4,3,3,0.0,0.18,0,0.0,3,2,0,0,,Makeup,0
+CUST02011,Steady Nurture,130,1,1055.41,2,3,3,0.0,0.26,0,0.0,2,1,0,27,,Makeup,1
+CUST00456,Steady Nurture,147,1,1052.09,2,2,3,0.0,0.06,0,0.0,0,0,1,37,,Baby Care,1
+CUST00257,Steady Nurture,55,2,1042.47,3,3,3,0.0,0.3,0,0.0,7,2,0,19,,Skin Care,0
+CUST01876,Steady Nurture,143,1,1038.71,2,3,3,0.0,0.2,0,0.0,1,0,0,27,,Makeup,1
+CUST02208,Steady Nurture,123,1,1036.04,2,3,3,0.0,0.23,0,0.0,0,0,0,35,,Hair Care,1
+CUST01468,Steady Nurture,166,1,1034.31,1,2,3,0.0,0.38,0,0.0,4,2,0,20,,Skin Care,1
+CUST01046,Steady Nurture,105,1,1032.89,2,2,3,0.0,0.1,0,0.0,1,0,0,9,,Skin Care,1
+CUST00786,Steady Nurture,150,1,1030.43,1,2,3,0.0,0.16,0,0.0,1,0,0,28,Silver,Wellness,1
+CUST01744,Steady Nurture,111,1,1021.08,2,3,3,0.0,0.37,0,0.0,3,1,0,19,,Hair Care,0
+CUST01359,Steady Nurture,106,2,1016.94,2,4,3,0.0,0.345,0,0.0,3,1,1,15,,Wellness,1
+CUST00365,Steady Nurture,158,1,1015.06,1,1,3,0.0,0.21,0,0.0,7,3,0,21,,Skin Care,1
+CUST02058,Steady Nurture,12,1,1013.35,5,3,3,0.0,0.31,0,0.0,0,0,1,0,,Skin Care,0
+CUST01405,Steady Nurture,140,1,1013.03,2,2,3,0.0,0.33,0,0.0,2,1,0,20,Gold,Skin Care,0
+CUST02166,Steady Nurture,20,1,1010.89,4,3,3,0.0,0.09,1,0.0,1,0,0,5,Silver,Baby Care,0
+CUST02135,Steady Nurture,66,1,1006.67,3,3,3,0.0,0.46,1,0.0,2,0,0,13,,Makeup,1
+CUST01224,Steady Nurture,33,1,1005.1,4,2,3,0.0,0.33,0,0.0,7,3,2,7,,Wellness,1
+CUST00547,Steady Nurture,39,1,1001.24,4,2,3,1.0,0.12,1,0.0,6,0,0,10,Gold,Hair Care,0
+CUST00999,Steady Nurture,148,1,1000.1,1,2,3,0.0,0.3,0,0.0,0,0,1,28,Silver,Skin Care,1
+CUST01552,Steady Nurture,108,2,999.14,2,4,3,0.0,0.355,0,0.0,3,1,0,19,Silver,Skin Care,1
+CUST00818,Steady Nurture,147,1,988.84,2,2,3,0.0,0.12,0,0.0,1,0,0,36,,Skin Care,1
+CUST00146,Steady Nurture,108,1,986.21,2,1,3,0.0,0.31,0,0.0,4,1,1,30,Silver,Makeup,0
+CUST02198,Steady Nurture,96,1,982.89,2,3,3,0.0,0.25,0,0.0,3,0,0,28,Silver,Hair Care,1
+CUST01785,Steady Nurture,14,1,982.58,5,3,3,0.0,0.46,0,0.0,1,0,0,6,,Skin Care,0
+CUST01107,Steady Nurture,91,2,980.07,2,4,3,0.0,0.32,0,0.0,2,1,0,20,,Makeup,1
+CUST00012,Steady Nurture,50,1,978.88,3,1,3,0.0,0.31,0,0.0,3,1,0,5,,Skin Care,1
+CUST00153,Steady Nurture,3,1,977.12,5,1,3,0.0,0.37,0,0.0,6,2,0,0,Gold,Skin Care,0
+CUST00570,Steady Nurture,168,1,976.72,1,2,3,1.0,0.11,0,0.0,0,0,1,27,,Skin Care,1
+CUST01334,Steady Nurture,160,1,976.5,1,2,3,0.0,0.03,0,0.0,1,0,0,39,,Skin Care,1
+CUST00834,Steady Nurture,2,1,971.01,5,2,3,0.0,0.27,0,0.0,6,0,0,6,,Hair Care,0
+CUST00804,Steady Nurture,14,1,969.91,5,2,3,0.0,0.22,0,0.0,7,1,1,7,,Fragrance,0
+CUST00585,Steady Nurture,113,2,967.27,2,4,3,0.0,0.265,0,0.0,15,3,2,9,,Hair Care,0
+CUST00104,Steady Nurture,93,1,955.63,2,1,3,0.0,0.31,0,0.0,3,1,0,27,,Makeup,1
+CUST01003,Steady Nurture,138,1,944.62,2,2,3,0.0,0.32,0,0.0,6,3,0,43,,Baby Care,1
+CUST01160,Steady Nurture,166,1,943.21,1,2,3,0.0,0.26,0,0.0,2,1,0,32,Silver,Makeup,1
+CUST01674,Steady Nurture,116,2,936.21,2,4,3,0.0,0.26,0,0.0,5,1,0,29,,Fragrance,0
+CUST00087,Steady Nurture,44,1,933.58,4,1,3,0.0,0.38,0,0.0,1,0,0,15,,Fragrance,0
+CUST00637,Steady Nurture,60,1,928.75,3,2,3,0.0,0.56,0,0.0,1,0,0,15,Silver,Makeup,0
+CUST00523,Steady Nurture,29,1,921.24,4,2,3,0.0,0.54,0,0.0,7,2,0,12,,Wellness,0
+CUST00126,Steady Nurture,57,1,919.95,3,1,3,0.0,0.6,0,0.0,5,1,0,3,Silver,Fragrance,1
+CUST02146,Steady Nurture,118,1,917.63,2,3,3,0.0,0.23,0,0.0,0,0,0,27,,Baby Care,1
+CUST01260,Steady Nurture,9,1,913.67,5,2,3,0.0,0.02,0,0.0,4,2,0,8,,Baby Care,0
+CUST00371,Steady Nurture,124,1,912.11,2,1,3,0.0,0.07,0,0.0,4,1,0,10,,Skin Care,1
+CUST00369,Steady Nurture,71,1,910.05,3,1,3,0.0,0.16,0,0.0,7,1,1,0,,Skin Care,1
+CUST02181,Steady Nurture,11,1,908.67,5,3,3,0.0,0.08,0,0.0,5,3,0,11,,Hair Care,0
+CUST02285,Steady Nurture,19,1,903.8,5,3,3,0.0,0.27,1,0.0,0,0,1,31,,Makeup,0
+CUST00044,Steady Nurture,72,1,899.51,3,1,3,0.0,0.29,0,0.0,6,2,2,10,,Baby Care,0
+CUST00882,Steady Nurture,85,2,894.79,2,4,3,0.0,0.225,1,0.0,2,1,0,11,Silver,Fragrance,1
+CUST01714,Steady Nurture,132,1,894.52,2,3,3,0.0,0.2,0,0.0,0,0,0,36,Silver,Makeup,1
+CUST00078,Steady Nurture,139,1,894.45,2,1,3,1.0,0.42,0,0.0,5,1,0,38,,Hair Care,1
+CUST02023,Steady Nurture,44,1,888.97,4,3,3,0.0,0.3,0,0.0,7,3,0,10,,Skin Care,1
+CUST01953,Steady Nurture,176,1,886.28,1,3,3,0.0,0.34,0,0.0,0,0,0,38,,Makeup,1
+CUST00717,Steady Nurture,0,1,884.85,5,2,3,0.0,0.31,0,0.0,6,3,0,7,,Hair Care,0
+CUST01301,Steady Nurture,85,2,884.57,2,4,3,0.0,0.325,0,0.0,4,1,0,25,,Skin Care,1
+CUST01522,Steady Nurture,68,1,882.29,3,3,3,0.0,0.33,0,0.0,2,0,1,16,,Skin Care,1
+CUST01547,Steady Nurture,99,2,881.65,2,4,3,0.0,0.275,0,0.0,4,0,1,16,Silver,Hair Care,1
+CUST00532,Steady Nurture,118,1,880.45,2,2,3,0.0,0.38,0,0.0,1,0,0,24,,Skin Care,1
+CUST02234,Steady Nurture,169,1,880.11,1,3,3,0.0,0.15,0,0.0,5,3,0,35,Gold,Skin Care,1
+CUST00069,Steady Nurture,29,2,874.47,4,3,3,0.0,0.225,0,0.0,9,1,1,0,,Hair Care,1
+CUST02385,Steady Nurture,27,1,873.79,4,3,3,0.0,0.32,0,0.0,1,1,2,5,Silver,Baby Care,0
+CUST00737,Steady Nurture,24,1,872.88,4,2,3,0.0,0.16,0,0.0,1,0,0,4,Silver,Skin Care,0
+CUST00333,Steady Nurture,75,1,870.15,3,1,3,0.0,0.07,0,0.0,3,1,0,21,,Hair Care,0
+CUST00185,Steady Nurture,114,2,866.52,2,3,3,0.0,0.315,0,0.0,11,1,1,27,,Wellness,0
+CUST00450,Steady Nurture,44,1,862.9,4,2,3,0.0,0.24,0,0.0,5,1,0,2,Silver,Skin Care,0
+CUST00217,Steady Nurture,79,2,861.18,3,3,3,0.0,0.36,0,0.0,2,1,0,13,Silver,Baby Care,1
+CUST00548,Steady Nurture,165,1,858.7,1,2,3,0.0,0.28,0,0.0,6,3,0,24,,Skin Care,0
+CUST01678,Steady Nurture,50,1,854.48,3,3,3,0.0,0.05,0,0.0,1,0,0,11,Gold,Wellness,0
+CUST00662,Steady Nurture,124,1,852.96,2,2,3,0.0,0.27,0,0.0,2,1,0,28,,Skin Care,1
+CUST01964,Steady Nurture,15,1,848.15,5,3,3,0.0,0.43,0,0.0,4,1,0,0,Silver,Makeup,0
+CUST01303,Steady Nurture,20,1,844.74,4,2,3,0.0,0.18,1,0.0,3,1,0,0,,Skin Care,1
+CUST01201,Steady Nurture,158,1,842.85,1,2,3,0.0,0.23,0,0.0,7,4,0,24,Platinum,Hair Care,1
+CUST00250,Steady Nurture,35,1,837.19,4,1,3,0.0,0.3,0,0.0,6,0,0,2,Silver,Baby Care,0
+CUST02222,Steady Nurture,92,1,836.55,2,3,3,1.0,0.06,1,0.0,7,2,0,5,Silver,Skin Care,1
+CUST01208,Steady Nurture,95,2,834.32,2,4,3,0.0,0.33,0,0.0,1,0,2,15,Silver,Fragrance,0
+CUST01568,Steady Nurture,178,1,831.95,1,3,3,0.0,0.14,0,0.0,2,1,0,31,,Fragrance,1
+CUST01114,Steady Nurture,147,1,831.94,2,2,3,0.0,0.34,0,0.0,1,0,0,29,,Fragrance,1
+CUST02326,Steady Nurture,14,1,831.86,5,3,3,0.0,0.2,0,0.0,4,1,3,0,,Hair Care,0
+CUST02353,Steady Nurture,150,1,828.36,1,3,3,0.0,0.33,0,0.0,6,3,1,24,,Hair Care,0
+CUST01963,Steady Nurture,113,1,827.54,2,3,3,0.0,0.23,0,0.0,6,2,0,30,,Makeup,1
+CUST01396,Steady Nurture,127,1,826.44,2,2,3,0.0,0.35,0,0.0,2,0,0,21,,Baby Care,1
+CUST01988,Steady Nurture,52,1,824.71,3,3,3,0.0,0.24,0,0.0,2,0,0,3,,Skin Care,0
+CUST01644,Steady Nurture,118,2,818.79,2,4,3,0.5,0.195,0,0.0,5,1,3,8,,Hair Care,1
+CUST01066,Steady Nurture,11,1,816.92,5,2,3,0.0,0.23,0,0.0,2,1,2,3,,Hair Care,0
+CUST02095,Steady Nurture,163,1,812.55,1,3,3,0.0,0.27,0,0.0,0,0,1,29,Silver,Baby Care,0
+CUST01545,Steady Nurture,106,1,806.94,2,3,3,0.0,0.16,0,0.0,4,2,0,28,Gold,Hair Care,1
+CUST01361,Steady Nurture,5,1,805.77,5,2,3,0.0,0.21,0,0.0,6,2,0,0,,Hair Care,0
+CUST01681,Steady Nurture,53,1,804.75,3,3,3,0.0,0.29,0,0.0,6,3,0,10,Platinum,Hair Care,0
+CUST00693,Steady Nurture,147,1,804.56,2,2,3,0.0,0.27,0,0.0,0,0,0,5,Gold,Makeup,1
+CUST01948,Steady Nurture,170,1,802.25,1,3,3,0.0,0.43,0,0.0,3,1,0,47,,Baby Care,1
+CUST00872,Steady Nurture,125,1,799.03,2,2,3,0.0,0.16,0,0.0,6,3,2,24,Silver,Makeup,1
+CUST00861,Steady Nurture,170,1,798.67,1,2,3,0.0,0.09,0,0.0,3,1,2,29,Platinum,Makeup,1
+CUST01679,Steady Nurture,29,1,798.11,4,3,3,0.0,0.19,0,0.0,7,2,2,16,Silver,Wellness,1
+CUST01446,Steady Nurture,132,1,789.48,2,2,3,0.0,0.03,0,0.0,5,2,0,21,Gold,Wellness,1
+CUST02129,Steady Nurture,90,1,787.79,2,3,3,0.0,0.18,0,0.0,2,1,0,18,,Wellness,1
+CUST00232,Steady Nurture,55,1,786.26,3,1,3,0.0,0.33,0,0.0,2,0,0,1,,Fragrance,0
+CUST01387,Steady Nurture,128,1,785.68,2,2,3,0.0,0.27,0,0.0,2,0,0,30,,Wellness,1
+CUST00221,Steady Nurture,7,2,781.03,5,3,3,0.0,0.345,0,0.0,16,2,2,2,,Makeup,0
+CUST00035,Steady Nurture,127,1,779.74,2,1,3,0.0,0.12,0,0.0,6,2,0,25,Silver,Hair Care,1
+CUST02092,Steady Nurture,174,1,776.3,1,3,3,0.0,0.46,0,0.0,2,0,0,31,Gold,Makeup,1
+CUST01532,Steady Nurture,159,1,776.24,1,3,3,0.0,0.25,0,0.0,6,0,1,29,Platinum,Wellness,1
+CUST01486,Steady Nurture,48,1,770.52,3,3,3,0.0,0.23,0,0.0,5,2,0,10,,Makeup,1
+CUST01052,Steady Nurture,173,1,763.75,1,2,3,0.0,0.05,0,0.0,7,3,0,42,Gold,Wellness,1
+CUST01815,Steady Nurture,4,1,762.94,5,3,3,0.0,0.27,0,0.0,4,1,0,8,,Hair Care,0
+CUST00604,Steady Nurture,90,1,761.72,2,2,3,0.0,0.18,0,0.0,2,0,1,16,,Fragrance,0
+CUST00223,Steady Nurture,103,1,757.58,2,1,3,0.0,0.53,0,0.0,1,0,0,20,Silver,Skin Care,1
+CUST00544,Steady Nurture,85,1,757.57,2,2,3,0.0,0.06,0,0.0,6,2,0,21,Gold,Wellness,1
+CUST00353,Steady Nurture,118,2,753.92,2,4,3,0.0,0.215,0,0.0,4,1,1,27,,Hair Care,1
+CUST00789,Steady Nurture,55,1,753.6,3,2,3,0.0,0.36,0,0.0,1,0,0,0,Silver,Fragrance,0
+CUST02252,Steady Nurture,62,1,748.51,3,3,3,0.0,0.3,0,0.0,1,0,0,16,,Makeup,1
+CUST00220,Steady Nurture,25,2,745.67,4,3,3,0.0,0.19,1,0.0,14,6,2,10,,Hair Care,0
+CUST01171,Steady Nurture,132,1,744.73,2,2,3,0.0,0.51,0,0.0,3,1,0,28,,Hair Care,0
+CUST00462,Steady Nurture,35,1,744.65,4,2,3,0.0,0.64,0,0.0,2,1,0,0,,Hair Care,1
+CUST00203,Steady Nurture,114,2,743.35,2,3,3,0.0,0.39,0,0.0,6,3,0,28,,Skin Care,1
+CUST01157,Steady Nurture,0,1,738.92,5,2,3,0.0,0.11,0,0.0,7,2,1,10,,Skin Care,0
+CUST01218,Steady Nurture,0,1,738.52,5,2,3,0.0,0.24,0,0.0,6,1,0,2,Silver,Skin Care,0
+CUST01755,Steady Nurture,152,1,738.44,1,3,3,0.0,0.09,0,0.0,3,1,0,29,,Skin Care,1
+CUST01901,Steady Nurture,163,1,736.42,1,3,3,0.0,0.07,0,0.0,6,2,2,32,Silver,Fragrance,1
+CUST02236,Steady Nurture,145,1,734.52,2,3,3,0.0,0.2,0,0.0,1,0,0,27,,Skin Care,1
+CUST01101,Steady Nurture,10,1,732.91,5,2,3,0.0,0.13,0,0.0,2,1,0,5,,Baby Care,1
+CUST01277,Steady Nurture,99,1,732.91,2,2,3,0.0,0.34,0,0.0,6,2,2,12,,Baby Care,1
+CUST00102,Steady Nurture,83,1,732.65,3,1,3,0.0,0.16,0,0.0,2,1,0,7,,Skin Care,0
+CUST00334,Steady Nurture,85,1,731.49,3,1,3,1.0,0.07,1,0.0,2,0,0,29,Silver,Skin Care,1
+CUST00127,Steady Nurture,24,2,729.55,4,3,3,0.0,0.295,0,0.0,3,1,0,15,Silver,Wellness,0
+CUST00437,Steady Nurture,151,1,729.22,1,2,3,0.0,0.25,0,0.0,0,0,0,33,Silver,Baby Care,0
+CUST00408,Steady Nurture,40,1,729.14,4,1,3,0.0,0.13,0,0.0,0,0,1,0,,Skin Care,0
+CUST00634,Steady Nurture,118,2,727.14,2,4,3,0.0,0.23,0,0.0,1,0,0,32,,Skin Care,1
+CUST00387,Steady Nurture,40,1,721.21,4,1,3,0.0,0.31,0,0.0,1,0,0,2,Silver,Hair Care,0
+CUST00777,Steady Nurture,10,1,720.41,5,2,3,0.0,0.32,0,0.0,2,0,1,1,,Makeup,0
+CUST01740,Steady Nurture,22,1,717.61,4,3,3,0.0,0.32,0,0.0,1,0,0,5,,Baby Care,0
+CUST00508,Steady Nurture,148,1,717.51,1,2,3,0.0,0.13,0,0.0,6,2,0,37,,Skin Care,0
+CUST01994,Steady Nurture,83,1,716.99,3,3,3,0.0,0.25,0,0.0,0,0,0,11,,Wellness,0
+CUST01151,Steady Nurture,105,1,716.41,2,2,3,0.0,0.04,0,0.0,1,0,1,26,,Fragrance,1
+CUST00355,Steady Nurture,171,1,715.18,1,1,3,0.0,0.03,0,0.0,4,2,2,32,Gold,Wellness,1
+CUST00186,Steady Nurture,41,1,714.65,4,1,3,0.0,0.33,1,0.0,2,1,0,5,Platinum,Hair Care,0
+CUST00218,Steady Nurture,23,1,713.95,4,1,3,0.0,0.11,0,0.0,1,0,0,5,,Makeup,0
+CUST00580,Steady Nurture,74,1,713.84,3,2,3,0.0,0.14,0,0.0,4,1,1,17,,Fragrance,0
+CUST01407,Steady Nurture,139,1,709.73,2,2,3,0.0,0.14,0,0.0,3,1,0,17,Silver,Fragrance,1
+CUST01512,Steady Nurture,43,1,703.24,4,3,3,0.0,0.23,1,0.0,3,1,0,11,,Makeup,0
+CUST02028,Steady Nurture,127,1,701.75,2,3,3,0.0,0.07,0,0.0,3,1,0,25,Gold,Skin Care,1
+CUST02082,Steady Nurture,124,1,701.0,2,3,3,0.0,0.28,0,0.0,1,0,0,39,,Fragrance,1
+CUST01686,Steady Nurture,138,1,699.98,2,3,3,0.0,0.0,0,0.0,0,0,0,38,,Hair Care,1
+CUST00979,Steady Nurture,103,1,699.31,2,2,3,0.0,0.29,0,0.0,5,1,0,28,Silver,Baby Care,1
+CUST01533,Steady Nurture,167,1,697.43,1,3,3,0.0,0.21,0,0.0,6,2,0,22,Silver,Hair Care,1
+CUST00274,Steady Nurture,71,1,695.0,3,1,3,0.0,0.36,0,0.0,1,0,0,2,,Baby Care,0
+CUST01141,Steady Nurture,115,1,691.6,2,2,3,0.0,0.19,0,0.0,2,1,0,29,Silver,Skin Care,1
+CUST01071,Steady Nurture,14,1,690.61,5,2,3,0.0,0.17,0,0.0,7,2,1,3,,Baby Care,0
+CUST01609,Steady Nurture,69,1,689.75,3,3,3,0.0,0.35,1,0.0,4,1,0,4,,Wellness,1
+CUST00118,Steady Nurture,27,1,689.56,4,1,3,0.0,0.18,0,0.0,2,1,0,1,Silver,Baby Care,0
+CUST02221,Steady Nurture,34,1,682.97,4,3,2,0.0,0.33,0,0.0,1,1,1,19,Gold,Makeup,1
+CUST02085,Steady Nurture,3,1,682.7,5,3,2,0.0,0.28,0,0.0,1,0,0,0,,Hair Care,1
+CUST01037,Steady Nurture,8,1,681.83,5,2,2,0.0,0.37,0,0.0,6,1,0,0,Silver,Hair Care,0
+CUST01995,Steady Nurture,144,1,680.4,2,3,2,0.0,0.28,0,0.0,2,0,0,24,,Skin Care,1
+CUST02104,Steady Nurture,4,1,679.74,5,3,2,0.0,0.49,0,0.0,7,0,0,0,Silver,Makeup,0
+CUST01959,Steady Nurture,9,1,676.52,5,3,2,0.0,0.24,0,0.0,4,1,0,2,,Makeup,0
+CUST00712,Steady Nurture,4,1,676.24,5,2,2,0.0,0.2,0,0.0,2,1,0,0,,Baby Care,0
+CUST01129,Steady Nurture,157,1,675.97,1,2,2,0.0,0.39,0,0.0,7,4,0,28,Gold,Hair Care,1
+CUST00031,Steady Nurture,49,1,672.95,3,1,2,0.0,0.24,0,0.0,6,3,0,9,,Wellness,1
+CUST00264,Steady Nurture,31,2,671.1,4,3,2,0.0,0.31,1,0.0,7,1,1,0,Silver,Baby Care,1
+CUST01950,Steady Nurture,136,1,670.55,2,3,2,0.0,0.34,0,0.0,2,0,0,32,,Fragrance,1
+CUST01014,Steady Nurture,137,1,669.36,2,2,2,0.0,0.0,0,0.0,1,0,1,23,,Skin Care,1
+CUST01634,Steady Nurture,40,1,668.05,4,3,2,0.0,0.4,0,0.0,6,1,0,5,Gold,Skin Care,1
+CUST02354,Steady Nurture,19,1,666.97,5,3,2,0.0,0.35,0,0.0,0,0,0,0,,Skin Care,0
+CUST00934,Steady Nurture,44,1,664.65,4,2,2,0.0,0.12,1,0.0,4,0,1,15,,Hair Care,1
+CUST00422,Steady Nurture,125,1,664.17,2,2,2,0.0,0.28,0,0.0,7,2,0,26,Platinum,Skin Care,1
+CUST01867,Steady Nurture,11,1,663.94,5,3,2,0.0,0.19,0,0.0,2,1,0,0,,Hair Care,0
+CUST01874,Steady Nurture,31,1,663.19,4,3,2,0.0,0.11,0,0.0,1,0,0,16,,Makeup,0
+CUST00494,Steady Nurture,11,1,660.15,5,2,2,0.0,0.15,0,0.0,6,2,0,0,,Hair Care,0
+CUST01565,Steady Nurture,41,1,659.77,4,3,2,0.0,0.27,0,0.0,4,1,1,8,Silver,Hair Care,0
+CUST01348,Steady Nurture,140,1,659.62,2,2,2,0.0,0.23,0,0.0,3,1,0,22,Silver,Wellness,1
+CUST00773,Steady Nurture,71,1,658.94,3,2,2,0.0,0.1,0,0.0,4,2,0,3,Gold,Skin Care,1
+CUST00292,Steady Nurture,43,1,657.91,4,1,2,1.0,0.08,1,0.0,6,0,2,0,,Hair Care,0
+CUST01600,Steady Nurture,0,1,657.78,5,3,2,0.0,0.43,0,0.0,2,1,0,9,,Skin Care,1
+CUST02116,Steady Nurture,151,1,656.01,1,3,2,0.0,0.25,0,0.0,1,0,0,28,Silver,Hair Care,1
+CUST01119,Steady Nurture,124,1,654.67,2,2,2,0.0,0.36,0,0.0,4,1,0,19,,Hair Care,1
+CUST01696,Steady Nurture,127,1,652.34,2,3,2,0.0,0.21,0,0.0,1,0,1,16,,Baby Care,1
+CUST01475,Steady Nurture,114,1,650.36,2,2,2,0.0,0.27,0,0.0,0,0,0,18,,Skin Care,1
+CUST00003,Steady Nurture,171,1,649.98,1,1,2,0.0,0.47,0,0.0,1,0,0,26,,Skin Care,1
+CUST00588,Steady Nurture,76,1,649.95,3,2,2,0.0,0.19,0,0.0,6,1,0,0,Silver,Skin Care,0
+CUST01467,Steady Nurture,89,2,649.13,2,4,2,0.0,0.29,0,0.0,5,2,0,17,,Baby Care,1
+CUST02333,Steady Nurture,0,1,648.38,5,3,2,0.0,0.29,0,0.0,3,1,3,7,,Baby Care,0
+CUST00141,Steady Nurture,28,1,647.85,4,1,2,0.0,0.23,0,0.0,4,1,1,0,,Wellness,0
+CUST01113,Steady Nurture,107,2,645.85,2,4,2,0.0,0.445,0,0.0,8,3,0,13,Silver,Hair Care,0
+CUST00058,Steady Nurture,42,1,644.61,4,1,2,0.0,0.21,0,0.0,2,1,4,6,,Baby Care,0
+CUST02164,Steady Nurture,48,1,644.0,3,3,2,0.0,0.34,1,0.0,2,1,0,3,Gold,Skin Care,0
+CUST00238,Steady Nurture,78,1,643.9,3,1,2,0.0,0.33,1,0.0,1,0,0,8,,Makeup,0
+CUST01539,Steady Nurture,158,1,643.65,1,3,2,0.0,0.27,0,0.0,0,0,0,29,Silver,Skin Care,1
+CUST00640,Steady Nurture,130,1,641.86,2,2,2,0.0,0.28,0,0.0,0,0,1,25,,Fragrance,1
+CUST00028,Steady Nurture,83,1,641.83,3,1,2,0.0,0.11,0,0.0,1,1,0,19,,Baby Care,0
+CUST02328,Steady Nurture,13,1,639.75,5,3,2,0.0,0.34,0,0.0,1,0,0,0,Gold,Hair Care,0
+CUST02274,Steady Nurture,70,1,636.94,3,3,2,0.0,0.34,1,0.0,7,3,1,7,,Skin Care,1
+CUST00040,Steady Nurture,154,1,634.73,1,1,2,0.0,0.38,0,0.0,1,0,0,42,,Fragrance,1
+CUST01051,Steady Nurture,103,1,632.45,2,2,2,0.0,0.31,0,0.0,7,1,3,26,Silver,Hair Care,1
+CUST00890,Steady Nurture,24,1,631.59,4,2,2,0.0,0.06,1,0.0,1,0,0,8,Gold,Skin Care,0
+CUST00655,Steady Nurture,79,1,631.53,3,2,2,0.0,0.11,0,0.0,0,0,0,15,Silver,Fragrance,0
+CUST01217,Steady Nurture,163,1,630.07,1,2,2,0.0,0.26,0,0.0,6,1,0,36,,Makeup,1
+CUST01517,Steady Nurture,87,1,628.81,2,3,2,0.0,0.19,0,0.0,4,1,0,23,Platinum,Makeup,1
+CUST00592,Steady Nurture,20,1,627.36,4,2,2,0.0,0.4,0,0.0,3,2,0,1,,Makeup,1
+CUST01541,Steady Nurture,64,1,626.47,3,3,2,0.0,0.36,0,0.0,5,1,0,26,,Makeup,0
+CUST00424,Steady Nurture,113,1,625.54,2,2,2,0.0,0.26,0,0.0,5,2,1,33,,Makeup,1
+CUST02307,Steady Nurture,24,1,625.48,4,3,2,0.0,0.05,0,0.0,4,2,0,13,,Skin Care,0
+CUST01340,Steady Nurture,76,1,624.33,3,2,2,0.0,0.07,0,0.0,5,2,0,16,,Wellness,1
+CUST00646,Steady Nurture,117,1,624.08,2,2,2,0.0,0.07,0,0.0,5,0,0,20,Silver,Wellness,0
+CUST01065,Steady Nurture,3,1,621.74,5,2,2,0.0,0.22,0,0.0,4,2,0,3,Silver,Baby Care,0
+CUST02212,Steady Nurture,52,1,619.75,3,3,2,0.0,0.32,0,0.0,2,1,0,16,Gold,Skin Care,1
+CUST01118,Steady Nurture,170,1,618.9,1,2,2,0.0,0.29,0,0.0,0,0,1,51,,Hair Care,0
+CUST00487,Steady Nurture,29,1,617.91,4,2,2,0.0,0.32,1,0.0,2,1,0,14,Silver,Makeup,0
+CUST01721,Steady Nurture,38,1,617.29,4,3,2,0.0,0.26,0,0.0,5,2,0,19,,Skin Care,1
+CUST00517,Steady Nurture,59,1,612.95,3,2,2,0.0,0.19,0,0.0,2,1,3,8,,Skin Care,0
+CUST01250,Steady Nurture,175,1,612.27,1,2,2,0.0,0.34,0,0.0,0,0,2,35,Silver,Makeup,0
+CUST00417,Steady Nurture,151,1,611.96,1,2,2,0.0,0.09,0,0.0,0,0,1,28,,Skin Care,1
+CUST00949,Steady Nurture,130,1,610.5,2,2,2,0.0,0.14,0,0.0,2,0,0,17,,Skin Care,1
+CUST02180,Steady Nurture,122,1,606.51,2,3,2,0.0,0.24,0,0.0,7,1,1,20,Silver,Wellness,1
+CUST02196,Steady Nurture,175,1,605.92,1,3,2,0.0,0.21,0,0.0,0,0,0,38,,Makeup,1
+CUST02323,Steady Nurture,84,1,602.85,3,3,2,0.0,0.24,0,0.0,4,2,0,15,Gold,Skin Care,1
+CUST00951,Steady Nurture,62,1,602.19,3,2,2,0.0,0.12,0,0.0,6,2,2,6,Gold,Baby Care,0
+CUST01059,Steady Nurture,146,1,601.72,2,2,2,0.0,0.31,0,0.0,5,1,0,30,Platinum,Baby Care,1
+CUST00915,Steady Nurture,113,1,600.29,2,2,2,0.0,0.41,0,0.0,1,0,0,26,Silver,Hair Care,1
+CUST01951,Steady Nurture,125,1,599.47,2,3,2,0.0,0.36,0,0.0,2,1,0,46,Silver,Skin Care,1
+CUST00201,Steady Nurture,93,1,598.21,2,1,2,0.0,0.14,1,0.0,3,1,0,12,,Makeup,1
+CUST00571,Steady Nurture,32,1,598.14,4,2,2,1.0,0.28,1,0.0,5,0,0,4,,Hair Care,0
+CUST02308,Steady Nurture,116,1,595.88,2,3,2,0.0,0.38,0,0.0,0,0,0,22,,Skin Care,1
+CUST00807,Steady Nurture,112,1,594.61,2,2,2,0.0,0.25,0,0.0,4,2,0,14,,Skin Care,1
+CUST01040,Steady Nurture,130,1,594.23,2,2,2,0.0,0.31,0,0.0,1,0,0,26,,Hair Care,1
+CUST01198,Steady Nurture,31,1,592.73,4,2,2,0.0,0.32,1,0.0,5,1,0,6,Silver,Wellness,0
+CUST01946,Steady Nurture,118,1,590.95,2,3,2,0.0,0.02,0,0.0,4,2,2,10,,Skin Care,0
+CUST01504,Steady Nurture,152,1,588.35,1,3,2,1.0,0.31,0,0.0,0,0,1,32,,Baby Care,1
+CUST02132,Steady Nurture,0,1,585.94,5,3,2,0.0,0.53,0,0.0,1,0,0,5,,Skin Care,0
+CUST02014,Steady Nurture,39,1,585.15,4,3,2,0.0,0.33,0,0.0,0,0,0,4,,Baby Care,0
+CUST00897,Steady Nurture,13,1,584.95,5,2,2,0.0,0.11,0,0.0,3,1,1,2,,Baby Care,0
+CUST02313,Steady Nurture,171,1,583.08,1,3,2,0.0,0.36,0,0.0,3,1,0,30,Silver,Skin Care,0
+CUST01676,Steady Nurture,133,1,578.91,2,3,2,0.0,0.08,0,0.0,5,1,1,40,,Hair Care,1
+CUST01804,Steady Nurture,177,1,578.62,1,3,2,0.0,0.39,0,0.0,4,0,0,42,,Hair Care,1
+CUST00542,Steady Nurture,54,1,576.88,3,2,2,0.0,0.3,0,0.0,1,1,1,15,,Skin Care,0
+CUST02239,Steady Nurture,45,1,576.85,4,3,2,0.0,0.27,0,0.0,5,1,0,19,Silver,Skin Care,1
+CUST00660,Steady Nurture,43,1,573.43,4,2,2,0.0,0.16,0,0.0,7,2,2,8,Silver,Hair Care,0
+CUST00401,Steady Nurture,66,1,568.99,3,1,2,0.0,0.19,1,0.0,2,1,0,12,Silver,Hair Care,0
+CUST01484,Steady Nurture,111,1,568.21,2,3,2,0.0,0.25,0,0.0,1,0,0,15,,Hair Care,1
+CUST01183,Steady Nurture,6,1,568.08,5,2,2,0.0,0.09,0,0.0,0,0,0,3,Silver,Hair Care,0
+CUST01561,Steady Nurture,153,1,567.89,1,3,2,0.0,0.21,0,0.0,5,1,3,16,,Skin Care,1
+CUST01322,Steady Nurture,96,1,564.8,2,2,2,0.0,0.17,0,0.0,2,1,0,20,,Skin Care,1
+CUST02266,Steady Nurture,20,1,563.66,4,3,2,0.0,0.22,0,0.0,2,1,3,13,,Skin Care,0
+CUST00893,Steady Nurture,99,1,563.11,2,2,2,0.0,0.28,0,0.0,5,1,0,37,,Skin Care,1
+CUST01766,Steady Nurture,163,1,561.64,1,3,2,0.0,0.22,0,0.0,4,1,0,36,,Skin Care,1
+CUST00314,Steady Nurture,16,1,560.98,5,1,2,0.0,0.29,0,0.0,0,0,0,14,,Fragrance,1
+CUST00939,Steady Nurture,9,1,560.91,5,2,2,0.0,0.18,0,0.0,7,3,2,0,,Makeup,0
+CUST00296,Steady Nurture,132,1,560.55,2,1,2,0.0,0.12,0,0.0,2,1,0,30,Gold,Hair Care,1
+CUST01750,Steady Nurture,137,1,556.93,2,3,2,0.0,0.42,0,0.0,4,2,0,39,,Baby Care,1
+CUST02065,Steady Nurture,172,1,556.57,1,3,2,0.0,0.34,0,0.0,1,0,0,37,,Skin Care,1
+CUST00295,Steady Nurture,16,1,556.31,5,1,2,0.0,0.51,0,0.0,2,0,0,5,,Fragrance,0
+CUST00235,Steady Nurture,125,1,556.26,2,1,2,0.0,0.34,0,0.0,2,1,0,29,,Wellness,0
+CUST01906,Steady Nurture,81,1,555.37,3,3,2,0.0,0.5,0,0.0,3,0,0,28,,Skin Care,0
+CUST01945,Steady Nurture,118,1,554.68,2,3,2,0.0,0.29,0,0.0,0,0,0,24,,Baby Care,1
+CUST01910,Steady Nurture,130,1,554.5,2,3,2,0.0,0.28,0,0.0,1,1,0,40,Silver,Skin Care,1
+CUST02396,Steady Nurture,114,1,553.88,2,3,2,0.0,0.23,0,0.0,1,0,0,42,,Baby Care,1
+CUST02316,Steady Nurture,17,1,552.35,5,3,2,0.0,0.44,0,0.0,7,3,0,8,,Skin Care,0
+CUST00776,Steady Nurture,135,1,547.9,2,2,2,0.0,0.27,0,0.0,0,0,0,35,,Makeup,1
+CUST00684,Steady Nurture,140,1,547.13,2,2,2,0.0,0.34,0,0.0,2,1,0,2,Gold,Skin Care,1
+CUST01355,Steady Nurture,88,1,547.04,2,2,2,0.0,0.3,0,0.0,2,1,0,28,Silver,Wellness,0
+CUST00723,Steady Nurture,69,1,546.81,3,2,2,0.0,0.1,0,0.0,7,1,1,21,,Skin Care,1
+CUST01845,Steady Nurture,164,1,545.67,1,3,2,0.0,0.33,0,0.0,3,1,0,53,,Baby Care,1
+CUST00070,Steady Nurture,38,1,542.98,4,1,2,0.0,0.34,0,0.0,1,0,0,18,Gold,Baby Care,1
+CUST02089,Steady Nurture,20,1,542.75,4,3,2,0.0,0.23,0,0.0,1,0,0,8,,Fragrance,0
+CUST01195,Steady Nurture,94,1,542.27,2,2,2,1.0,0.23,0,0.0,4,0,0,2,Silver,Fragrance,1
+CUST01376,Steady Nurture,34,1,541.57,4,2,2,0.0,0.02,0,0.0,6,2,0,18,,Skin Care,0
+CUST00666,Steady Nurture,3,1,540.99,5,2,2,0.0,0.32,1,0.0,1,1,1,10,Silver,Fragrance,0
+CUST01648,Steady Nurture,150,1,540.77,1,3,2,0.0,0.19,0,0.0,2,1,3,23,Gold,Wellness,0
+CUST00995,Steady Nurture,159,1,538.57,1,2,2,0.0,0.34,0,0.0,6,1,1,33,,Skin Care,1
+CUST00379,Steady Nurture,75,1,538.25,3,1,2,0.0,0.11,0,0.0,2,1,0,4,,Hair Care,1
+CUST01846,Steady Nurture,76,1,537.7,3,3,2,0.0,0.29,0,0.0,5,2,0,10,,Makeup,1
+CUST01179,Steady Nurture,108,1,536.83,2,2,2,0.0,0.2,0,0.0,5,2,0,8,Silver,Wellness,1
+CUST02344,Steady Nurture,19,1,536.58,5,3,2,0.0,0.33,0,0.0,2,1,2,18,Silver,Fragrance,1
+CUST01269,Steady Nurture,57,1,534.09,3,2,2,0.0,0.08,0,0.0,4,0,1,18,,Hair Care,0
+CUST02201,Steady Nurture,129,1,533.9,2,3,2,0.0,0.14,0,0.0,2,1,0,33,Silver,Hair Care,1
+CUST02247,Steady Nurture,55,1,533.22,3,3,2,0.0,0.3,0,0.0,0,0,0,4,,Hair Care,0
+CUST00305,Steady Nurture,166,1,531.59,1,1,2,0.0,0.19,0,0.0,6,2,0,33,Silver,Skin Care,1
+CUST00510,Steady Nurture,162,1,531.36,1,2,2,0.0,0.18,0,0.0,4,1,1,29,,Makeup,1
+CUST01010,Steady Nurture,22,1,531.29,4,2,2,0.0,0.25,0,0.0,3,1,0,0,,Skin Care,0
+CUST02375,Steady Nurture,81,1,530.02,3,3,2,0.0,0.28,0,0.0,2,1,1,26,,Skin Care,0
+CUST00550,Steady Nurture,11,1,525.8,5,2,2,0.0,0.42,0,0.0,0,0,0,3,,Hair Care,0
+CUST02400,Steady Nurture,110,1,524.67,2,3,2,0.0,0.21,0,0.0,1,0,0,11,,Skin Care,1
+CUST01200,Steady Nurture,58,1,524.27,3,2,2,0.0,0.02,0,0.0,5,1,1,7,Platinum,Fragrance,0
+CUST01054,Steady Nurture,176,1,523.99,1,2,2,0.0,0.34,0,0.0,1,0,0,41,Silver,Hair Care,1
+CUST01235,Steady Nurture,161,1,522.53,1,2,2,0.0,0.15,0,0.0,3,1,1,26,,Baby Care,1
+CUST02320,Steady Nurture,97,2,519.24,2,5,2,0.0,0.345,0,0.0,3,2,2,15,,Skin Care,1
+CUST01752,Steady Nurture,171,1,516.34,1,3,2,0.0,0.3,0,0.0,2,1,0,26,,Hair Care,1
+CUST00590,Steady Nurture,140,1,515.92,2,2,2,0.0,0.31,0,0.0,7,1,3,25,,Fragrance,1
+CUST02233,Steady Nurture,94,1,515.82,2,3,2,0.0,0.3,0,0.0,4,2,0,29,,Hair Care,0
+CUST00136,Steady Nurture,71,1,514.9,3,1,2,0.0,0.3,0,0.0,7,2,0,15,Gold,Skin Care,1
+CUST02318,Steady Nurture,85,1,514.56,2,3,2,0.0,0.3,0,0.0,3,1,1,18,Silver,Makeup,0
+CUST01778,Steady Nurture,87,1,512.32,2,3,2,0.0,0.24,0,0.0,6,2,0,17,,Fragrance,1
+CUST00874,Steady Nurture,21,1,511.56,4,2,2,0.0,0.24,0,0.0,7,2,0,3,,Baby Care,1
+CUST01191,Steady Nurture,52,1,510.71,3,2,2,0.0,0.57,0,0.0,1,0,0,13,,Fragrance,1
+CUST01850,Steady Nurture,28,1,510.71,4,3,2,0.0,0.21,0,0.0,5,0,0,7,Silver,Hair Care,0
+CUST00265,Steady Nurture,77,1,510.24,3,1,2,0.0,0.38,0,0.0,7,3,0,28,Gold,Wellness,0
+CUST00492,Steady Nurture,61,1,509.57,3,2,2,0.0,0.45,0,0.0,0,0,0,16,,Makeup,0
+CUST01597,Steady Nurture,40,1,509.02,4,3,2,0.0,0.42,1,0.0,4,1,0,17,Silver,Hair Care,0
+CUST01651,Steady Nurture,87,1,508.39,2,3,2,0.0,0.14,1,0.0,0,0,1,0,,Hair Care,1
+CUST00647,Steady Nurture,64,1,507.52,3,2,2,0.0,0.13,1,0.0,2,1,0,9,Gold,Wellness,1
+CUST01800,Steady Nurture,122,1,507.22,2,3,2,0.0,0.14,0,0.0,5,2,1,25,Silver,Baby Care,1
+CUST00331,Steady Nurture,151,1,505.92,1,1,2,0.0,0.49,0,0.0,1,0,0,27,Silver,Makeup,1
+CUST00520,Steady Nurture,2,1,503.98,5,2,2,0.0,0.1,0,0.0,2,0,2,0,,Hair Care,0
+CUST00145,Steady Nurture,30,1,502.35,4,1,2,0.0,0.11,0,0.0,0,0,0,0,,Wellness,1
+CUST00439,Steady Nurture,119,1,501.55,2,2,2,0.0,0.41,0,0.0,7,3,0,18,Silver,Skin Care,1
+CUST01608,Steady Nurture,26,1,501.47,4,3,2,0.0,0.27,0,0.0,1,0,2,17,,Makeup,0
+CUST01796,Steady Nurture,33,1,500.81,4,3,2,0.0,0.26,0,0.0,4,1,0,8,Silver,Baby Care,1
+CUST01320,Steady Nurture,150,1,500.0,1,2,2,0.0,0.11,0,0.0,6,1,1,40,,Hair Care,1
+CUST02268,Steady Nurture,167,1,499.76,1,3,2,0.0,0.33,0,0.0,2,1,0,26,Gold,Wellness,1
+CUST01282,Steady Nurture,78,1,499.65,3,2,2,0.0,0.2,1,0.0,5,1,0,22,Silver,Fragrance,1
+CUST01150,Steady Nurture,167,1,499.51,1,2,2,0.0,0.29,0,0.0,3,1,0,35,Gold,Skin Care,1
+CUST02080,Steady Nurture,178,1,498.21,1,3,2,1.0,0.3,0,0.0,1,0,2,37,,Makeup,1
+CUST01548,Steady Nurture,49,1,497.12,3,3,2,0.0,0.21,0,0.0,2,1,0,18,,Makeup,0
+CUST02013,Steady Nurture,19,1,496.68,5,3,2,0.0,0.23,0,0.0,7,3,1,18,Silver,Skin Care,0
+CUST02260,Steady Nurture,69,1,494.75,3,3,2,0.0,0.25,0,0.0,7,1,1,15,Silver,Skin Care,1
+CUST01204,Steady Nurture,81,1,493.88,3,2,2,0.0,0.36,0,0.0,0,0,0,17,Gold,Skin Care,0
+CUST01393,Steady Nurture,85,1,493.02,2,2,2,0.0,0.28,0,0.0,0,0,1,18,,Wellness,1
+CUST01213,Steady Nurture,163,1,492.41,1,2,2,0.0,0.21,0,0.0,3,2,1,33,Silver,Wellness,1
+CUST00980,Steady Nurture,81,1,492.33,3,2,2,0.0,0.26,0,0.0,4,2,1,21,Silver,Baby Care,1
+CUST00480,Steady Nurture,148,1,491.6,1,2,2,0.0,0.24,0,0.0,2,0,0,28,Gold,Hair Care,1
+CUST02188,Steady Nurture,125,1,491.48,2,3,2,0.0,0.44,0,0.0,1,0,0,25,,Fragrance,1
+CUST01100,Steady Nurture,24,1,491.36,4,2,2,0.0,0.36,0,0.0,3,1,0,0,,Makeup,0
+CUST02341,Steady Nurture,31,1,490.32,4,3,2,0.0,0.13,0,0.0,2,0,0,7,,Fragrance,0
+CUST00046,Steady Nurture,127,1,489.87,2,1,2,0.0,0.13,0,0.0,7,4,0,29,Gold,Baby Care,1
+CUST00054,Steady Nurture,6,1,489.85,5,1,2,0.0,0.25,0,0.0,3,1,0,0,,Hair Care,0
+CUST01673,Steady Nurture,24,1,489.02,4,3,2,0.0,0.19,0,0.0,3,1,1,31,,Makeup,0
+CUST01767,Steady Nurture,145,1,488.2,2,3,2,0.0,0.32,0,0.0,5,1,0,33,,Hair Care,1
+CUST00467,Steady Nurture,3,1,487.76,5,2,2,0.0,0.22,0,0.0,7,4,1,0,Silver,Makeup,0
+CUST01288,Steady Nurture,132,1,486.14,2,2,2,0.0,0.38,0,0.0,0,0,0,25,,Hair Care,1
+CUST01566,Steady Nurture,5,1,486.05,5,3,2,0.0,0.35,0,0.0,0,0,0,6,Silver,Hair Care,0
+CUST01229,Steady Nurture,147,1,484.49,2,2,2,0.0,0.23,0,0.0,5,3,0,8,,Baby Care,1
+CUST02219,Steady Nurture,39,1,484.4,4,3,2,0.0,0.11,0,0.0,4,2,1,2,,Makeup,1
+CUST01709,Steady Nurture,157,1,484.31,1,3,2,0.0,0.31,0,0.0,1,0,3,26,Gold,Baby Care,1
+CUST02393,Steady Nurture,122,1,483.18,2,3,2,0.0,0.0,0,0.0,0,0,0,29,,Fragrance,0
+CUST00568,Steady Nurture,34,1,482.12,4,2,2,0.0,0.38,0,0.0,3,1,0,10,Silver,Hair Care,1
+CUST02084,Steady Nurture,165,1,481.85,1,3,2,0.0,0.32,0,0.0,2,0,1,41,,Baby Care,1
+CUST00757,Steady Nurture,8,1,481.24,5,2,2,0.0,0.33,0,0.0,4,1,1,0,Silver,Skin Care,0
+CUST02087,Steady Nurture,14,1,479.82,5,3,2,0.0,0.37,0,0.0,3,1,0,0,Silver,Hair Care,0
+CUST01045,Steady Nurture,143,1,478.91,2,2,2,0.0,0.11,0,0.0,4,1,0,14,,Skin Care,0
+CUST01719,Steady Nurture,148,1,472.14,1,3,2,0.0,0.21,0,0.0,4,0,0,20,Silver,Hair Care,1
+CUST00326,Steady Nurture,124,1,471.14,2,1,2,0.0,0.22,0,0.0,7,3,3,26,Platinum,Skin Care,1
+CUST00384,Steady Nurture,26,1,470.31,4,1,2,0.0,0.22,0,0.0,0,0,0,0,,Fragrance,0
+CUST02161,Steady Nurture,153,1,470.02,1,3,2,0.0,0.46,0,0.0,1,0,0,41,,Wellness,1
+CUST00559,Steady Nurture,1,1,469.57,5,2,2,0.0,0.22,0,0.0,2,1,1,0,,Skin Care,0
+CUST02121,Steady Nurture,23,1,467.21,4,3,2,0.0,0.33,0,0.0,6,2,0,1,Silver,Skin Care,0
+CUST00925,Steady Nurture,44,1,464.59,4,2,2,0.0,0.3,1,0.0,6,1,0,0,,Skin Care,0
+CUST01640,Steady Nurture,105,1,464.57,2,3,2,0.0,0.35,0,0.0,6,3,0,12,Silver,Baby Care,1
+CUST01043,Steady Nurture,74,1,464.25,3,2,2,0.0,0.62,0,0.0,1,0,0,8,,Hair Care,1
+CUST00563,Steady Nurture,105,1,463.49,2,2,2,0.0,0.23,0,0.0,1,0,0,20,Silver,Wellness,1
+CUST02073,Steady Nurture,34,1,462.53,4,3,2,0.0,0.24,0,0.0,0,0,0,3,,Hair Care,1
+CUST00719,Steady Nurture,168,1,461.68,1,2,2,0.0,0.41,0,0.0,2,1,0,38,Silver,Skin Care,0
+CUST01417,Steady Nurture,149,1,461.24,1,2,2,0.0,0.42,0,0.0,3,1,0,26,,Fragrance,1
+CUST01589,Steady Nurture,147,1,460.78,2,3,2,0.0,0.23,0,0.0,1,0,0,24,,Hair Care,1
+CUST00319,Steady Nurture,147,1,460.74,2,1,2,0.0,0.33,0,0.0,0,0,0,29,Silver,Hair Care,1
+CUST00300,Steady Nurture,5,1,459.9,5,1,2,0.0,0.42,0,0.0,5,0,0,1,Platinum,Skin Care,0
+CUST02148,Steady Nurture,173,1,459.5,1,3,2,0.0,0.33,0,0.0,1,1,0,31,,Baby Care,0
+CUST01933,Steady Nurture,39,1,457.58,4,3,2,0.0,0.1,0,0.0,6,2,2,0,,Wellness,1
+CUST02204,Steady Nurture,175,1,456.72,1,3,2,0.0,0.15,0,0.0,1,0,1,46,,Skin Care,1
+CUST01603,Steady Nurture,166,1,455.96,1,3,2,1.0,0.24,0,0.0,0,0,0,27,Silver,Fragrance,1
+CUST01095,Steady Nurture,41,1,455.86,4,2,2,0.0,0.31,0,0.0,2,0,1,16,Gold,Hair Care,0
+CUST01363,Steady Nurture,83,1,454.39,3,2,2,0.0,0.14,0,0.0,7,3,2,11,Gold,Baby Care,0
+CUST01944,Steady Nurture,13,1,451.76,5,3,2,0.0,0.12,0,0.0,6,1,0,4,,Hair Care,0
+CUST01339,Steady Nurture,162,1,450.33,1,2,2,0.0,0.26,0,0.0,3,1,0,37,Gold,Hair Care,1
+CUST01926,Steady Nurture,130,1,449.37,2,3,2,0.0,0.32,0,0.0,5,1,0,18,Silver,Skin Care,1
+CUST02123,Steady Nurture,108,1,448.88,2,3,2,0.0,0.17,0,0.0,0,0,1,17,,Hair Care,0
+CUST00594,Steady Nurture,91,1,448.78,2,2,2,0.0,0.5,0,0.0,0,0,0,16,,Fragrance,1
+CUST00537,Steady Nurture,2,1,447.58,5,2,2,0.0,0.32,0,0.0,4,1,0,5,,Makeup,0
+CUST00824,Steady Nurture,4,1,446.93,5,2,2,0.0,0.14,0,0.0,4,2,0,0,Gold,Makeup,0
+CUST02191,Steady Nurture,158,1,445.44,1,3,2,0.0,0.19,0,0.0,4,1,0,13,Silver,Baby Care,1
+CUST00243,Steady Nurture,69,1,444.6,3,1,2,1.0,0.43,1,0.0,3,1,0,22,Gold,Skin Care,1
+CUST00781,Steady Nurture,49,1,442.8,3,2,2,0.0,0.38,0,0.0,4,0,0,14,Gold,Skin Care,0
+CUST00742,Steady Nurture,49,1,441.54,3,2,2,0.0,0.47,0,0.0,5,2,0,8,,Baby Care,1
+CUST01837,Steady Nurture,76,1,441.28,3,3,2,0.0,0.47,0,0.0,5,2,0,9,,Makeup,1
+CUST02139,Steady Nurture,28,1,440.82,4,3,2,0.0,0.45,0,0.0,3,1,0,7,,Fragrance,0
+CUST01031,Steady Nurture,174,1,439.44,1,2,2,0.0,0.43,0,0.0,4,1,0,48,Silver,Skin Care,1
+CUST00706,Steady Nurture,2,1,439.07,5,2,2,0.0,0.33,0,0.0,2,1,0,0,,Skin Care,0
+CUST01143,Steady Nurture,0,1,438.47,5,2,2,0.0,0.4,0,0.0,1,0,0,10,,Makeup,0
+CUST00106,Steady Nurture,61,1,436.15,3,1,2,0.0,0.24,0,0.0,5,1,0,21,,Wellness,1
+CUST01958,Steady Nurture,113,1,436.01,2,3,2,0.0,0.49,0,0.0,5,0,0,20,Silver,Hair Care,1
+CUST00037,Steady Nurture,102,1,435.83,2,1,2,0.0,0.43,0,0.0,5,2,0,28,,Makeup,0
+CUST00160,Steady Nurture,177,1,433.18,1,1,2,0.0,0.23,0,0.0,4,1,0,37,,Wellness,1
+CUST01805,Steady Nurture,37,1,433.16,4,3,2,0.0,0.3,0,0.0,0,0,1,23,Gold,Skin Care,1
+CUST00372,Steady Nurture,56,1,431.11,3,1,2,0.0,0.38,1,0.0,2,1,0,18,,Fragrance,0
+CUST01853,Steady Nurture,153,1,430.99,1,3,2,0.0,0.63,0,0.0,0,0,0,27,Silver,Baby Care,1
+CUST02361,Steady Nurture,43,1,430.86,4,3,2,0.0,0.28,0,0.0,2,1,0,13,Silver,Baby Care,1
+CUST00092,Steady Nurture,21,1,430.85,4,1,2,0.0,0.26,0,0.0,1,0,0,3,,Hair Care,0
+CUST01817,Steady Nurture,147,1,429.19,2,3,2,0.0,0.29,0,0.0,6,2,0,30,,Skin Care,1
+CUST01618,Steady Nurture,84,1,426.08,3,3,2,0.0,0.43,0,0.0,2,0,0,30,Silver,Skin Care,1
+CUST00193,Steady Nurture,157,1,424.74,1,1,2,0.0,0.21,0,0.0,3,1,2,30,,Skin Care,1
+CUST01913,Steady Nurture,78,1,422.52,3,3,2,0.0,0.44,0,0.0,2,1,0,6,,Baby Care,1
+CUST01333,Steady Nurture,47,1,420.65,3,2,2,0.0,0.18,0,0.0,2,1,1,0,,Skin Care,1
+CUST01534,Steady Nurture,22,1,416.32,4,3,2,0.0,0.24,0,0.0,7,3,0,15,,Skin Care,0
+CUST01296,Steady Nurture,16,1,416.31,5,2,2,0.0,0.41,0,0.0,2,1,0,15,,Hair Care,0
+CUST01078,Steady Nurture,156,1,415.88,1,2,2,0.0,0.23,0,0.0,2,0,1,39,Silver,Skin Care,1
+CUST00661,Steady Nurture,180,1,415.44,1,2,2,0.0,0.44,0,0.0,1,0,0,33,,Wellness,1
+CUST00045,Steady Nurture,96,1,413.75,2,1,2,0.0,0.33,0,0.0,6,1,1,10,,Skin Care,1
+CUST00794,Steady Nurture,171,1,413.58,1,2,2,0.0,0.23,0,0.0,7,0,0,39,Gold,Wellness,1
+CUST01929,Steady Nurture,163,1,412.99,1,3,2,0.0,0.24,0,0.0,5,2,0,29,Gold,Hair Care,1
+CUST00519,Steady Nurture,81,1,412.42,3,2,2,0.0,0.33,0,0.0,0,0,0,11,Gold,Baby Care,0
+CUST01276,Steady Nurture,120,1,412.12,2,2,2,0.0,0.4,0,0.0,3,0,0,22,Silver,Skin Care,0
+CUST01758,Steady Nurture,78,1,411.88,3,3,2,0.0,0.33,0,0.0,2,1,1,10,,Skin Care,1
+CUST00343,Steady Nurture,94,1,410.91,2,1,2,0.0,0.13,0,0.0,7,4,1,20,,Makeup,0
+CUST00825,Steady Nurture,97,1,410.77,2,2,2,0.0,0.25,0,0.0,3,2,3,31,,Skin Care,1
+CUST01432,Steady Nurture,102,1,410.51,2,2,2,0.0,0.25,0,0.0,2,1,0,25,,Baby Care,1
+CUST00844,Steady Nurture,19,1,410.24,5,2,2,0.0,0.32,0,0.0,1,0,1,5,Silver,Skin Care,0
+CUST00210,Steady Nurture,128,1,409.67,2,1,2,0.0,0.41,0,0.0,3,1,0,38,,Hair Care,1
+CUST00821,Steady Nurture,94,1,409.56,2,2,2,0.0,0.36,1,0.0,6,3,0,27,Silver,Skin Care,0
+CUST00797,Steady Nurture,9,1,408.27,5,2,2,0.0,0.16,0,0.0,7,3,1,9,Platinum,Skin Care,0
+CUST01669,Steady Nurture,143,1,406.94,2,3,2,0.0,0.27,0,0.0,0,0,0,26,Gold,Baby Care,1
+CUST01221,Steady Nurture,13,1,405.2,5,2,2,0.0,0.33,0,0.0,6,1,0,21,,Hair Care,0
+CUST02242,Steady Nurture,130,1,404.78,2,3,2,0.0,0.37,0,0.0,1,0,0,29,,Makeup,1
+CUST01006,Steady Nurture,4,1,404.58,5,2,2,0.0,0.2,0,0.0,3,2,0,4,Silver,Skin Care,0
+CUST01818,Steady Nurture,168,1,403.61,1,3,2,0.0,0.26,0,0.0,1,0,0,38,Silver,Wellness,1
+CUST00627,Steady Nurture,75,1,403.11,3,2,2,0.0,0.28,0,0.0,6,2,1,17,Silver,Hair Care,1
+CUST01989,Steady Nurture,70,1,402.97,3,3,2,0.0,0.27,0,0.0,0,0,0,10,Silver,Hair Care,1
+CUST01782,Steady Nurture,137,1,402.31,2,3,2,0.0,0.45,0,0.0,1,0,0,31,,Hair Care,1
+CUST00023,Steady Nurture,21,1,400.98,4,1,2,0.0,0.25,0,0.0,3,1,1,7,Gold,Baby Care,0
+CUST01628,Steady Nurture,180,1,399.53,1,3,2,1.0,0.31,0,0.0,4,1,0,25,Silver,Baby Care,1
+CUST00231,Steady Nurture,23,1,397.92,4,1,2,0.0,0.29,0,0.0,6,1,0,0,,Skin Care,0
+CUST02012,Steady Nurture,4,1,397.31,5,3,2,0.0,0.37,1,0.0,7,1,0,2,Silver,Makeup,0
+CUST01318,Steady Nurture,130,1,396.5,2,2,2,0.0,0.13,0,0.0,2,1,1,24,Silver,Hair Care,1
+CUST01341,Steady Nurture,38,1,395.13,4,2,2,0.0,0.23,0,0.0,5,2,0,26,,Skin Care,1
+CUST00077,Steady Nurture,109,1,394.32,2,1,2,0.0,0.36,0,0.0,0,0,0,20,,Makeup,1
+CUST01687,Steady Nurture,81,1,392.39,3,3,2,0.0,0.08,0,0.0,3,1,0,24,,Baby Care,1
+CUST00766,Steady Nurture,166,1,389.83,1,2,2,0.0,0.3,0,0.0,7,0,0,46,,Hair Care,1
+CUST02297,Steady Nurture,27,1,389.45,4,3,2,0.0,0.19,0,0.0,3,1,2,1,Silver,Makeup,1
+CUST01047,Steady Nurture,149,1,389.07,1,2,2,0.0,0.22,0,0.0,2,0,0,26,Silver,Wellness,1
+CUST01462,Steady Nurture,80,1,388.39,3,2,2,0.0,0.21,0,0.0,3,1,0,13,,Skin Care,0
+CUST02230,Steady Nurture,24,1,388.37,4,3,2,0.0,0.14,0,0.0,1,0,0,4,,Baby Care,1
+CUST01701,Steady Nurture,14,1,388.29,5,3,2,0.0,0.34,0,0.0,3,2,1,16,,Baby Care,1
+CUST01849,Steady Nurture,34,1,385.85,4,3,2,0.0,0.36,0,0.0,3,1,0,12,,Skin Care,0
+CUST02304,Steady Nurture,36,1,385.75,4,3,2,0.0,0.25,0,0.0,6,1,2,14,Silver,Makeup,1
+CUST01937,Steady Nurture,120,1,383.33,2,3,2,0.0,0.19,0,0.0,3,0,0,27,,Hair Care,1
+CUST01553,Steady Nurture,153,1,381.8,1,3,2,0.0,0.25,0,0.0,4,2,1,27,Silver,Skin Care,1
+CUST01308,Steady Nurture,119,1,380.96,2,2,2,0.0,0.27,0,0.0,5,2,1,33,Silver,Hair Care,1
+CUST01165,Steady Nurture,155,1,380.89,1,2,2,0.0,0.25,0,0.0,5,1,0,31,Silver,Skin Care,1
+CUST01067,Steady Nurture,25,1,380.56,4,2,2,0.0,0.29,0,0.0,3,1,0,6,Platinum,Baby Care,0
+CUST01162,Steady Nurture,175,1,377.52,1,2,2,0.0,0.25,0,0.0,1,0,0,54,Gold,Skin Care,0
+CUST00157,Steady Nurture,0,1,376.83,5,1,2,0.0,0.22,0,0.0,3,1,1,5,,Skin Care,1
+CUST00733,Steady Nurture,66,1,376.53,3,2,2,0.0,0.31,0,0.0,5,1,0,8,Gold,Wellness,0
+CUST00100,Steady Nurture,70,1,372.37,3,1,1,0.0,0.29,0,0.0,1,0,0,29,,Skin Care,0
+CUST00586,Steady Nurture,128,1,371.62,2,2,1,0.0,0.26,0,0.0,1,0,0,22,Gold,Hair Care,1
+CUST01230,Steady Nurture,112,1,370.67,2,2,1,0.0,0.24,0,0.0,2,0,0,24,,Skin Care,1
+CUST01476,Steady Nurture,127,1,370.67,2,2,1,0.0,0.27,0,0.0,0,0,0,29,Platinum,Makeup,1
+CUST00142,Steady Nurture,169,1,369.26,1,1,1,0.0,0.37,0,0.0,2,0,0,41,,Hair Care,1
+CUST00760,Steady Nurture,162,1,368.74,1,2,1,1.0,0.32,0,0.0,1,0,0,37,,Baby Care,1
+CUST01372,Steady Nurture,71,1,366.8,3,2,1,1.0,0.1,1,0.0,5,2,0,31,Silver,Skin Care,1
+CUST02220,Steady Nurture,70,1,366.62,3,3,1,0.0,0.23,0,0.0,7,1,0,7,Silver,Makeup,0
+CUST02147,Steady Nurture,124,1,365.94,2,3,1,0.0,0.43,0,0.0,1,0,0,36,,Wellness,1
+CUST00649,Steady Nurture,124,1,364.41,2,2,1,0.0,0.34,0,0.0,5,3,0,16,Silver,Makeup,1
+CUST00774,Steady Nurture,101,1,364.21,2,2,1,0.0,0.15,0,0.0,2,1,0,28,Silver,Baby Care,1
+CUST00875,Steady Nurture,30,1,363.1,4,2,1,0.0,0.31,0,0.0,1,0,0,6,,Hair Care,0
+CUST00043,Steady Nurture,24,1,363.01,4,1,1,0.0,0.43,0,0.0,3,0,0,0,Gold,Baby Care,0
+CUST00001,Steady Nurture,107,1,362.73,2,1,1,0.0,0.23,0,0.0,1,0,0,20,Silver,Makeup,1
+CUST00361,Steady Nurture,169,1,361.04,1,1,1,1.0,0.12,0,0.0,3,1,1,20,,Skin Care,1
+CUST00703,Steady Nurture,104,1,360.06,2,2,1,0.0,0.31,0,0.0,3,2,0,27,,Baby Care,1
+CUST01722,Steady Nurture,59,1,359.06,3,3,1,0.0,0.14,0,0.0,1,0,0,9,Silver,Wellness,1
+CUST00828,Steady Nurture,90,1,355.91,2,2,1,0.0,0.39,0,0.0,5,1,0,17,,Skin Care,1
+CUST01537,Steady Nurture,123,1,355.81,2,3,1,0.0,0.32,0,0.0,3,1,0,34,,Makeup,1
+CUST00746,Steady Nurture,177,1,352.33,1,2,1,0.0,0.53,0,0.0,0,0,0,17,,Skin Care,1
+CUST01207,Steady Nurture,110,1,350.93,2,2,1,0.0,0.43,0,0.0,0,0,0,21,,Skin Care,1
+CUST00261,Steady Nurture,51,1,350.44,3,1,1,0.0,0.44,0,0.0,0,0,0,0,,Wellness,0
+CUST01739,Steady Nurture,75,1,349.72,3,3,1,0.0,0.45,0,0.0,5,2,0,7,Silver,Skin Care,0
+CUST00718,Steady Nurture,117,1,348.64,2,2,1,0.0,0.2,0,0.0,2,1,1,35,,Hair Care,1
+CUST00621,Steady Nurture,92,1,348.53,2,2,1,0.0,0.29,0,0.0,6,2,1,14,,Fragrance,1
+CUST02324,Steady Nurture,178,1,347.75,1,3,1,0.0,0.51,0,0.0,2,0,0,43,,Baby Care,1
+CUST00700,Steady Nurture,49,1,345.91,3,2,1,0.0,0.22,0,0.0,1,0,0,22,,Skin Care,0
+CUST01049,Steady Nurture,144,1,345.2,2,2,1,0.0,0.11,0,0.0,6,2,1,25,,Makeup,1
+CUST01261,Steady Nurture,18,1,345.05,5,2,1,0.0,0.28,0,0.0,1,0,0,0,Gold,Hair Care,0
+CUST01577,Steady Nurture,107,1,343.71,2,3,1,1.0,0.42,0,0.0,3,1,0,16,Silver,Baby Care,1
+CUST01789,Steady Nurture,52,1,341.52,3,3,1,0.0,0.36,0,0.0,6,1,0,0,,Skin Care,1
+CUST00278,Steady Nurture,69,1,339.56,3,1,1,0.0,0.27,1,0.0,7,1,0,22,,Skin Care,1
+CUST01089,Steady Nurture,25,1,337.51,4,2,1,0.0,0.43,0,0.0,2,0,0,11,,Hair Care,1
+CUST00476,Steady Nurture,140,1,335.33,2,2,1,0.0,0.63,0,0.0,6,3,0,24,Platinum,Skin Care,1
+CUST01665,Steady Nurture,75,1,335.28,3,3,1,0.0,0.18,0,0.0,6,1,1,6,,Hair Care,1
+CUST01009,Steady Nurture,41,1,334.39,4,2,1,0.0,0.32,0,0.0,7,4,0,0,,Baby Care,0
+CUST01840,Steady Nurture,101,1,333.12,2,3,1,0.0,0.45,0,0.0,5,2,0,9,Platinum,Skin Care,0
+CUST01751,Steady Nurture,61,1,332.52,3,3,1,0.0,0.37,0,0.0,3,0,0,7,,Hair Care,0
+CUST02380,Steady Nurture,136,1,331.92,2,3,1,0.0,0.51,0,0.0,0,0,0,29,,Fragrance,1
+CUST00756,Steady Nurture,113,1,329.74,2,2,1,0.0,0.33,0,0.0,0,0,0,17,Silver,Baby Care,1
+CUST01400,Steady Nurture,134,1,328.61,2,2,1,0.0,0.15,0,0.0,1,1,0,38,,Skin Care,1
+CUST02232,Steady Nurture,0,1,327.98,5,3,1,0.0,0.22,0,0.0,5,3,0,2,Silver,Baby Care,0
+CUST01585,Steady Nurture,23,1,327.29,4,3,1,0.0,0.32,0,0.0,4,1,0,9,,Makeup,1
+CUST01661,Steady Nurture,154,1,326.3,1,3,1,1.0,0.39,0,0.0,0,0,0,18,,Skin Care,1
+CUST00997,Steady Nurture,180,1,325.85,1,2,1,0.0,0.33,0,0.0,4,1,1,36,,Wellness,1
+CUST00929,Steady Nurture,43,1,325.51,4,2,1,0.0,0.11,0,0.0,5,3,1,10,,Baby Care,0
+CUST01506,Steady Nurture,140,1,318.41,2,3,1,0.0,0.4,0,0.0,4,0,0,32,Silver,Hair Care,1
+CUST01347,Steady Nurture,128,1,316.63,2,2,1,0.0,0.39,0,0.0,3,1,0,27,,Hair Care,1
+CUST01878,Steady Nurture,22,1,314.15,4,3,1,0.0,0.55,0,0.0,4,1,0,6,,Skin Care,1
+CUST01886,Steady Nurture,78,1,309.36,3,3,1,0.0,0.15,0,0.0,6,2,0,23,,Skin Care,1
+CUST01599,Steady Nurture,82,1,307.89,3,3,1,0.0,0.24,0,0.0,3,1,2,35,,Baby Care,1
+CUST00307,Steady Nurture,32,1,307.42,4,1,1,1.0,0.5,1,0.0,0,0,0,13,Gold,Fragrance,1
+CUST00471,Steady Nurture,126,1,307.23,2,2,1,0.0,0.49,0,0.0,5,2,0,27,,Skin Care,1
+CUST01360,Steady Nurture,160,1,306.65,1,2,1,0.0,0.3,0,0.0,6,1,2,35,Silver,Hair Care,1
+CUST00886,Steady Nurture,1,1,304.87,5,2,1,0.0,0.42,0,0.0,3,1,0,12,,Skin Care,0
+CUST00277,Steady Nurture,2,1,304.61,5,1,1,0.0,0.23,0,0.0,2,0,0,12,Silver,Wellness,0
+CUST01029,Steady Nurture,110,1,302.44,2,2,1,0.0,0.31,0,0.0,3,0,0,12,Gold,Skin Care,0
+CUST01956,Steady Nurture,78,1,301.98,3,3,1,0.0,0.28,0,0.0,5,1,1,2,,Hair Care,1
+CUST00579,Steady Nurture,10,1,301.68,5,2,1,0.0,0.39,0,0.0,1,0,0,1,,Skin Care,1
+CUST01690,Steady Nurture,70,1,301.13,3,3,1,1.0,0.65,1,0.0,2,1,0,10,,Wellness,1
+CUST00638,Steady Nurture,173,1,300.91,1,2,1,0.0,0.33,0,0.0,0,0,0,44,,Wellness,1
+CUST01987,Steady Nurture,127,1,299.78,2,3,1,0.0,0.47,0,0.0,4,2,0,27,,Skin Care,1
+CUST00329,Steady Nurture,1,1,299.28,5,1,1,0.0,0.06,0,0.0,1,0,0,0,Gold,Skin Care,0
+CUST01875,Steady Nurture,74,1,296.55,3,3,1,0.0,0.36,0,0.0,0,0,0,13,,Skin Care,1
+CUST01181,Steady Nurture,137,1,296.32,2,2,1,0.0,0.3,0,0.0,2,1,0,14,,Skin Care,1
+CUST01170,Steady Nurture,139,1,294.87,2,2,1,0.0,0.34,0,0.0,2,0,0,41,,Makeup,1
+CUST00060,Steady Nurture,145,1,293.22,2,1,1,0.0,0.36,0,0.0,5,2,0,20,,Skin Care,1
+CUST02355,Steady Nurture,9,1,293.2,5,3,1,0.0,0.41,1,0.0,0,0,0,0,,Skin Care,0
+CUST01598,Steady Nurture,68,1,292.55,3,3,1,0.0,0.31,0,0.0,4,1,2,0,Silver,Hair Care,0
+CUST00677,Steady Nurture,6,1,291.61,5,2,1,0.0,0.36,0,0.0,1,0,0,13,,Fragrance,0
+CUST01373,Steady Nurture,45,1,291.54,4,2,1,0.0,0.6,0,0.0,4,2,0,10,,Skin Care,1
+CUST01791,Steady Nurture,82,1,287.89,3,3,1,0.0,0.4,0,0.0,5,0,0,12,,Fragrance,1
+CUST02097,Steady Nurture,59,1,286.55,3,3,1,0.0,0.33,0,0.0,5,2,0,3,Silver,Fragrance,0
+CUST01606,Steady Nurture,180,1,282.09,1,3,1,0.0,0.45,0,0.0,1,0,0,36,Silver,Baby Care,1
+CUST01374,Steady Nurture,88,1,282.0,2,2,1,0.0,0.19,0,0.0,5,2,0,24,,Baby Care,1
+CUST02265,Steady Nurture,31,1,280.88,4,3,1,0.0,0.54,0,0.0,3,2,0,0,Silver,Skin Care,1
+CUST02283,Steady Nurture,132,1,272.29,2,3,1,0.0,0.35,0,0.0,1,0,0,26,,Wellness,1
+CUST02275,Steady Nurture,21,1,270.79,4,3,1,0.0,0.34,0,0.0,5,1,0,0,Silver,Hair Care,0
+CUST00120,Steady Nurture,26,1,261.95,4,1,1,0.0,0.27,0,0.0,6,3,0,5,Silver,Fragrance,0
+CUST01857,Steady Nurture,74,1,257.75,3,3,1,0.0,0.57,0,0.0,1,0,0,7,,Skin Care,1
+CUST02152,Steady Nurture,109,1,243.22,2,3,1,0.0,0.23,0,0.0,4,1,0,28,Silver,Skin Care,1
+CUST00606,Steady Nurture,120,1,240.15,2,2,1,0.0,0.24,0,0.0,7,2,0,28,Gold,Wellness,1
+CUST00664,Steady Nurture,20,1,237.27,4,2,1,0.0,0.34,1,0.0,1,0,0,0,,Hair Care,0
+CUST01020,Steady Nurture,131,1,236.73,2,2,1,0.0,0.33,0,0.0,1,0,0,29,Silver,Hair Care,1
+CUST01808,Steady Nurture,17,1,234.39,5,3,1,0.0,0.44,0,0.0,5,2,0,2,,Hair Care,0
+CUST01357,Steady Nurture,126,1,230.99,2,2,1,0.0,0.56,0,0.0,2,1,0,23,,Fragrance,1
+CUST00518,Steady Nurture,23,1,226.9,4,2,1,0.0,0.12,0,0.0,5,2,0,0,Gold,Skin Care,0
+CUST02003,Steady Nurture,169,1,225.92,1,3,1,0.0,0.51,0,0.0,3,1,0,30,,Skin Care,1
+CUST02235,Steady Nurture,52,1,221.66,3,3,1,0.0,0.36,0,0.0,1,1,0,6,,Baby Care,1
+CUST00470,Steady Nurture,166,1,218.29,1,2,1,0.0,0.51,0,0.0,1,0,0,41,Silver,Skin Care,1
+CUST02278,Steady Nurture,116,1,217.79,2,3,1,0.0,0.53,0,0.0,0,0,0,28,,Hair Care,1
+CUST00402,Steady Nurture,132,1,192.19,2,1,1,0.0,0.28,0,0.0,1,0,1,27,Gold,Skin Care,1
+CUST00191,Steady Nurture,28,1,149.0,4,1,1,0.0,0.34,0,0.0,6,2,0,11,Silver,Hair Care,0
+CUST01041,Steady Nurture,164,1,149.0,1,2,1,0.0,0.35,0,0.0,1,0,0,34,Silver,Baby Care,0
+CUST01121,Steady Nurture,88,1,149.0,2,2,1,0.0,0.64,0,0.0,0,0,0,0,Silver,Hair Care,0
+CUST01203,Steady Nurture,60,1,149.0,3,2,1,0.0,0.56,0,0.0,4,1,0,7,,Hair Care,0
+CUST01366,Steady Nurture,98,1,149.0,2,2,1,0.0,0.53,0,0.0,4,0,0,30,Gold,Makeup,1

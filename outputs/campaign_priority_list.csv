@@ -1,0 +1,401 @@
+customer_id,snapshot_date,city_tier,age_group,acquisition_channel,loyalty_tier,preferred_category,marketing_consent,recency_days,frequency_180d,monetary_180d,return_rate_180d,avg_discount_pct_180d,avg_rating_180d,category_diversity_180d,ticket_count_90d,negative_ticket_rate_90d,avg_resolution_hours_90d,days_since_signup,sessions_30d,product_views_30d,cart_adds_30d,wishlist_adds_30d,abandoned_carts_30d,email_opens_30d,campaign_clicks_30d,last_visit_days_ago,churn_next_60d,split,r_score,f_score,m_score,rfm_score,segment_name,priority_score,recommended_budget_inr
+CUST01283,2025-09-30,Tier 2,18-24,Referral,,Makeup,Yes,40,8,5650.74,0.125,0.328,3.62,5,1,1.0,1.0,310,7,39,2,0,1,0,0,0,1,train,4,5,5,455,Champions,179.47803118931625,90
+CUST00110,2025-09-30,Tier 2,35-44,Referral,,Skin Care,No,35,3,2424.8,0.0,0.233,5.0,2,2,0.5,34.9,319,4,15,1,1,0,0,0,8,1,train,4,5,5,455,Champions,177.55741652112346,90
+CUST02101,2025-09-30,Tier 2,25-34,Referral,,Skin Care,No,18,5,3983.49,0.0,0.404,4.8,3,1,1.0,13.9,312,6,17,0,1,0,0,0,0,1,train,5,5,5,555,Champions,177.0311522217663,90
+CUST01713,2025-09-30,Tier 1,18-24,Referral,,Hair Care,Yes,41,5,3851.72,0.4,0.202,3.8,2,1,1.0,13.5,528,1,3,0,0,0,0,0,10,1,validation,4,5,5,455,Champions,176.7957426993749,90
+CUST00208,2025-09-30,Tier 1,18-24,Organic,,Fragrance,Yes,91,4,3282.3,0.0,0.18,4.25,3,1,1.0,8.9,332,2,10,1,0,0,3,1,24,1,train,2,5,5,255,Service-Recovery Needed,175.67623005213557,125
+CUST01148,2025-09-30,Tier 1,35-44,Organic,,Hair Care,No,128,7,5448.0,0.0,0.139,3.86,5,0,0.0,0.0,448,1,3,0,0,0,0,0,26,1,train,2,5,5,255,At-Risk Repeat Buyers,175.2223116920817,120
+CUST01073,2025-09-30,Tier 1,18-24,Referral,,Makeup,No,80,1,2726.65,1.0,0.13,4.0,1,1,1.0,15.3,338,5,17,1,1,1,0,0,29,1,train,3,2,5,325,Service-Recovery Needed,174.37836998128458,125
+CUST01075,2025-09-30,Tier 3,45+,Instagram,,Skin Care,Yes,26,2,1464.29,1.0,0.065,4.5,2,2,0.5,24.6,106,1,5,0,0,0,4,0,0,1,validation,4,4,4,444,Champions,174.0286591785575,90
+CUST00512,2025-09-30,Tier 1,35-44,Google Search,Silver,Makeup,Yes,16,4,2468.63,0.0,0.203,4.25,3,1,0.0,8.9,131,6,16,2,1,1,4,0,9,1,train,5,5,5,555,Champions,173.68276534581278,90
+CUST02072,2025-09-30,Tier 1,18-24,Google Search,,Hair Care,Yes,35,7,4340.19,0.0,0.42,3.43,4,0,0.0,0.0,526,4,15,1,1,1,0,0,1,1,test,4,5,5,455,Champions,173.6313264814106,90
+CUST01579,2025-09-30,Tier 1,18-24,Marketplace,Silver,Makeup,Yes,45,5,4218.4,0.0,0.27,2.8,4,0,0.0,0.0,400,9,34,4,2,1,2,1,16,1,train,4,5,5,455,Champions,173.43213751778706,90
+CUST02060,2025-09-30,Tier 1,45+,Google Search,,Makeup,Yes,23,2,1331.01,0.5,0.235,3.5,2,2,0.5,22.2,79,4,13,2,1,1,3,0,6,1,test,4,4,4,444,Champions,173.36111051005764,90
+CUST00850,2025-09-30,Tier 1,25-34,Organic,Silver,Skin Care,Yes,7,2,2278.03,0.5,0.355,2.5,2,1,1.0,7.8,157,5,30,1,1,1,0,0,4,1,validation,5,4,5,545,Champions,173.12053634979122,90
+CUST00071,2025-09-30,Tier 3,25-34,Influencer,,Hair Care,Yes,32,1,2062.5,0.0,0.08,4.0,1,1,1.0,33.0,39,1,3,0,0,0,6,2,12,1,train,4,1,5,415,Service-Recovery Needed,172.42511194434846,125
+CUST02199,2025-09-30,Tier 2,35-44,Organic,,Skin Care,Yes,96,3,2042.03,0.333,0.2,4.33,2,1,1.0,26.0,344,3,13,1,0,0,0,0,16,1,train,2,5,5,255,Service-Recovery Needed,172.35532495298335,125
+CUST01576,2025-09-30,Tier 2,18-24,Marketplace,Silver,Makeup,Yes,82,1,1953.76,1.0,0.1,2.0,1,1,1.0,18.9,529,10,50,3,2,1,2,0,23,1,train,3,3,5,335,Service-Recovery Needed,172.04615891914668,125
+CUST02213,2025-09-30,Tier 1,35-44,Influencer,Silver,Makeup,Yes,43,3,1948.15,0.333,0.267,4.33,3,1,1.0,28.5,211,2,12,1,0,0,5,1,9,1,train,4,5,5,455,Champions,172.02604061363695,90
+CUST01384,2025-09-30,Tier 2,35-44,Marketplace,,Hair Care,Yes,145,2,3420.26,0.5,0.19,4.0,2,0,0.0,0.0,477,5,16,2,1,1,0,0,24,1,validation,2,4,5,245,At-Risk Repeat Buyers,171.96434928281238,120
+CUST00894,2025-09-30,Tier 2,25-34,Referral,,Hair Care,No,25,2,1903.85,0.0,0.31,4.5,2,1,0.0,38.7,312,2,6,1,0,1,0,0,9,1,train,4,4,5,445,Champions,171.86510981012208,90
+CUST00337,2025-09-30,Tier 2,25-34,Marketplace,,Makeup,Yes,7,2,1887.73,0.0,0.385,3.5,2,1,0.0,35.9,24,2,11,1,1,1,1,0,9,1,validation,5,4,4,544,Champions,171.8056194716189,90
+CUST00938,2025-09-30,Tier 1,35-44,Google Search,,Skin Care,Yes,26,1,1882.4,0.0,0.4,5.0,1,1,1.0,34.4,243,2,8,1,0,0,0,0,0,1,test,4,2,4,424,Service-Recovery Needed,171.78583753153174,125
+CUST00188,2025-09-30,Tier 2,18-24,Marketplace,Gold,Fragrance,Yes,29,2,1880.31,0.0,0.23,3.5,2,1,1.0,9.3,523,11,31,1,3,0,1,0,5,1,validation,4,3,4,434,Service-Recovery Needed,171.7780653517341,125
+CUST02284,2025-09-30,Tier 1,18-24,Instagram,Platinum,Baby Care,Yes,35,3,1867.55,0.333,0.303,4.0,2,1,1.0,28.9,630,11,34,2,1,1,5,2,6,1,train,4,5,4,454,Champions,171.73042605600148,90
+CUST01166,2025-09-30,Tier 3,25-34,Marketplace,Gold,Skin Care,No,41,2,1845.94,0.0,0.175,2.0,1,1,1.0,42.9,255,2,8,0,0,0,0,0,0,1,train,4,4,4,444,Champions,171.64899846192418,90
+CUST01478,2025-09-30,Tier 1,35-44,Instagram,Silver,Skin Care,Yes,40,3,3159.76,0.0,0.143,3.67,3,0,0.0,0.0,479,10,37,4,0,2,3,0,24,1,train,4,5,5,455,Champions,171.40997448795142,90
+CUST01036,2025-09-30,Tier 2,25-34,Instagram,,Hair Care,Yes,141,3,3112.55,0.0,0.227,4.67,3,0,0.0,0.0,336,8,33,2,0,1,4,0,29,1,validation,2,5,5,255,At-Risk Repeat Buyers,171.3046318329673,120
+CUST01488,2025-09-30,Tier 2,45+,Influencer,Gold,Wellness,Yes,33,3,1749.42,0.333,0.297,4.33,2,1,1.0,1.0,416,14,72,3,3,1,8,2,3,1,train,4,5,4,454,Champions,171.27327726685516,90
+CUST00036,2025-09-30,Tier 3,18-24,Referral,Silver,Makeup,Yes,27,4,1737.33,0.25,0.365,2.75,4,1,0.0,27.9,192,0,0,0,0,0,0,0,14,1,train,4,5,4,454,Champions,171.22476112853568,90
+CUST01653,2025-09-30,Tier 2,45+,Google Search,Silver,Skin Care,No,87,2,1706.87,0.0,0.21,5.0,1,1,1.0,10.3,287,0,0,0,0,0,0,0,5,1,train,2,4,4,244,Service-Recovery Needed,171.10101581327748,125
+CUST01398,2025-09-30,Tier 1,18-24,Google Search,,Skin Care,Yes,57,1,1672.19,1.0,0.12,1.0,1,1,1.0,26.7,100,6,22,3,1,1,0,0,0,1,train,3,2,4,324,Service-Recovery Needed,170.9574108408484,125
+CUST01226,2025-09-30,Tier 1,18-24,Instagram,Silver,Makeup,No,37,3,1546.94,0.667,0.333,4.67,3,1,1.0,14.3,366,6,35,2,0,1,0,0,14,1,train,4,5,4,454,Champions,170.41276205596,90
+CUST01189,2025-09-30,Tier 1,25-34,Organic,,Hair Care,No,161,2,2721.23,0.0,0.06,1.0,1,0,0.0,0.0,474,7,34,2,1,1,0,0,16,1,train,1,4,5,145,At-Risk Repeat Buyers,170.3644467343476,120
+CUST00727,2025-09-30,Tier 3,18-24,Google Search,,Skin Care,Yes,8,4,2696.01,0.25,0.343,4.0,2,0,0.0,0.0,447,10,40,3,1,1,6,2,7,1,validation,5,5,5,555,Champions,170.29929321669454,90
+CUST01821,2025-09-30,Tier 3,45+,Instagram,Gold,Fragrance,No,41,3,2654.29,0.0,0.19,3.67,3,0,0.0,0.0,468,2,10,0,1,0,0,0,25,1,train,4,5,5,455,Champions,170.19016408908135,90
+CUST01764,2025-09-30,Tier 1,25-34,Marketplace,,Hair Care,No,45,3,1471.84,0.0,0.337,3.67,3,1,1.0,38.2,129,5,24,1,1,0,0,0,3,1,validation,4,5,4,454,Champions,170.0646345209189,90
+CUST00879,2025-09-30,Tier 2,35-44,Instagram,Gold,Wellness,No,155,2,2576.47,0.0,0.27,3.5,2,0,0.0,0.0,410,4,10,1,1,0,0,0,24,1,train,1,4,5,145,At-Risk Repeat Buyers,169.98194503646687,120
+CUST01591,2025-09-30,Tier 3,25-34,Referral,,Baby Care,No,136,2,2478.69,0.0,0.3,2.5,2,0,0.0,0.0,241,4,15,2,1,1,0,0,23,1,train,2,4,5,245,At-Risk Repeat Buyers,169.71122181942116,120
+CUST00184,2025-09-30,Tier 1,18-24,Instagram,Platinum,Wellness,No,14,3,2456.91,0.0,0.287,3.33,2,0,0.0,0.0,564,6,18,1,1,0,0,0,6,1,test,5,5,5,555,Champions,169.64946672024962,90
+CUST01227,2025-09-30,Tier 2,25-34,Referral,Silver,Wellness,No,43,3,1385.66,0.333,0.317,4.67,3,1,1.0,43.2,303,8,48,2,1,1,0,0,6,1,train,4,5,4,454,Champions,169.64257279818335,90
+CUST00244,2025-09-30,Tier 2,25-34,Marketplace,,Skin Care,Yes,144,2,2449.86,0.0,0.225,3.0,1,0,0.0,0.0,233,1,5,1,0,1,0,0,23,1,train,2,3,5,235,At-Risk Repeat Buyers,169.6293598364758,120
+CUST00216,2025-09-30,Tier 1,35-44,Google Search,Silver,Fragrance,Yes,48,1,1349.42,1.0,0.27,4.0,1,1,1.0,48.0,249,7,20,2,0,1,1,0,16,1,train,3,1,4,314,Service-Recovery Needed,169.45719653910993,125
+CUST01968,2025-09-30,Tier 1,18-24,Marketplace,Platinum,Makeup,Yes,59,1,1323.58,1.0,0.19,4.0,1,1,1.0,24.1,136,2,12,0,1,0,2,1,3,1,validation,3,3,4,334,Service-Recovery Needed,169.32195494927376,125
+CUST01507,2025-09-30,Tier 3,35-44,Instagram,Silver,Baby Care,Yes,125,2,2311.37,0.5,0.19,4.0,2,0,0.0,0.0,280,5,28,1,0,0,1,0,33,1,train,2,4,5,245,At-Risk Repeat Buyers,169.2221977611312,120
+CUST02358,2025-09-30,Tier 2,25-34,Google Search,Silver,Skin Care,Yes,72,1,1296.04,0.0,0.32,4.0,1,1,1.0,29.0,347,1,4,0,0,0,2,1,0,1,train,3,3,4,334,Service-Recovery Needed,169.1748801696927,125
+CUST01563,2025-09-30,Tier 2,45+,Referral,,Skin Care,Yes,20,2,1279.74,0.5,0.07,5.0,1,1,1.0,29.0,110,0,0,0,0,0,0,0,0,1,train,4,4,4,444,Champions,169.0863532040465,90
+CUST00795,2025-09-30,Tier 1,18-24,Google Search,Gold,Hair Care,No,138,2,2258.74,0.0,0.16,3.5,2,0,0.0,0.0,206,2,7,1,1,0,0,0,30,1,validation,2,4,5,245,At-Risk Repeat Buyers,169.06103528980313,120
+CUST00196,2025-09-30,Tier 2,45+,Marketplace,,Skin Care,No,24,2,1272.38,0.0,0.28,3.0,2,1,1.0,46.6,148,1,3,0,0,0,0,0,12,1,train,4,3,4,434,Service-Recovery Needed,169.04601043032923,125
+CUST00213,2025-09-30,Tier 3,25-34,Organic,,Hair Care,No,86,1,1266.34,1.0,0.09,4.0,1,1,1.0,23.6,543,2,9,0,0,0,0,0,15,1,train,2,1,4,214,Service-Recovery Needed,169.01272846328987,125
+CUST00597,2025-09-30,Tier 3,25-34,Instagram,Silver,Hair Care,No,52,1,1256.0,0.0,0.35,4.0,1,1,1.0,32.5,308,0,0,0,0,0,0,0,9,1,train,3,2,4,324,Service-Recovery Needed,168.95538246013172,125
+CUST02088,2025-09-30,Tier 1,18-24,Instagram,,Hair Care,Yes,41,2,1254.96,0.0,0.235,4.5,2,1,1.0,36.3,218,1,3,0,0,0,1,0,11,1,test,4,4,4,444,Champions,168.94958849571077,90
+CUST00266,2025-09-30,Tier 1,45+,Organic,,Skin Care,Yes,158,2,2193.55,0.5,0.295,2.5,1,0,0.0,0.0,562,1,4,0,0,0,0,0,22,1,test,1,4,5,145,At-Risk Repeat Buyers,168.85612605171428,120
+CUST01186,2025-09-30,Tier 1,18-24,Google Search,,Fragrance,Yes,153,2,2183.8,0.0,0.235,4.0,1,0,0.0,0.0,248,1,3,0,0,0,0,0,36,1,train,1,4,5,145,At-Risk Repeat Buyers,168.82495699111647,120
+CUST01574,2025-09-30,Tier 2,25-34,Referral,,Hair Care,Yes,161,2,2180.97,0.0,0.345,5.0,2,0,0.0,0.0,233,2,9,0,0,0,2,1,35,1,test,1,4,5,145,At-Risk Repeat Buyers,168.81588392210966,120
+CUST00397,2025-09-30,Tier 2,25-34,Google Search,,Skin Care,Yes,79,1,1203.27,0.0,0.3,5.0,1,1,1.0,17.1,543,3,13,1,1,1,7,2,22,1,test,3,1,4,314,Service-Recovery Needed,168.6554019725374,125
+CUST01774,2025-09-30,Tier 1,18-24,Google Search,Gold,Skin Care,Yes,152,3,2110.43,0.333,0.297,4.67,2,0,0.0,0.0,513,0,0,0,0,0,5,2,22,1,train,1,5,5,155,At-Risk Repeat Buyers,168.58584505425645,120
+CUST01438,2025-09-30,Tier 2,25-34,Instagram,,Baby Care,Yes,157,2,2087.95,0.0,0.305,4.5,2,0,0.0,0.0,185,0,0,0,0,0,3,0,36,1,train,1,4,5,145,At-Risk Repeat Buyers,168.5109177846113,120
+CUST01626,2025-09-30,Tier 2,35-44,Google Search,Silver,Wellness,No,28,3,2085.26,0.0,0.313,3.33,3,0,0.0,0.0,415,6,18,1,1,1,0,0,1,1,validation,4,5,5,455,Champions,168.50189787777765,90
+CUST00826,2025-09-30,Tier 2,35-44,Marketplace,,Makeup,No,158,2,2063.86,0.0,0.265,3.5,2,0,0.0,0.0,576,9,28,4,2,2,0,0,34,1,train,1,4,5,145,At-Risk Repeat Buyers,168.4297239454067,120
+CUST01421,2025-09-30,Tier 2,18-24,Referral,,Skin Care,No,46,1,1155.37,1.0,0.25,5.0,1,1,1.0,1.0,71,16,53,8,4,3,0,0,30,1,train,4,2,3,423,Service-Recovery Needed,168.3712874705768,125
+CUST01700,2025-09-30,Tier 2,25-34,Referral,,Skin Care,Yes,6,2,2044.9,0.0,0.365,3.0,2,0,0.0,0.0,474,14,39,6,2,4,6,2,22,1,validation,5,4,5,545,Champions,168.36515148623246,90
+CUST01252,2025-09-30,Tier 1,35-44,Marketplace,Gold,Makeup,Yes,38,2,2038.93,0.0,0.245,4.5,2,0,0.0,0.0,283,1,3,0,0,0,0,0,18,1,train,4,4,5,445,Champions,168.3446954076683,90
+CUST02246,2025-09-30,Tier 2,18-24,Instagram,,Fragrance,Yes,153,3,2005.87,0.0,0.307,4.0,3,0,0.0,0.0,302,6,19,3,2,2,2,1,30,1,train,1,5,5,155,At-Risk Repeat Buyers,168.2303210138349,120
+CUST01295,2025-09-30,Tier 1,35-44,Organic,Platinum,Makeup,Yes,121,3,1979.11,0.333,0.14,3.0,2,0,0.0,0.0,341,11,53,6,3,3,2,0,20,1,train,2,5,5,255,At-Risk Repeat Buyers,168.13635374390688,120
+CUST01588,2025-09-30,Tier 1,25-34,Instagram,Silver,Wellness,No,145,3,1959.15,0.0,0.19,4.0,2,0,0.0,0.0,239,2,6,1,0,0,0,0,38,1,test,2,5,5,255,At-Risk Repeat Buyers,168.06543395935944,120
+CUST00423,2025-09-30,Tier 1,45+,Marketplace,Silver,Baby Care,Yes,135,2,1922.89,0.0,0.24,2.5,2,0,0.0,0.0,319,1,5,1,0,0,2,0,39,1,train,2,4,5,245,At-Risk Repeat Buyers,167.93473119923846,120
+CUST00108,2025-09-30,Tier 3,18-24,Organic,,Skin Care,No,44,1,1074.5,1.0,0.22,1.0,1,1,1.0,18.1,68,5,24,0,0,0,0,0,11,1,train,4,1,3,413,Service-Recovery Needed,167.8637866409545,125
+CUST02243,2025-09-30,Tier 2,18-24,Instagram,Silver,Hair Care,No,133,2,1888.92,0.0,0.135,4.5,2,0,0.0,0.0,398,7,33,3,1,1,0,0,31,1,train,2,4,4,244,At-Risk Repeat Buyers,167.8100284538085,120
+CUST00573,2025-09-30,Tier 2,35-44,Google Search,Silver,Makeup,Yes,125,3,1879.54,0.0,0.323,3.67,3,0,0.0,0.0,315,0,0,0,0,0,0,0,25,1,train,2,5,4,254,At-Risk Repeat Buyers,167.77519974035926,120
+CUST01828,2025-09-30,Tier 1,35-44,Instagram,,Skin Care,Yes,122,3,1876.83,0.0,0.287,4.0,3,0,0.0,0.0,238,5,18,2,1,0,6,3,16,1,train,2,5,4,254,At-Risk Repeat Buyers,167.76510493687385,120
+CUST00021,2025-09-30,Tier 2,25-34,Marketplace,Silver,Makeup,Yes,77,2,1059.3,0.0,0.435,4.0,2,1,1.0,20.1,173,3,14,1,1,0,2,0,18,1,train,3,3,3,333,Service-Recovery Needed,167.76415016152225,125
+CUST01777,2025-09-30,Tier 2,18-24,Marketplace,,Skin Care,Yes,167,2,1872.12,0.0,0.19,4.5,2,0,0.0,0.0,397,6,31,0,1,0,3,1,44,1,validation,1,4,4,144,At-Risk Repeat Buyers,167.74752538111954,120
+CUST01757,2025-09-30,Tier 2,45+,Google Search,Silver,Hair Care,No,167,2,1856.03,0.0,0.115,4.0,2,0,0.0,0.0,223,1,5,0,0,0,0,0,40,1,train,1,4,4,144,At-Risk Repeat Buyers,167.68713601417747,120
+CUST00835,2025-09-30,Tier 1,25-34,Instagram,Gold,Makeup,No,157,3,1837.3,0.0,0.29,4.33,3,0,0.0,0.0,626,8,23,4,1,3,0,0,12,1,validation,1,5,4,154,At-Risk Repeat Buyers,167.6161755734218,120
+CUST01460,2025-09-30,Tier 1,35-44,Referral,,Wellness,No,128,3,1836.58,0.0,0.173,2.67,3,0,0.0,0.0,481,4,15,1,1,0,0,0,37,1,train,2,5,4,254,At-Risk Repeat Buyers,167.61343337287963,120
+CUST01790,2025-09-30,Tier 2,35-44,Marketplace,,Hair Care,Yes,40,3,1750.7,0.0,0.357,3.33,2,0,0.0,0.0,353,1,4,0,0,0,0,0,12,1,train,4,5,4,454,Champions,167.2783941677032,90
+CUST00302,2025-09-30,Tier 2,18-24,Google Search,Silver,Baby Care,Yes,148,2,1740.35,0.5,0.38,4.5,2,0,0.0,0.0,476,4,12,2,1,1,6,2,27,1,train,1,4,4,144,At-Risk Repeat Buyers,167.23691167416507,120
+CUST00251,2025-09-30,Tier 2,25-34,Instagram,,Wellness,Yes,41,1,966.73,1.0,0.37,5.0,1,1,1.0,40.2,56,14,76,6,1,4,0,0,9,1,train,4,1,3,413,Service-Recovery Needed,167.12467185924828,125
+CUST00871,2025-09-30,Tier 2,45+,Influencer,,Fragrance,No,122,3,1703.85,0.0,0.243,3.33,2,0,0.0,0.0,474,3,14,1,1,1,0,0,23,1,train,2,5,4,254,At-Risk Repeat Buyers,167.08862686515505,120
+CUST01724,2025-09-30,Tier 2,25-34,Google Search,,Skin Care,No,39,2,1680.71,0.0,0.31,4.0,2,0,0.0,0.0,151,12,57,5,3,1,0,0,14,1,train,4,4,4,444,Champions,166.99296488312376,90
+CUST01510,2025-09-30,Tier 2,18-24,Referral,,Skin Care,Yes,132,2,1667.1,0.0,0.315,2.5,2,0,0.0,0.0,206,7,38,1,1,1,5,2,32,1,test,2,4,4,244,At-Risk Repeat Buyers,166.93608373212007,120
+CUST00556,2025-09-30,Tier 2,35-44,Google Search,,Makeup,No,26,1,936.16,0.0,0.25,4.0,1,1,1.0,17.5,96,1,5,0,0,0,0,0,0,1,train,4,2,3,423,Service-Recovery Needed,166.89997817778908,125
+CUST01481,2025-09-30,Tier 3,25-34,Organic,Silver,Skin Care,Yes,122,2,1650.56,0.0,0.34,3.0,2,0,0.0,0.0,411,4,11,1,0,0,2,1,17,1,train,2,4,4,244,At-Risk Repeat Buyers,166.8663290234561,120
+CUST01124,2025-09-30,Tier 1,25-34,Instagram,Silver,Fragrance,No,172,3,1635.22,0.0,0.333,4.0,2,0,0.0,0.0,504,9,33,1,3,1,0,0,25,1,train,1,5,4,154,At-Risk Repeat Buyers,166.80100787714622,120
+CUST01068,2025-09-30,Tier 2,25-34,Marketplace,Silver,Baby Care,Yes,130,2,1631.92,0.0,0.165,4.5,2,0,0.0,0.0,267,2,11,1,0,1,1,0,16,1,train,2,4,4,244,At-Risk Repeat Buyers,166.78687571526507,120
+CUST01431,2025-09-30,Tier 1,35-44,Instagram,Silver,Baby Care,Yes,12,1,903.63,1.0,0.12,2.0,1,1,1.0,18.3,221,6,32,2,0,1,5,1,5,1,train,5,2,3,523,Service-Recovery Needed,166.65268214226205,125
+CUST00889,2025-09-30,Tier 1,18-24,Instagram,,Baby Care,Yes,44,2,1597.41,0.0,0.42,4.5,2,0,0.0,0.0,474,2,10,0,1,0,0,0,11,1,train,4,4,4,444,Champions,166.63735264891682,90
+CUST00759,2025-09-30,Tier 1,25-34,Referral,Gold,Skin Care,Yes,38,2,1562.24,0.0,0.26,4.5,2,0,0.0,0.0,556,4,24,1,0,0,2,0,21,1,train,4,4,4,444,Champions,166.4816110864823,90
+CUST01111,2025-09-30,Tier 1,45+,Google Search,,Fragrance,Yes,95,2,876.58,0.0,0.29,3.5,2,1,1.0,26.7,400,1,6,0,0,0,4,1,17,1,train,2,4,3,243,Service-Recovery Needed,166.44017683492942,125
+CUST00705,2025-09-30,Tier 2,35-44,Instagram,,Wellness,Yes,12,1,872.61,1.0,0.0,5.0,1,1,1.0,8.2,66,1,3,0,0,0,3,0,5,1,train,5,2,3,523,Service-Recovery Needed,166.408438362681,125
+CUST02186,2025-09-30,Tier 2,25-34,Referral,Gold,Hair Care,Yes,122,2,1512.69,0.0,0.2,4.5,2,0,0.0,0.0,363,5,16,2,1,1,3,1,26,1,validation,2,4,4,244,At-Risk Repeat Buyers,166.25613960192484,120
+CUST02081,2025-09-30,Tier 3,25-34,Referral,Gold,Makeup,Yes,166,2,1498.69,0.0,0.375,4.5,2,0,0.0,0.0,550,3,10,1,0,0,4,1,45,1,train,1,4,4,144,At-Risk Repeat Buyers,166.19109589345595,120
+CUST01087,2025-09-30,Tier 1,25-34,Marketplace,Silver,Wellness,Yes,2,1,839.43,1.0,0.3,3.0,1,1,1.0,46.6,15,2,6,0,0,0,4,1,0,1,train,5,2,3,523,Service-Recovery Needed,166.13739565934503,125
+CUST02170,2025-09-30,Tier 1,35-44,Marketplace,Silver,Hair Care,Yes,138,2,1462.05,0.5,0.31,4.0,1,0,0.0,0.0,533,3,17,1,0,1,2,1,25,1,train,2,4,4,244,At-Risk Repeat Buyers,166.01795003750266,120
+CUST01962,2025-09-30,Tier 1,25-34,Marketplace,,Fragrance,No,142,2,1458.09,0.0,0.21,4.5,2,0,0.0,0.0,515,2,9,0,0,0,0,0,23,1,train,2,4,4,244,At-Risk Repeat Buyers,165.99897762894648,120
+CUST00906,2025-09-30,Tier 1,45+,Marketplace,,Skin Care,Yes,38,2,1449.41,0.0,0.395,3.5,2,0,0.0,0.0,137,3,16,0,1,0,0,0,12,1,train,4,4,4,444,Champions,165.95721087846638,90
+CUST01161,2025-09-30,Tier 2,45+,Influencer,Gold,Skin Care,No,154,2,1442.53,0.5,0.28,2.5,2,0,0.0,0.0,384,5,24,1,1,1,0,0,31,1,train,1,4,4,144,At-Risk Repeat Buyers,165.92392747194594,120
+CUST01672,2025-09-30,Tier 1,35-44,Google Search,Silver,Makeup,No,29,2,1440.35,0.0,0.215,3.5,2,0,0.0,0.0,512,7,39,2,0,1,0,0,0,1,train,4,4,4,444,Champions,165.9133481737397,90
+CUST00375,2025-09-30,Tier 1,25-34,Influencer,,Hair Care,Yes,85,2,812.45,0.0,0.435,5.0,2,1,1.0,39.3,559,2,7,1,1,0,0,0,17,1,train,2,4,3,243,Service-Recovery Needed,165.90899123368627,125
+CUST02007,2025-09-30,Tier 2,45+,Organic,Platinum,Skin Care,Yes,152,2,1436.89,0.0,0.125,2.0,2,0,0.0,0.0,604,5,15,1,1,1,2,1,33,1,train,1,4,4,144,At-Risk Repeat Buyers,165.89652428156074,120
+CUST00083,2025-09-30,Tier 2,45+,Marketplace,,Skin Care,No,89,2,806.87,0.5,0.335,3.5,1,1,1.0,11.0,194,9,43,2,1,1,0,0,17,1,train,2,3,3,233,Service-Recovery Needed,165.86080808141338,125
+CUST01450,2025-09-30,Tier 2,25-34,Referral,Silver,Hair Care,Yes,126,2,1429.2,0.5,0.105,2.5,2,0,0.0,0.0,615,2,7,0,0,0,0,0,33,1,train,2,4,4,244,At-Risk Repeat Buyers,165.85898701530007,120
+CUST02096,2025-09-30,Tier 1,25-34,Influencer,,Skin Care,Yes,5,2,1424.87,0.0,0.265,4.0,1,0,0.0,0.0,352,9,43,2,1,1,2,0,0,1,validation,5,4,4,544,Champions,165.8377620290622,90
+CUST01587,2025-09-30,Tier 3,45+,Marketplace,,Skin Care,No,129,2,1403.63,0.0,0.39,2.5,2,0,0.0,0.0,353,10,32,4,0,1,0,0,39,1,train,2,4,4,244,At-Risk Repeat Buyers,165.73270441323479,120
+CUST02257,2025-09-30,Tier 1,25-34,Influencer,Silver,Baby Care,Yes,60,1,791.33,0.0,0.38,4.0,1,1,1.0,25.5,587,3,10,1,1,1,1,0,2,1,train,3,3,3,333,Service-Recovery Needed,165.7248458018975,125
+CUST01836,2025-09-30,Tier 2,25-34,Google Search,,Wellness,Yes,125,2,1392.01,0.0,0.34,4.5,2,0,0.0,0.0,558,12,67,3,1,1,7,1,19,1,validation,2,4,4,244,At-Risk Repeat Buyers,165.67455506753456,120
+CUST02227,2025-09-30,Tier 1,25-34,Google Search,,Hair Care,Yes,28,1,778.26,0.0,0.31,5.0,1,1,1.0,16.4,357,4,19,1,1,0,1,0,14,1,train,4,3,3,433,Service-Recovery Needed,165.60841325992044,125
+CUST00845,2025-09-30,Tier 2,25-34,Referral,,Makeup,Yes,96,1,777.67,0.0,0.56,2.0,1,1,1.0,8.3,403,4,12,1,1,0,2,0,20,1,validation,2,2,3,223,Service-Recovery Needed,165.60311135264934,125
+CUST01490,2025-09-30,Tier 1,25-34,Marketplace,Silver,Skin Care,No,122,2,1360.72,0.0,0.285,4.0,2,0,0.0,0.0,491,3,9,1,0,0,0,0,39,1,train,2,4,4,244,At-Risk Repeat Buyers,165.5155271988193,120
+CUST02391,2025-09-30,Tier 3,25-34,Instagram,,Skin Care,Yes,52,1,767.26,0.0,0.32,4.0,1,1,1.0,12.0,91,1,4,0,0,0,0,0,18,1,test,3,3,3,333,Service-Recovery Needed,165.50889752265428,125
+CUST01655,2025-09-30,Tier 2,25-34,Google Search,,Baby Care,No,13,2,1358.99,0.0,0.15,4.5,2,0,0.0,0.0,552,2,8,1,0,1,0,0,7,1,test,5,4,4,544,Champions,165.5066283803332,90
+CUST00376,2025-09-30,Tier 1,25-34,Referral,,Skin Care,Yes,45,2,1345.22,0.0,0.12,5.0,2,0,0.0,0.0,496,5,25,1,1,1,1,0,12,1,train,4,4,4,444,Champions,165.43539160869818,90
+CUST01675,2025-09-30,Tier 2,25-34,Organic,Silver,Skin Care,Yes,132,2,1309.95,0.0,0.29,1.0,2,0,0.0,0.0,185,3,12,1,0,1,0,0,35,1,train,2,4,4,244,At-Risk Repeat Buyers,165.2495514094775,120
+CUST01667,2025-09-30,Tier 3,25-34,Marketplace,Silver,Skin Care,Yes,136,2,1307.77,0.0,0.36,4.0,1,0,0.0,0.0,167,12,41,6,3,1,8,2,27,1,train,2,4,4,244,At-Risk Repeat Buyers,165.2379013067777,120
+CUST01854,2025-09-30,Tier 2,25-34,Influencer,,Fragrance,Yes,150,2,1301.87,0.0,0.42,3.5,2,0,0.0,0.0,181,5,26,0,1,0,0,0,19,1,test,1,4,4,144,At-Risk Repeat Buyers,165.20627361669796,120
+CUST00985,2025-09-30,Tier 3,18-24,Marketplace,,Baby Care,Yes,85,1,734.6,0.0,0.15,5.0,1,1,1.0,37.0,117,5,18,0,1,0,0,0,20,1,train,2,2,3,223,Service-Recovery Needed,165.20480544911118,125
+CUST02163,2025-09-30,Tier 1,18-24,Marketplace,,Makeup,Yes,123,2,1297.52,0.5,0.355,4.5,2,0,0.0,0.0,295,1,6,0,0,0,0,0,46,1,train,2,4,4,244,At-Risk Repeat Buyers,165.1828630336009,120
+CUST00473,2025-09-30,Tier 1,25-34,Marketplace,Silver,Makeup,Yes,121,2,1291.76,0.5,0.3,3.0,2,0,0.0,0.0,527,0,0,0,0,0,0,0,25,1,train,2,4,4,244,At-Risk Repeat Buyers,165.1517432268587,120
+CUST00784,2025-09-30,Tier 1,35-44,Marketplace,,Makeup,Yes,45,2,1269.12,0.0,0.355,1.5,2,0,0.0,0.0,438,11,62,4,3,2,6,1,0,1,train,4,4,4,444,Champions,165.0280666422452,90
+CUST00117,2025-09-30,Tier 1,18-24,Marketplace,Silver,Baby Care,No,123,2,1268.88,0.0,0.28,3.5,2,0,0.0,0.0,533,2,7,1,0,0,0,0,27,1,train,2,3,4,234,At-Risk Repeat Buyers,165.0267438075956,120
+CUST01879,2025-09-30,Tier 2,45+,Marketplace,Gold,Baby Care,Yes,24,1,709.74,1.0,0.14,4.0,1,1,1.0,49.5,155,5,16,1,1,0,6,2,4,1,train,4,3,3,433,Service-Recovery Needed,164.9641467655117,125
+CUST01590,2025-09-30,Tier 2,35-44,Referral,,Skin Care,Yes,129,2,1250.94,0.0,0.19,4.5,2,0,0.0,0.0,262,8,31,3,1,2,4,0,29,1,train,2,4,4,244,At-Risk Repeat Buyers,164.927147390323,120
+CUST01763,2025-09-30,Tier 1,45+,Organic,,Hair Care,Yes,8,1,705.53,1.0,0.0,3.0,1,1,1.0,7.0,34,3,15,2,1,1,0,0,0,1,test,5,3,3,533,Service-Recovery Needed,164.9225596484765,125
+CUST02167,2025-09-30,Tier 2,25-34,Google Search,,Wellness,Yes,43,2,1243.12,0.0,0.355,3.5,2,0,0.0,0.0,425,6,30,3,1,1,4,0,24,1,train,4,4,4,444,Champions,164.88328612168561,90
+CUST01259,2025-09-30,Tier 1,25-34,Organic,Silver,Skin Care,No,94,1,694.35,1.0,0.32,1.0,1,1,1.0,1.0,607,0,0,0,0,0,0,0,10,1,train,2,2,3,223,Service-Recovery Needed,164.81090721147234,125
+CUST00219,2025-09-30,Tier 1,35-44,Organic,Silver,Makeup,Yes,154,2,1225.24,0.0,0.47,4.5,2,0,0.0,0.0,340,3,8,1,1,1,6,1,30,1,train,1,3,4,134,At-Risk Repeat Buyers,164.7819549913167,120
+CUST01138,2025-09-30,Tier 2,18-24,Marketplace,Gold,Makeup,No,134,2,1225.17,0.0,0.275,5.0,2,0,0.0,0.0,377,2,8,1,0,0,0,0,37,1,train,2,4,4,244,At-Risk Repeat Buyers,164.78155538439933,120
+CUST00932,2025-09-30,Tier 1,25-34,Instagram,Gold,Baby Care,Yes,83,1,688.68,1.0,0.2,2.0,1,1,1.0,2.4,108,12,71,3,1,1,2,0,29,1,test,3,2,2,322,Service-Recovery Needed,164.7535940533117,125
+CUST01090,2025-09-30,Tier 1,45+,Google Search,,Baby Care,Yes,144,2,1200.77,0.0,0.21,2.5,2,0,0.0,0.0,171,1,4,0,0,0,0,0,35,1,validation,2,4,4,244,At-Risk Repeat Buyers,164.64085524322465,120
+CUST00885,2025-09-30,Tier 1,25-34,Marketplace,Platinum,Baby Care,Yes,31,2,1199.0,0.5,0.32,4.5,2,0,0.0,0.0,558,10,45,2,1,1,2,1,21,1,train,4,4,4,444,Champions,164.63053785043263,90
+CUST01799,2025-09-30,Tier 2,25-34,Referral,Silver,Baby Care,No,74,1,659.32,0.0,0.15,5.0,1,1,1.0,5.5,124,0,0,0,0,0,0,0,12,1,validation,3,3,2,332,Service-Recovery Needed,164.4490719620299,125
+CUST02039,2025-09-30,Tier 3,35-44,Instagram,,Skin Care,Yes,160,2,1167.28,0.0,0.38,4.5,2,0,0.0,0.0,388,0,0,0,0,0,5,0,18,1,train,1,4,3,143,At-Risk Repeat Buyers,164.44301502480113,120
+CUST00903,2025-09-30,Tier 1,25-34,Marketplace,Silver,Fragrance,No,42,1,632.18,0.0,0.34,5.0,1,1,1.0,12.3,192,13,61,6,3,3,0,0,11,1,test,4,2,2,422,Service-Recovery Needed,164.1552831933774,125
+CUST01725,2025-09-30,Tier 3,25-34,Referral,Silver,Hair Care,Yes,44,1,632.03,0.0,0.24,5.0,1,1,1.0,36.3,84,8,33,4,1,2,4,0,20,1,train,4,3,2,432,Service-Recovery Needed,164.15362470070252,125
+CUST01802,2025-09-30,Tier 2,35-44,Instagram,Silver,Wellness,No,139,2,1118.66,0.0,0.235,5.0,2,0,0.0,0.0,318,3,11,0,0,0,0,0,14,1,train,2,4,3,243,At-Risk Repeat Buyers,164.14546242741403,120
+CUST01225,2025-09-30,Tier 1,35-44,Organic,,Skin Care,Yes,97,1,620.28,0.0,0.03,5.0,1,1,1.0,31.9,157,3,16,2,1,1,1,0,13,1,train,2,2,2,222,Service-Recovery Needed,164.0224730618835,125
+CUST01482,2025-09-30,Tier 1,45+,Influencer,,Skin Care,Yes,158,2,1073.55,0.0,0.29,4.0,2,0,0.0,0.0,467,1,3,0,0,0,4,1,44,1,train,1,4,3,143,At-Risk Repeat Buyers,163.8576007378985,120
+CUST00605,2025-09-30,Tier 1,18-24,Google Search,Silver,Baby Care,Yes,160,2,1049.15,0.0,0.135,4.5,2,0,0.0,0.0,432,8,46,3,2,2,3,0,33,1,train,1,4,3,143,At-Risk Repeat Buyers,163.6968180306392,120
+CUST01691,2025-09-30,Tier 1,25-34,Referral,Gold,Skin Care,No,89,1,591.46,1.0,0.31,4.0,1,1,1.0,25.9,103,8,23,1,2,0,0,0,17,1,validation,2,3,2,232,Service-Recovery Needed,163.68998352127278,125
+CUST00937,2025-09-30,Tier 2,18-24,Referral,,Skin Care,Yes,126,2,1039.65,0.0,0.165,4.5,2,0,0.0,0.0,392,2,7,1,0,0,8,2,10,1,train,2,4,3,243,At-Risk Repeat Buyers,163.6332055783298,120
+CUST00137,2025-09-30,Tier 2,25-34,Instagram,Silver,Makeup,Yes,177,2,1035.87,0.0,0.315,4.0,2,0,0.0,0.0,285,4,13,2,1,1,1,0,31,1,test,1,3,3,133,At-Risk Repeat Buyers,163.60773287125733,120
+CUST00549,2025-09-30,Tier 1,35-44,Influencer,Silver,Fragrance,Yes,132,2,1035.57,0.0,0.35,3.5,2,0,0.0,0.0,295,1,3,0,0,0,4,1,31,1,train,2,4,3,243,At-Risk Repeat Buyers,163.60570725198244,120
+CUST00958,2025-09-30,Tier 1,18-24,Google Search,Silver,Skin Care,Yes,160,2,1033.42,0.0,0.27,4.5,2,0,0.0,0.0,189,2,6,1,0,1,1,0,23,1,train,1,4,3,143,At-Risk Repeat Buyers,163.59117313505598,120
+CUST01852,2025-09-30,Tier 1,25-34,Marketplace,Silver,Fragrance,Yes,48,1,572.93,0.0,0.18,3.0,1,1,1.0,25.5,50,2,9,0,0,0,6,3,0,1,train,3,3,2,332,Service-Recovery Needed,163.4675520636438,125
+CUST02070,2025-09-30,Tier 3,25-34,Organic,,Skin Care,Yes,80,1,557.51,0.0,0.32,3.0,1,1,1.0,15.3,91,11,58,4,3,1,10,2,32,1,train,3,3,2,332,Service-Recovery Needed,163.27690766416342,125
+CUST00968,2025-09-30,Tier 3,35-44,Marketplace,,Baby Care,No,98,1,551.82,0.0,0.35,4.0,1,1,1.0,27.3,382,12,47,2,4,1,0,0,4,1,train,2,2,2,222,Service-Recovery Needed,163.2052271587435,125
+CUST00575,2025-09-30,Tier 2,35-44,Marketplace,Silver,Hair Care,Yes,83,1,548.72,0.0,0.3,5.0,1,1,1.0,19.3,100,6,23,2,1,1,3,1,32,1,train,3,2,2,322,Service-Recovery Needed,163.16586340380655,125
+CUST00738,2025-09-30,Tier 2,18-24,Organic,Silver,Baby Care,Yes,78,1,545.24,1.0,0.18,5.0,1,1,1.0,37.9,93,8,38,1,1,1,5,2,25,1,test,3,2,2,322,Service-Recovery Needed,163.12140907724253,125
+CUST01351,2025-09-30,Tier 2,25-34,Organic,,Fragrance,Yes,30,1,542.87,1.0,0.42,3.0,1,1,1.0,21.1,132,7,42,1,2,0,2,0,0,1,train,4,2,2,422,Service-Recovery Needed,163.09097173396782,125
+CUST00725,2025-09-30,Tier 3,25-34,Influencer,,Hair Care,Yes,141,2,950.51,0.0,0.39,3.0,2,0,0.0,0.0,300,0,0,0,0,0,0,0,37,1,test,2,4,3,243,At-Risk Repeat Buyers,163.00635137481729,120
+CUST01285,2025-09-30,Tier 3,45+,Influencer,,Skin Care,No,124,2,938.91,0.0,0.32,4.0,1,0,0.0,0.0,511,3,8,0,0,0,0,0,36,1,train,2,4,3,243,At-Risk Repeat Buyers,162.92048888199568,120
+CUST00989,2025-09-30,Tier 2,18-24,Referral,,Baby Care,No,158,2,934.14,0.0,0.22,4.5,2,0,0.0,0.0,494,0,0,0,0,0,0,0,47,1,train,1,4,3,143,At-Risk Repeat Buyers,162.88487375490138,120
+CUST02389,2025-09-30,Tier 2,35-44,Google Search,,Baby Care,Yes,125,2,918.52,0.0,0.26,5.0,2,0,0.0,0.0,622,1,4,0,0,0,0,0,26,1,train,2,5,3,253,At-Risk Repeat Buyers,162.766962563316,120
+CUST00357,2025-09-30,Tier 2,25-34,Instagram,Silver,Skin Care,Yes,42,1,513.15,0.0,0.29,1.0,1,1,1.0,12.9,88,9,53,4,1,2,8,1,2,1,validation,4,1,2,412,Service-Recovery Needed,162.6976053617264,125
+CUST00438,2025-09-30,Tier 1,25-34,Marketplace,Platinum,Baby Care,Yes,64,3,2466.39,1.0,0.16,3.0,3,2,1.0,36.05,175,6,22,1,1,1,7,2,22,1,test,3,5,5,355,Loyal Customers,162.67641333545998,120
+CUST01866,2025-09-30,Tier 1,25-34,Instagram,,Skin Care,Yes,70,1,510.52,0.0,0.27,4.0,1,1,1.0,25.0,154,16,93,2,3,1,5,0,0,1,train,3,3,2,332,Service-Recovery Needed,162.66170679718073,125
+CUST00431,2025-09-30,Tier 2,18-24,Instagram,Gold,Skin Care,Yes,154,2,903.65,0.0,0.435,4.5,1,0,0.0,0.0,309,1,3,0,0,0,5,1,31,1,train,1,4,3,143,At-Risk Repeat Buyers,162.65283689995573,120
+CUST01352,2025-09-30,Tier 1,18-24,Influencer,,Skin Care,No,123,2,900.07,0.5,0.415,4.0,2,0,0.0,0.0,529,1,3,0,0,0,0,0,31,1,train,2,4,3,243,At-Risk Repeat Buyers,162.62508062231117,120
+CUST01091,2025-09-30,Tier 1,25-34,Referral,,Hair Care,Yes,87,1,505.4,0.0,0.29,2.0,1,1,1.0,33.8,94,7,35,2,1,0,2,0,8,1,train,2,2,2,222,Service-Recovery Needed,162.59128809580977,125
+CUST02249,2025-09-30,Tier 2,45+,Influencer,Platinum,Hair Care,Yes,75,1,502.63,0.0,0.32,3.0,1,1,1.0,50.3,390,10,56,2,2,1,8,0,28,1,train,3,3,2,332,Service-Recovery Needed,162.55289310038847,125
+CUST01742,2025-09-30,Tier 2,35-44,Organic,,Baby Care,Yes,130,2,890.8,0.0,0.27,3.0,2,0,0.0,0.0,523,13,61,5,2,3,8,3,34,1,train,2,4,3,243,At-Risk Repeat Buyers,162.55269324535362,120
+CUST00839,2025-09-30,Tier 2,35-44,Influencer,,Wellness,Yes,162,2,860.28,0.0,0.2,1.5,2,0,0.0,0.0,245,2,10,0,0,0,3,0,31,1,train,1,4,3,143,At-Risk Repeat Buyers,162.30893758368853,120
+CUST02090,2025-09-30,Tier 3,35-44,Instagram,Silver,Fragrance,Yes,80,1,483.82,1.0,0.2,2.0,1,1,1.0,46.5,242,1,3,0,0,0,0,0,6,1,train,3,3,2,332,Service-Recovery Needed,162.2864438162071,125
+CUST01268,2025-09-30,Tier 3,18-24,Marketplace,,Hair Care,Yes,19,1,471.22,1.0,0.06,2.0,1,1,1.0,21.0,496,5,23,2,1,1,5,2,2,1,train,5,2,2,522,Service-Recovery Needed,162.10211485082172,125
+CUST00767,2025-09-30,Tier 3,18-24,Google Search,Gold,Wellness,Yes,75,1,468.97,0.0,0.32,4.0,1,1,1.0,49.7,536,7,39,1,1,0,7,3,18,1,train,3,2,2,322,Service-Recovery Needed,162.06868204015763,125
+CUST00790,2025-09-30,Tier 2,35-44,Instagram,Gold,Baby Care,Yes,78,1,458.83,0.0,0.19,2.0,1,1,1.0,20.3,89,9,49,4,3,1,4,1,20,1,train,3,2,2,322,Service-Recovery Needed,161.91599799171786,125
+CUST00771,2025-09-30,Tier 2,18-24,Instagram,Gold,Wellness,Yes,90,1,456.76,0.0,0.41,5.0,1,1,1.0,36.9,122,8,47,2,2,0,2,0,0,1,train,2,2,2,222,Service-Recovery Needed,161.8844152051126,125
+CUST01947,2025-09-30,Tier 3,25-34,Google Search,Silver,Wellness,Yes,123,2,806.74,0.0,0.255,4.5,2,0,0.0,0.0,626,6,25,1,1,0,2,1,20,1,train,2,4,3,243,At-Risk Repeat Buyers,161.85968157191917,120
+CUST00615,2025-09-30,Tier 2,35-44,Instagram,,Baby Care,Yes,34,1,446.03,1.0,0.17,5.0,1,1,1.0,36.7,78,4,19,1,1,1,5,1,6,1,train,4,2,2,422,Service-Recovery Needed,161.71837994518836,125
+CUST01127,2025-09-30,Tier 3,25-34,Referral,,Makeup,No,130,2,774.69,0.0,0.325,5.0,2,0,0.0,0.0,448,1,5,0,0,0,0,0,23,1,train,2,4,3,243,At-Risk Repeat Buyers,161.57627069082352,120
+CUST00867,2025-09-30,Tier 2,25-34,Referral,,Skin Care,No,15,1,424.64,0.0,0.55,5.0,1,1,1.0,1.0,20,6,21,3,1,1,0,0,22,1,train,5,2,2,522,Service-Recovery Needed,161.37515743001472,125
+CUST02031,2025-09-30,Tier 1,25-34,Organic,,Hair Care,Yes,167,2,734.56,0.0,0.39,1.0,2,0,0.0,0.0,221,2,8,0,1,0,3,0,35,1,train,1,4,3,143,At-Risk Repeat Buyers,161.20442479710857,120
+CUST02321,2025-09-30,Tier 3,35-44,Google Search,Silver,Fragrance,Yes,172,2,721.34,0.0,0.35,4.5,2,0,0.0,0.0,343,3,17,1,1,0,5,2,18,1,validation,1,5,3,153,At-Risk Repeat Buyers,161.07747159522495,120
+CUST02037,2025-09-30,Tier 1,25-34,Instagram,Gold,Makeup,Yes,1,1,405.47,1.0,0.19,3.0,1,1,1.0,9.3,300,3,11,0,1,0,4,1,2,1,train,5,3,2,532,Service-Recovery Needed,161.05257087868515,125
+CUST00728,2025-09-30,Tier 3,25-34,Instagram,,Makeup,No,66,1,396.38,1.0,0.22,5.0,1,1,1.0,35.7,218,6,19,1,1,0,0,0,17,1,train,3,2,2,322,Service-Recovery Needed,160.89425101207462,125
+CUST02238,2025-09-30,Tier 3,45+,Referral,Gold,Wellness,Yes,57,6,3352.75,0.167,0.33,4.67,3,1,1.0,35.1,468,2,6,0,1,0,4,0,4,1,train,3,5,5,355,Loyal Customers,160.82484081217885,120
+CUST01367,2025-09-30,Tier 2,18-24,Referral,Silver,Skin Care,Yes,56,1,363.62,0.0,0.23,3.0,1,1,1.0,32.8,352,8,46,2,1,1,3,1,16,1,train,3,2,1,321,Service-Recovery Needed,160.29199000762725,125
+CUST00702,2025-09-30,Tier 1,18-24,Marketplace,Silver,Fragrance,Yes,77,1,357.55,0.0,0.11,5.0,1,1,1.0,34.8,441,2,8,0,1,0,0,0,16,1,train,3,2,1,321,Service-Recovery Needed,160.1744768423001,125
+CUST00962,2025-09-30,Tier 1,45+,Organic,,Baby Care,No,22,1,349.41,1.0,0.26,5.0,1,1,1.0,32.9,174,9,52,2,0,1,0,0,19,1,train,4,2,1,421,Service-Recovery Needed,160.0137272822746,125
+CUST00368,2025-09-30,Tier 1,25-34,Google Search,,Skin Care,Yes,55,1,348.81,1.0,0.25,5.0,1,1,1.0,16.3,147,7,32,2,1,1,1,0,12,1,train,3,1,1,311,Service-Recovery Needed,160.00173104958222,125
+CUST02064,2025-09-30,Tier 1,35-44,Google Search,,Wellness,Yes,69,3,2866.45,0.333,0.307,4.67,3,1,1.0,33.1,178,2,6,0,0,0,6,0,0,1,train,3,5,5,355,Loyal Customers,159.72824888441912,120
+CUST00440,2025-09-30,Tier 1,25-34,Google Search,Silver,Skin Care,Yes,64,1,325.03,0.0,0.56,4.0,1,1,1.0,33.9,167,5,16,3,1,2,0,0,8,1,train,3,2,1,321,Service-Recovery Needed,159.5089258117081,125
+CUST02254,2025-09-30,Tier 3,35-44,Google Search,Silver,Fragrance,No,91,1,321.87,0.0,0.35,5.0,1,1,1.0,24.4,208,4,17,2,0,1,0,0,9,1,train,2,3,1,231,Service-Recovery Needed,159.44074835798867,125
+CUST00853,2025-09-30,Tier 1,25-34,Marketplace,,Baby Care,No,61,1,318.94,0.0,0.47,5.0,1,1,1.0,33.8,66,9,46,3,1,1,0,0,13,1,test,3,2,1,321,Service-Recovery Needed,159.37693434749414,125
+CUST00414,2025-09-30,Tier 2,25-34,Marketplace,,Baby Care,Yes,3,1,311.44,1.0,0.32,4.0,1,1,1.0,28.0,33,5,30,3,1,2,6,1,0,1,test,5,2,1,521,Service-Recovery Needed,159.21088715519468,125
+CUST01570,2025-09-30,Tier 1,35-44,Google Search,Silver,Makeup,Yes,144,2,551.33,0.0,0.41,4.5,2,0,0.0,0.0,231,2,5,1,0,1,3,0,34,1,train,2,4,2,242,At-Risk Repeat Buyers,159.1990198561606,120
+CUST00823,2025-09-30,Tier 2,18-24,Instagram,Gold,Baby Care,No,146,2,546.33,0.5,0.345,4.5,1,0,0.0,0.0,443,2,5,1,0,0,0,0,33,1,train,2,4,2,242,At-Risk Repeat Buyers,159.13536337834216,120
+CUST02282,2025-09-30,Tier 3,18-24,Google Search,,Wellness,No,7,1,300.59,0.0,0.29,5.0,1,1,1.0,41.2,64,1,6,0,0,0,0,0,10,1,train,5,3,1,531,Service-Recovery Needed,158.96347935359807,125
+CUST01356,2025-09-30,Tier 2,45+,Instagram,,Wellness,No,42,1,287.51,0.0,0.27,5.0,1,1,1.0,15.5,334,0,0,0,0,0,0,0,17,1,train,4,2,1,421,Service-Recovery Needed,158.6531082317475,125
+CUST02051,2025-09-30,Tier 2,35-44,Instagram,Gold,Skin Care,Yes,85,2,2426.54,0.0,0.18,4.0,1,1,0.0,1.0,636,0,0,0,0,0,0,0,23,1,train,2,4,5,245,Steady Nurture,158.5624357452132,120
+CUST00405,2025-09-30,Tier 1,25-34,Referral,,Fragrance,Yes,2,1,282.03,1.0,0.5,5.0,1,1,1.0,40.1,109,4,20,2,0,0,2,0,5,1,train,5,1,1,511,Service-Recovery Needed,158.51887029364417,125
+CUST01770,2025-09-30,Tier 3,25-34,Instagram,Gold,Hair Care,No,58,3,1327.79,0.333,0.24,2.67,2,2,1.0,17.6,283,2,12,0,1,0,0,0,4,1,train,3,5,4,354,Loyal Customers,158.3441682287864,120
+CUST01830,2025-09-30,Tier 1,25-34,Instagram,,Fragrance,Yes,27,1,258.18,0.0,0.43,3.0,1,1,1.0,26.6,603,2,8,0,0,0,0,0,4,1,train,4,3,1,431,Service-Recovery Needed,157.90265960705088,125
+CUST00722,2025-09-30,Tier 2,35-44,Marketplace,,Makeup,No,30,1,256.54,1.0,0.6,4.0,1,1,1.0,29.4,37,1,3,0,0,0,0,0,0,1,validation,4,2,1,421,Service-Recovery Needed,157.85822533491947,125
+CUST01990,2025-09-30,Tier 2,18-24,Influencer,Silver,Skin Care,Yes,59,4,3877.77,0.0,0.225,4.5,3,0,0.0,0.0,231,11,29,3,3,2,4,1,7,1,test,3,5,5,355,Loyal Customers,157.84291360434756,120
+CUST02241,2025-09-30,Tier 1,45+,Marketplace,Gold,Makeup,No,114,4,3532.06,0.0,0.147,4.0,3,0,0.0,0.0,181,0,0,0,0,0,0,0,31,1,train,2,5,5,255,Steady Nurture,157.1894374096441,120
+CUST01338,2025-09-30,Tier 3,25-34,Organic,,Skin Care,No,7,1,232.88,1.0,0.43,3.0,1,1,1.0,35.8,15,14,66,5,2,2,0,0,0,1,train,5,2,1,521,Service-Recovery Needed,157.1836571431523,125
+CUST01819,2025-09-30,Tier 1,25-34,Google Search,Silver,Hair Care,Yes,82,2,1750.57,0.5,0.145,4.5,2,1,0.0,1.0,114,2,11,1,0,0,0,0,19,1,train,3,4,4,344,Loyal Customers,156.27787465307807,120
+CUST02195,2025-09-30,Tier 1,25-34,Marketplace,,Hair Care,Yes,119,5,3072.43,0.0,0.296,3.8,2,0,0.0,0.0,393,3,14,1,1,1,4,1,26,1,train,2,5,5,255,Steady Nurture,156.21384636525096,120
+CUST02228,2025-09-30,Tier 2,25-34,Referral,Silver,Baby Care,Yes,87,2,1733.9,0.5,0.325,4.5,2,1,0.0,18.9,313,4,15,1,1,1,1,0,3,1,train,2,4,4,244,Steady Nurture,156.21093537682597,120
+CUST02149,2025-09-30,Tier 2,25-34,Google Search,Gold,Skin Care,Yes,64,2,3065.53,0.0,0.245,2.0,1,0,0.0,0.0,219,8,21,4,0,1,2,1,7,1,train,3,4,5,345,Loyal Customers,156.19811335711,120
+CUST01887,2025-09-30,Tier 1,25-34,Instagram,,Wellness,Yes,126,2,358.26,0.0,0.565,4.5,2,0,0.0,0.0,634,1,3,0,0,0,4,1,30,1,train,2,4,1,241,At-Risk Repeat Buyers,156.18832452238482,120
+CUST00291,2025-09-30,Tier 2,18-24,Instagram,Gold,Hair Care,Yes,58,1,1708.29,0.0,0.2,5.0,1,1,0.0,35.3,367,4,16,1,1,1,4,1,23,1,train,3,1,4,314,Steady Nurture,156.1068335101791,120
+CUST01474,2025-09-30,Tier 1,35-44,Instagram,,Hair Care,Yes,61,2,959.29,0.5,0.205,4.5,2,2,1.0,30.7,67,8,34,1,1,1,8,0,0,1,train,3,4,3,343,Loyal Customers,156.07064725524063,120
+CUST01388,2025-09-30,Tier 2,25-34,Google Search,,Skin Care,Yes,70,1,2996.98,0.0,0.25,5.0,1,0,0.0,0.0,553,1,4,0,0,0,0,0,11,1,train,3,2,5,325,Steady Nurture,156.03985805268348,120
+CUST01485,2025-09-30,Tier 1,18-24,Google Search,,Skin Care,Yes,69,3,2973.96,0.333,0.2,3.33,3,0,0.0,0.0,172,6,17,2,0,1,3,1,17,1,train,3,5,5,355,Loyal Customers,155.98590110757834,120
+CUST01135,2025-09-30,Tier 1,35-44,Influencer,,Fragrance,No,93,2,2933.65,0.0,0.275,4.0,2,0,0.0,0.0,384,2,6,1,1,1,0,0,18,1,train,2,4,5,245,Steady Nurture,155.89040432307783,120
+CUST00390,2025-09-30,Tier 3,25-34,Instagram,Silver,Skin Care,Yes,54,2,1639.43,0.0,0.35,3.5,2,1,1.0,52.7,105,4,15,2,1,1,5,1,5,1,train,3,4,4,344,Loyal Customers,155.81899577101143,120
+CUST01617,2025-09-30,Tier 1,35-44,Influencer,Silver,Wellness,No,71,2,1632.85,0.0,0.23,4.0,2,1,1.0,20.4,554,9,30,4,1,3,0,0,6,1,test,3,4,4,344,Loyal Customers,155.7908613035837,120
+CUST01028,2025-09-30,Tier 2,25-34,Organic,Silver,Fragrance,Yes,173,1,2809.6,0.0,0.26,4.0,1,0,0.0,0.0,173,6,20,3,0,1,0,0,45,1,test,1,2,5,125,Steady Nurture,155.5880728386665,120
+CUST00687,2025-09-30,Tier 2,25-34,Marketplace,,Makeup,No,117,3,2804.77,0.0,0.31,4.0,3,0,0.0,0.0,309,1,4,0,0,0,0,0,34,1,train,2,5,5,255,Steady Nurture,155.57603303062857,120
+CUST01899,2025-09-30,Tier 2,18-24,Google Search,,Hair Care,Yes,53,2,1576.16,0.0,0.435,3.0,1,1,1.0,11.0,177,2,5,1,0,1,2,0,7,1,train,3,4,4,344,Loyal Customers,155.54366728197343,120
+CUST00507,2025-09-30,Tier 2,35-44,Referral,Silver,Wellness,No,120,1,2716.4,0.0,0.31,4.0,1,0,0.0,0.0,559,1,5,0,0,0,0,0,26,1,test,2,2,5,225,Steady Nurture,155.35201573853158,120
+CUST00801,2025-09-30,Tier 1,25-34,Instagram,,Skin Care,Yes,76,2,1510.24,0.0,0.22,2.5,2,1,1.0,37.7,226,1,4,0,0,0,1,0,15,1,validation,3,4,4,344,Loyal Customers,155.24480049407765,120
+CUST01829,2025-09-30,Tier 2,18-24,Instagram,Gold,Baby Care,Yes,101,3,2668.19,0.0,0.22,4.0,2,0,0.0,0.0,608,4,14,1,0,0,2,0,17,1,train,2,5,5,255,Steady Nurture,155.22671234207087,120
+CUST01793,2025-09-30,Tier 2,18-24,Referral,,Baby Care,Yes,48,1,1476.12,0.0,0.41,5.0,1,1,0.0,18.7,290,3,12,0,1,0,4,1,15,1,train,3,3,4,334,Discount-Sensitive,155.08494667499698,120
+CUST00225,2025-09-30,Tier 1,18-24,Instagram,Silver,Wellness,Yes,88,2,2563.85,0.0,0.335,5.0,2,0,0.0,0.0,521,3,9,1,0,0,3,0,19,1,train,2,3,5,235,Steady Nurture,154.94758693453898,120
+CUST00674,2025-09-30,Tier 2,18-24,Marketplace,,Wellness,Yes,56,5,2521.51,0.0,0.28,3.8,4,0,0.0,0.0,305,14,61,4,3,1,4,0,12,1,train,3,5,5,355,Loyal Customers,154.8310680157871,120
+CUST01865,2025-09-30,Tier 3,45+,Marketplace,,Wellness,Yes,60,2,1418.31,0.0,0.175,4.5,2,1,0.0,18.9,356,4,21,2,1,1,6,1,13,1,train,3,4,4,344,Loyal Customers,154.8054828190501,120
+CUST00409,2025-09-30,Tier 1,18-24,Google Search,,Skin Care,Yes,58,3,1404.08,0.333,0.29,3.33,3,1,0.0,18.7,557,11,31,3,2,2,5,1,4,1,train,3,5,4,354,Loyal Customers,154.73494663754045,120
+CUST01471,2025-09-30,Tier 1,25-34,Google Search,Silver,Wellness,Yes,77,4,2450.75,0.0,0.36,4.0,4,0,0.0,0.0,264,8,21,0,0,0,0,0,21,1,train,3,5,5,355,Loyal Customers,154.63190133990702,120
+CUST01991,2025-09-30,Tier 2,25-34,Organic,Silver,Skin Care,No,65,2,1375.81,0.5,0.14,3.5,1,1,1.0,19.4,480,8,31,2,1,1,0,0,13,1,train,3,4,4,344,Loyal Customers,154.59267155663008,120
+CUST00572,2025-09-30,Tier 1,18-24,Marketplace,,Skin Care,Yes,51,4,2434.63,0.0,0.28,3.75,2,0,0.0,0.0,274,8,34,1,1,0,6,0,24,1,train,3,5,5,355,Loyal Customers,154.5857251026643,120
+CUST01038,2025-09-30,Tier 2,18-24,Google Search,,Skin Care,Yes,52,3,1370.19,0.0,0.22,3.33,3,1,1.0,34.0,363,4,15,1,1,1,3,1,5,1,train,3,5,4,354,Loyal Customers,154.5640397845434,120
+CUST02216,2025-09-30,Tier 3,25-34,Google Search,Silver,Hair Care,Yes,90,1,1336.58,0.0,0.38,4.0,1,1,1.0,52.7,498,4,22,1,1,1,2,1,16,1,train,2,3,4,234,Discount-Sensitive,154.3903210304588,120
+CUST02141,2025-09-30,Tier 2,18-24,Google Search,,Makeup,Yes,77,2,2337.84,0.0,0.225,3.5,2,0,0.0,0.0,361,16,51,6,4,3,6,2,11,1,train,3,4,5,345,Loyal Customers,154.30187251260114,120
+CUST01559,2025-09-30,Tier 1,35-44,Google Search,,Baby Care,Yes,93,3,1317.97,0.333,0.347,4.0,3,1,0.0,36.9,450,5,20,3,1,2,5,2,8,1,train,2,5,4,254,Steady Nurture,154.2922448556867,120
+CUST01832,2025-09-30,Tier 2,25-34,Influencer,,Fragrance,Yes,95,3,2313.58,0.0,0.28,4.67,2,0,0.0,0.0,525,3,14,1,1,1,6,0,30,1,train,2,5,5,255,Steady Nurture,154.22888467202347,120
+CUST00432,2025-09-30,Tier 2,25-34,Marketplace,,Hair Care,Yes,112,2,2306.14,0.0,0.18,3.5,1,0,0.0,0.0,241,9,30,4,2,2,9,0,18,1,train,2,4,5,245,Steady Nurture,154.2063475884324,120
+CUST00765,2025-09-30,Tier 3,18-24,Google Search,,Wellness,No,98,2,2264.58,0.0,0.385,3.0,1,0,0.0,0.0,539,2,7,1,0,1,0,0,12,1,test,2,4,5,245,Steady Nurture,154.07910253043775,120
+CUST02261,2025-09-30,Tier 1,45+,Marketplace,,Hair Care,Yes,55,3,2248.93,0.0,0.447,3.67,3,0,0.0,0.0,341,4,15,2,0,1,2,1,17,1,train,3,5,5,355,Loyal Customers,154.03058068522375,120
+CUST01795,2025-09-30,Tier 2,25-34,Google Search,,Wellness,Yes,89,1,1266.99,0.0,0.17,4.0,1,1,0.0,18.5,136,7,23,1,2,0,3,1,12,1,train,2,3,4,234,Steady Nurture,154.0163177397152,120
+CUST01196,2025-09-30,Tier 1,25-34,Influencer,,Makeup,Yes,111,2,2239.79,0.5,0.285,5.0,2,0,0.0,0.0,584,9,30,2,2,1,5,1,16,1,test,2,4,5,245,Steady Nurture,154.00208632870832,120
+CUST00067,2025-09-30,Tier 1,18-24,Google Search,Silver,Baby Care,Yes,63,2,1246.44,0.5,0.2,2.5,2,1,0.0,16.4,174,1,3,0,0,0,4,2,5,1,test,3,3,4,334,Steady Nurture,153.90194111193642,120
+CUST02183,2025-09-30,Tier 2,25-34,Instagram,,Skin Care,Yes,51,2,2206.5,0.0,0.36,3.5,2,0,0.0,0.0,106,2,7,1,0,0,2,1,0,1,train,3,4,5,345,Loyal Customers,153.8973115273468,120
+CUST02298,2025-09-30,Tier 1,25-34,Organic,Gold,Baby Care,Yes,100,3,2204.46,0.0,0.413,3.33,3,0,0.0,0.0,418,13,60,7,2,3,0,0,36,1,test,2,5,5,255,Steady Nurture,153.89083968032475,120
+CUST02035,2025-09-30,Tier 2,18-24,Google Search,Gold,Wellness,Yes,93,3,2201.39,0.0,0.22,2.33,2,0,0.0,0.0,264,0,0,0,0,0,6,1,23,1,test,2,5,5,255,Steady Nurture,153.88108889321774,120
+CUST00900,2025-09-30,Tier 3,25-34,Google Search,Gold,Wellness,Yes,58,2,1242.65,0.0,0.25,5.0,2,1,1.0,45.1,166,1,5,0,0,0,4,1,10,1,train,3,4,4,344,Loyal Customers,153.88064118261235,120
+CUST01668,2025-09-30,Tier 1,35-44,Google Search,Silver,Skin Care,Yes,106,3,2195.57,0.0,0.37,4.33,3,0,0.0,0.0,613,7,36,4,1,1,5,0,14,1,validation,2,5,5,255,Steady Nurture,153.86256632253242,120
+CUST00650,2025-09-30,Tier 3,45+,Marketplace,Silver,Makeup,Yes,59,2,2193.25,0.0,0.345,3.0,2,0,0.0,0.0,239,6,33,2,1,0,0,0,5,1,validation,3,4,5,345,Loyal Customers,153.85516907030558,120
+CUST01733,2025-09-30,Tier 3,25-34,Organic,,Fragrance,Yes,92,3,2167.49,0.667,0.15,4.0,3,0,0.0,0.0,337,2,10,0,0,0,4,0,18,1,train,2,5,5,255,Steady Nurture,153.77250446247538,120
+CUST00131,2025-09-30,Tier 3,35-44,Influencer,,Hair Care,Yes,67,1,2157.15,0.0,0.17,2.0,1,0,0.0,0.0,411,4,12,2,1,1,5,0,14,1,train,3,1,5,315,Steady Nurture,153.73904656544832,120
+CUST02245,2025-09-30,Tier 1,25-34,Google Search,Silver,Hair Care,Yes,83,2,2156.53,0.0,0.35,4.5,1,0,0.0,0.0,625,7,19,4,1,1,4,1,29,1,train,3,4,5,345,Loyal Customers,153.7370352949047,120
+CUST00923,2025-09-30,Tier 2,25-34,Influencer,Silver,Skin Care,Yes,57,2,1201.76,0.0,0.19,1.5,1,1,1.0,45.8,513,8,43,4,2,1,0,0,16,1,train,3,4,4,344,Loyal Customers,153.64661936377342,120
+CUST01053,2025-09-30,Tier 1,18-24,Influencer,Silver,Skin Care,No,146,1,2124.84,0.0,0.0,5.0,1,0,0.0,0.0,557,0,0,0,0,0,0,0,32,1,validation,2,2,5,225,Steady Nurture,153.63345608157618,120
+CUST00612,2025-09-30,Tier 3,25-34,Google Search,Platinum,Skin Care,No,48,2,2120.98,0.0,0.35,1.5,2,0,0.0,0.0,185,9,41,3,2,1,0,0,1,1,train,3,4,5,345,Loyal Customers,153.62073425841177,120
+CUST01264,2025-09-30,Tier 1,18-24,Organic,Silver,Wellness,Yes,51,1,2114.74,0.0,0.34,3.0,1,0,0.0,0.0,541,6,21,1,1,0,3,1,16,1,train,3,2,5,325,Steady Nurture,153.60011938457893,120
+CUST00122,2025-09-30,Tier 2,25-34,Google Search,Gold,Hair Care,Yes,106,2,2048.93,0.0,0.36,4.0,2,0,0.0,0.0,189,10,39,1,2,1,10,4,30,1,train,2,3,5,235,Discount-Sensitive,153.37892647645594,120
+CUST01253,2025-09-30,Tier 2,45+,Referral,,Makeup,Yes,99,2,2035.62,0.0,0.15,4.0,2,0,0.0,0.0,298,13,62,4,3,2,7,1,27,1,test,2,4,5,245,Steady Nurture,153.33332794984645,120
+CUST01501,2025-09-30,Tier 3,18-24,Instagram,,Skin Care,Yes,66,2,646.43,0.0,0.51,4.0,2,2,1.0,53.45,127,6,32,1,1,1,1,0,7,1,test,3,4,2,342,Loyal Customers,153.31107475735038,120
+CUST00616,2025-09-30,Tier 1,25-34,Instagram,,Wellness,No,36,2,1139.91,0.0,0.165,4.0,2,1,1.0,8.3,326,10,41,4,1,1,0,0,16,1,train,4,4,3,443,Loyal Customers,153.27707028001794,120
+CUST01759,2025-09-30,Tier 1,35-44,Marketplace,,Baby Care,Yes,89,2,1973.57,0.0,0.38,5.0,2,0,0.0,0.0,123,3,17,1,1,1,1,0,21,1,train,2,4,5,245,Steady Nurture,153.11674152478025,120
+CUST01445,2025-09-30,Tier 1,35-44,Instagram,,Hair Care,Yes,115,2,1969.1,0.5,0.305,4.0,2,0,0.0,0.0,466,2,5,1,1,0,8,0,29,1,train,2,4,5,245,Steady Nurture,153.10087707305524,120
+CUST00709,2025-09-30,Tier 1,18-24,Instagram,,Fragrance,Yes,129,1,1966.47,0.0,0.13,3.0,1,0,0.0,0.0,270,0,0,0,0,0,4,0,17,1,test,2,2,5,225,Steady Nurture,153.09152612679262,120
+CUST02130,2025-09-30,Tier 2,25-34,Instagram,Silver,Baby Care,No,84,2,1106.1,0.0,0.335,4.0,2,1,1.0,28.1,257,4,22,1,0,1,0,0,9,1,train,3,4,3,343,Loyal Customers,153.06649484005794,120
+CUST01826,2025-09-30,Tier 1,18-24,Referral,Silver,Skin Care,Yes,57,3,1929.3,0.0,0.29,3.67,3,0,0.0,0.0,419,0,0,0,0,0,0,0,15,1,test,3,5,5,355,Loyal Customers,152.9580149716368,120
+CUST01194,2025-09-30,Tier 2,25-34,Referral,,Hair Care,Yes,85,2,1089.0,0.5,0.365,5.0,2,1,1.0,24.0,462,2,7,0,0,0,6,1,34,1,train,2,4,3,243,Discount-Sensitive,152.95753082656233,120
+CUST02103,2025-09-30,Tier 2,45+,Marketplace,Platinum,Skin Care,Yes,44,2,1052.31,0.0,0.4,4.0,2,1,0.0,16.5,261,0,0,0,0,0,0,0,0,1,test,4,4,3,443,Loyal Customers,152.7178500603813,120
+CUST00663,2025-09-30,Tier 2,25-34,Instagram,,Hair Care,No,64,3,1861.9,0.0,0.4,4.33,2,0,0.0,0.0,509,14,35,2,2,1,0,0,26,1,train,3,5,4,354,Loyal Customers,152.70922784606964,120
+CUST01550,2025-09-30,Tier 2,45+,Influencer,,Baby Care,Yes,109,4,1841.6,0.0,0.27,4.25,2,0,0.0,0.0,449,5,28,3,1,1,4,0,37,1,train,2,5,4,254,Steady Nurture,152.63253027672383,120
+CUST01079,2025-09-30,Tier 2,25-34,Google Search,,Skin Care,Yes,177,1,1832.92,0.0,0.1,4.0,1,0,0.0,0.0,183,5,20,1,1,0,2,0,33,1,test,1,2,4,124,Steady Nurture,152.59947721954362,120
+CUST02262,2025-09-30,Tier 2,25-34,Instagram,Silver,Hair Care,No,97,2,1826.68,0.0,0.27,4.5,2,0,0.0,0.0,274,0,0,0,0,0,0,0,30,1,train,2,4,4,244,Steady Nurture,152.57561877389946,120
+CUST00052,2025-09-30,Tier 1,35-44,Marketplace,Silver,Skin Care,No,55,2,1820.53,0.0,0.19,4.0,2,0,0.0,0.0,376,7,34,2,1,1,0,0,8,1,train,3,3,4,334,Steady Nurture,152.5520246037874,120
+CUST01234,2025-09-30,Tier 1,25-34,Google Search,,Hair Care,Yes,115,2,1809.4,0.0,0.215,4.5,2,0,0.0,0.0,216,3,10,1,1,0,4,1,32,1,train,2,4,4,244,Steady Nurture,152.50912166023528,120
+CUST02292,2025-09-30,Tier 1,25-34,Marketplace,,Hair Care,No,4,2,1017.41,0.5,0.34,5.0,2,1,1.0,15.0,327,2,5,1,0,0,0,0,4,1,train,5,5,3,553,Loyal Customers,152.4819850656359,120
+CUST00419,2025-09-30,Tier 1,18-24,Instagram,,Skin Care,Yes,98,2,1795.1,0.0,0.3,5.0,1,0,0.0,0.0,135,12,50,3,2,2,5,1,30,1,train,2,4,4,244,Steady Nurture,152.4536104861959,120
+CUST02135,2025-09-30,Tier 1,35-44,Organic,,Makeup,No,66,1,1006.67,0.0,0.46,4.0,1,1,0.0,18.9,155,2,10,0,0,0,0,0,13,1,validation,3,3,3,333,Steady Nurture,152.40777209854662,120
+CUST00493,2025-09-30,Tier 1,45+,Marketplace,Silver,Makeup,Yes,108,2,1757.06,0.5,0.285,3.0,2,0,0.0,0.0,374,10,41,4,2,2,8,3,21,1,test,2,4,4,244,Steady Nurture,152.30376345148886,120
+CUST01382,2025-09-30,Tier 1,18-24,Organic,,Skin Care,Yes,4,2,987.37,0.5,0.19,1.0,2,1,1.0,57.0,255,5,15,1,1,1,8,1,0,1,train,5,4,3,543,Loyal Customers,152.2723998509875,120
+CUST00793,2025-09-30,Tier 2,25-34,Referral,Silver,Baby Care,Yes,113,1,1730.51,0.0,0.26,5.0,1,0,0.0,0.0,338,1,5,0,0,0,3,1,4,1,train,2,2,4,224,Steady Nurture,152.1972439741557,120
+CUST00736,2025-09-30,Tier 2,18-24,Marketplace,,Hair Care,No,66,3,1727.68,0.0,0.353,4.33,3,0,0.0,0.0,569,3,9,0,1,0,0,0,15,1,validation,3,5,4,354,Loyal Customers,152.1857937333209,120
+CUST00497,2025-09-30,Tier 1,25-34,Referral,,Hair Care,Yes,159,1,1724.62,0.0,0.14,2.0,1,0,0.0,0.0,164,1,5,0,0,0,6,2,32,1,train,1,2,4,124,Steady Nurture,152.1733917962552,120
+CUST00625,2025-09-30,Tier 3,18-24,Instagram,,Skin Care,No,66,3,1716.26,0.0,0.387,4.0,2,0,0.0,0.0,259,2,10,1,0,1,0,0,0,1,train,3,5,4,354,Loyal Customers,152.13939693438684,120
+CUST00057,2025-09-30,Tier 2,25-34,Google Search,,Hair Care,Yes,136,1,1713.34,0.0,0.14,3.0,1,0,0.0,0.0,250,7,21,1,0,0,9,1,29,1,train,2,1,4,214,Steady Nurture,152.1274841211608,120
+CUST00869,2025-09-30,Tier 1,25-34,Instagram,,Skin Care,Yes,93,3,1700.01,0.0,0.347,2.67,1,0,0.0,0.0,362,0,0,0,0,0,1,0,4,1,validation,2,5,4,254,Steady Nurture,152.07284229891343,120
+CUST02281,2025-09-30,Tier 2,25-34,Instagram,,Baby Care,Yes,120,2,1698.68,0.0,0.24,4.0,1,0,0.0,0.0,167,8,45,1,1,1,3,0,28,1,train,2,5,4,254,Steady Nurture,152.06736693922193,120
+CUST00072,2025-09-30,Tier 1,35-44,Organic,,Skin Care,Yes,90,2,1697.84,0.0,0.21,2.5,2,0,0.0,0.0,343,7,26,3,2,2,5,1,26,1,train,2,3,4,234,Steady Nurture,152.06390660936086,120
+CUST00183,2025-09-30,Tier 2,25-34,Instagram,,Fragrance,Yes,152,1,1689.98,0.0,0.18,5.0,1,0,0.0,0.0,503,1,6,0,0,0,4,1,26,1,test,1,1,4,114,Steady Nurture,152.03144465055266,120
+CUST00304,2025-09-30,Tier 2,25-34,Influencer,,Baby Care,Yes,87,2,1687.98,0.0,0.205,3.5,2,0,0.0,0.0,257,4,19,1,1,1,8,3,5,1,train,2,4,4,244,Steady Nurture,152.02316052788024,120
+CUST02118,2025-09-30,Tier 3,35-44,Organic,Silver,Skin Care,No,93,1,1687.7,0.0,0.45,5.0,1,0,0.0,0.0,573,5,23,2,1,1,0,0,19,1,train,2,3,4,234,Steady Nurture,152.02199996796662,120
+CUST00514,2025-09-30,Tier 1,35-44,Influencer,,Makeup,Yes,93,1,1687.55,0.0,0.2,5.0,1,0,0.0,0.0,95,11,55,1,0,0,10,4,13,1,validation,2,2,4,224,Browsers To Convert,152.02137816028247,120
+CUST00876,2025-09-30,Tier 2,35-44,Influencer,,Wellness,Yes,36,2,938.71,0.0,0.39,4.0,2,1,1.0,46.0,278,6,28,2,1,1,6,1,13,1,train,4,4,3,443,Loyal Customers,151.91899921918588,120
+CUST00378,2025-09-30,Tier 2,18-24,Instagram,,Skin Care,Yes,99,1,1622.32,0.0,0.29,4.0,1,0,0.0,0.0,114,4,10,2,0,1,1,0,1,1,train,2,1,4,214,Steady Nurture,151.74560099675702,120
+CUST00796,2025-09-30,Tier 2,18-24,Influencer,Silver,Skin Care,Yes,151,1,1622.25,0.0,0.28,5.0,1,0,0.0,0.0,430,8,23,4,2,2,0,0,19,1,test,1,2,4,124,Browsers To Convert,151.74529913972017,120
+CUST00132,2025-09-30,Tier 2,35-44,Organic,,Skin Care,Yes,117,1,1621.76,0.0,0.18,3.0,1,0,0.0,0.0,537,1,3,0,0,0,6,0,24,1,train,2,1,4,214,Steady Nurture,151.74318577591288,120
+CUST00373,2025-09-30,Tier 1,25-34,Instagram,Silver,Hair Care,Yes,73,2,1612.89,0.0,0.3,1.0,2,0,0.0,0.0,139,9,37,4,1,2,6,1,20,1,train,3,4,4,344,Loyal Customers,151.7048188499627,120
+CUST00004,2025-09-30,Tier 3,25-34,Google Search,,Fragrance,No,131,1,1604.04,0.0,0.16,2.0,1,0,0.0,0.0,168,1,6,0,0,0,0,0,14,1,train,2,1,4,214,Steady Nurture,151.66632770160362,120
+CUST00960,2025-09-30,Tier 1,25-34,Marketplace,,Skin Care,Yes,146,1,1599.13,1.0,0.08,4.0,1,0,0.0,0.0,388,1,3,0,0,0,0,0,16,1,train,2,2,4,224,Steady Nurture,151.6448810844909,120
+CUST01797,2025-09-30,Tier 2,35-44,Influencer,Silver,Baby Care,No,117,1,1593.85,1.0,0.0,3.0,1,0,0.0,0.0,176,6,35,3,0,1,0,0,31,1,train,2,3,4,234,Steady Nurture,151.62174476836577,120
+CUST01103,2025-09-30,Tier 2,25-34,Marketplace,,Makeup,Yes,76,2,899.6,0.0,0.16,1.5,2,1,1.0,32.6,268,0,0,0,0,0,4,1,15,1,train,3,4,3,343,Loyal Customers,151.6214284550723,120
+CUST02145,2025-09-30,Tier 1,25-34,Marketplace,,Skin Care,No,111,1,1591.08,0.0,0.19,5.0,1,0,0.0,0.0,619,2,9,0,0,0,0,0,23,1,train,2,3,4,234,Steady Nurture,151.6095763147864,120
+CUST00882,2025-09-30,Tier 3,25-34,Instagram,Silver,Fragrance,Yes,85,2,894.79,0.0,0.225,4.5,2,1,0.0,9.8,198,2,11,1,0,1,2,0,11,1,validation,2,4,3,243,Steady Nurture,151.58394207353373,120
+CUST01779,2025-09-30,Tier 2,25-34,Instagram,,Fragrance,Yes,167,1,1574.84,0.0,0.21,3.0,1,0,0.0,0.0,498,3,14,0,1,0,4,2,37,1,train,1,3,4,134,Steady Nurture,151.53780619694976,120
+CUST00180,2025-09-30,Tier 2,35-44,Google Search,,Hair Care,No,96,2,1570.85,0.5,0.26,1.5,1,0,0.0,0.0,173,9,29,1,2,1,0,0,18,1,train,2,3,4,234,Steady Nurture,151.52005984012342,120
+CUST01967,2025-09-30,Tier 3,25-34,Marketplace,,Fragrance,Yes,28,2,874.98,0.0,0.19,4.0,2,1,0.0,31.8,623,12,41,2,3,1,4,0,2,1,train,4,4,3,443,Loyal Customers,151.42740281737872,120
+CUST02018,2025-09-30,Tier 1,18-24,Google Search,,Skin Care,Yes,46,1,873.21,0.0,0.36,4.0,1,1,1.0,30.6,64,17,70,1,3,0,4,1,13,1,train,4,3,3,433,Discount-Sensitive,151.41324434975633,120
+CUST00581,2025-09-30,Tier 2,18-24,Influencer,Gold,Fragrance,Yes,76,2,1527.79,0.0,0.185,2.0,1,0,0.0,0.0,88,0,0,0,0,0,1,0,11,1,validation,3,4,4,344,Loyal Customers,151.3256229627869,120
+CUST00358,2025-09-30,Tier 3,25-34,Marketplace,,Hair Care,Yes,101,2,1523.36,0.0,0.335,4.0,2,0,0.0,0.0,193,4,17,1,0,1,4,0,1,1,train,2,4,4,244,Steady Nurture,151.3053095017636,120
+CUST01734,2025-09-30,Tier 1,35-44,Google Search,Silver,Makeup,Yes,160,1,1515.59,0.0,0.22,4.0,1,0,0.0,0.0,617,2,12,0,1,0,1,0,39,1,validation,1,3,4,134,Steady Nurture,151.2695377078407,120
+CUST01607,2025-09-30,Tier 1,25-34,Referral,,Fragrance,No,155,1,1515.3,0.0,0.23,4.0,1,0,0.0,0.0,504,7,24,1,1,1,0,0,37,1,train,1,3,4,134,Steady Nurture,151.26819905064826,120
+CUST00089,2025-09-30,Tier 3,25-34,Marketplace,,Hair Care,Yes,165,1,1513.5,0.0,0.4,3.0,1,0,0.0,0.0,498,12,40,1,2,0,6,3,31,1,train,1,1,4,114,Discount-Sensitive,151.25988441327104,120
+CUST00464,2025-09-30,Tier 1,35-44,Referral,Platinum,Skin Care,Yes,106,3,1513.01,0.0,0.357,2.33,3,0,0.0,0.0,595,6,17,1,0,0,2,1,20,1,validation,2,5,4,254,Discount-Sensitive,151.25761927296776,120
+CUST01499,2025-09-30,Tier 1,18-24,Referral,Silver,Makeup,No,133,1,1510.54,0.0,0.25,3.0,1,0,0.0,0.0,543,3,16,0,0,0,0,0,28,1,validation,2,3,4,234,Steady Nurture,151.2461899435294,120
+CUST01918,2025-09-30,Tier 1,35-44,Referral,,Hair Care,Yes,170,1,1508.27,0.0,0.22,5.0,1,0,0.0,0.0,330,1,5,0,0,0,3,1,39,1,train,1,3,4,134,Steady Nurture,151.23566958442643,120
+CUST01303,2025-09-30,Tier 1,25-34,Google Search,,Skin Care,Yes,20,1,844.74,0.0,0.18,4.0,1,1,0.0,10.9,262,3,11,1,1,0,3,0,0,1,test,4,2,3,423,Steady Nurture,151.18148388636135,120
+CUST01466,2025-09-30,Tier 2,18-24,Google Search,Silver,Fragrance,Yes,56,2,1494.87,0.0,0.185,4.0,2,0,0.0,0.0,240,2,7,1,0,1,3,1,4,1,train,3,4,4,344,Loyal Customers,151.1732427945397,120
+CUST01279,2025-09-30,Tier 1,25-34,Organic,Silver,Makeup,Yes,101,1,1494.42,1.0,0.35,4.0,1,0,0.0,0.0,157,3,12,1,0,0,3,1,31,1,test,2,2,4,224,Discount-Sensitive,151.17113667977065,120
+CUST02136,2025-09-30,Tier 2,25-34,Google Search,,Makeup,Yes,84,1,1483.04,0.0,0.31,4.0,1,0,0.0,0.0,571,4,11,1,1,1,0,0,9,1,train,3,3,4,334,Steady Nurture,151.11766364279376,120
+CUST02222,2025-09-30,Tier 1,18-24,Marketplace,Silver,Skin Care,No,92,1,836.55,1.0,0.06,3.0,1,1,0.0,32.9,248,7,22,2,1,1,0,0,5,1,test,2,3,3,233,Steady Nurture,151.11336674386786,120
+CUST01632,2025-09-30,Tier 3,25-34,Organic,,Baby Care,No,6,1,1472.62,0.0,0.33,3.0,1,0,0.0,0.0,82,4,22,2,1,1,0,0,11,1,train,5,3,4,534,Steady Nurture,151.06834066329145,120
+CUST01243,2025-09-30,Tier 1,25-34,Referral,,Skin Care,No,74,3,1470.48,0.0,0.297,4.67,1,0,0.0,0.0,238,8,44,4,1,3,0,0,14,1,train,3,5,4,354,Loyal Customers,151.05816783205557,120
+CUST02392,2025-09-30,Tier 2,18-24,Instagram,,Makeup,Yes,96,2,1468.46,0.0,0.335,2.5,2,0,0.0,0.0,389,2,9,1,0,0,2,1,20,1,train,2,5,4,254,Steady Nurture,151.04855185741914,120
+CUST01458,2025-09-30,Tier 1,25-34,Instagram,Silver,Baby Care,No,52,1,1462.88,0.0,0.13,4.0,1,0,0.0,0.0,81,1,5,0,0,0,0,0,0,1,train,3,2,4,324,Steady Nurture,151.0219200676405,120
+CUST02107,2025-09-30,Tier 1,35-44,Organic,,Skin Care,Yes,90,2,1460.48,0.0,0.25,5.0,1,0,0.0,0.0,345,8,46,1,0,0,7,1,30,1,train,2,4,4,244,Steady Nurture,151.01043429920912,120
+CUST00524,2025-09-30,Tier 1,25-34,Influencer,Silver,Hair Care,Yes,11,1,1453.6,0.0,0.3,5.0,1,0,0.0,0.0,567,10,29,1,3,0,3,1,11,1,train,5,2,4,524,Browsers To Convert,150.9774035940431,120
+CUST01639,2025-09-30,Tier 2,25-34,Organic,Silver,Skin Care,No,166,1,1450.38,0.0,0.0,4.0,1,0,0.0,0.0,480,3,10,1,1,0,0,0,29,1,train,1,3,4,134,Steady Nurture,150.96189074865197,120
+CUST01871,2025-09-30,Tier 2,35-44,Instagram,,Hair Care,No,100,1,1448.69,0.0,0.06,5.0,1,0,0.0,0.0,126,1,5,0,0,0,0,0,30,1,validation,2,3,4,234,Steady Nurture,150.95373513617918,120
+CUST01452,2025-09-30,Tier 1,25-34,Instagram,Platinum,Makeup,Yes,116,1,1448.27,0.0,0.42,2.0,1,0,0.0,0.0,409,10,52,5,2,1,4,0,18,1,test,2,2,4,224,Browsers To Convert,150.95170682256287,120
+CUST01223,2025-09-30,Tier 1,18-24,Instagram,Gold,Hair Care,No,118,3,1444.4,0.0,0.387,3.0,3,0,0.0,0.0,386,1,4,0,0,0,0,0,29,1,train,2,5,4,254,Steady Nurture,150.93298965194217,120
+CUST02184,2025-09-30,Tier 1,35-44,Google Search,,Skin Care,Yes,110,2,1434.1,0.0,0.385,3.5,2,0,0.0,0.0,184,2,12,0,0,0,0,0,22,1,validation,2,4,4,244,Steady Nurture,150.8829286852382,120
+CUST02158,2025-09-30,Tier 1,35-44,Organic,Silver,Skin Care,Yes,101,3,1429.2,0.0,0.38,3.67,3,0,0.0,0.0,550,3,9,1,0,0,4,2,0,1,test,2,5,4,254,Discount-Sensitive,150.85898701530007,120
+CUST00214,2025-09-30,Tier 1,18-24,Instagram,,Hair Care,Yes,64,1,1427.16,0.0,0.22,4.0,1,0,0.0,0.0,105,3,9,1,1,0,3,0,14,1,train,3,1,4,314,Steady Nurture,150.84899527008633,120
+CUST00843,2025-09-30,Tier 2,25-34,Instagram,,Skin Care,Yes,45,1,803.69,1.0,0.4,4.0,1,1,1.0,1.0,47,1,5,0,0,0,4,2,3,1,train,4,2,3,423,Discount-Sensitive,150.83319977058412,120
+CUST01326,2025-09-30,Tier 2,35-44,Google Search,,Fragrance,No,131,1,1411.39,0.0,0.29,5.0,1,0,0.0,0.0,238,3,14,0,0,0,0,0,23,1,train,2,2,4,224,Steady Nurture,150.7712700871733,120
+CUST02128,2025-09-30,Tier 1,18-24,Google Search,Silver,Baby Care,Yes,41,1,1406.44,0.0,0.11,5.0,1,0,0.0,0.0,147,11,58,3,1,1,4,0,3,1,train,4,3,4,434,Browsers To Convert,150.74669411231554,120
+CUST00792,2025-09-30,Tier 1,18-24,Google Search,Platinum,Skin Care,Yes,148,1,1395.21,0.0,0.18,5.0,1,0,0.0,0.0,603,4,24,1,1,0,0,0,39,1,test,1,2,4,124,Steady Nurture,150.69061691265821,120
+CUST00377,2025-09-30,Tier 2,35-44,Referral,,Skin Care,Yes,80,3,1386.54,0.0,0.313,5.0,2,0,0.0,0.0,300,10,41,3,3,0,7,0,16,1,validation,3,5,4,354,Loyal Customers,150.64701371823713,120
+CUST00175,2025-09-30,Tier 3,25-34,Referral,,Wellness,Yes,59,2,1378.77,0.0,0.21,1.5,2,0,0.0,0.0,295,5,27,2,0,1,2,0,14,1,train,3,3,4,334,Steady Nurture,150.60770468315906,120
+CUST02153,2025-09-30,Tier 3,45+,Instagram,,Wellness,Yes,78,2,775.08,0.0,0.41,3.0,2,1,1.0,27.9,563,3,10,0,1,0,0,0,12,1,validation,3,4,3,343,Loyal Customers,150.5797892535712,120
+CUST00622,2025-09-30,Tier 1,45+,Referral,,Baby Care,Yes,180,1,1369.13,0.0,0.18,4.0,1,0,0.0,0.0,341,1,5,0,0,0,6,3,41,1,train,1,2,4,124,Steady Nurture,150.5586263338191,120
+CUST01257,2025-09-30,Tier 2,25-34,Instagram,Silver,Makeup,Yes,27,2,765.27,0.5,0.28,3.5,1,1,1.0,43.6,530,4,21,0,0,0,6,0,4,1,test,4,4,3,443,Loyal Customers,150.49074211636201,120
+CUST01453,2025-09-30,Tier 1,35-44,Instagram,,Baby Care,Yes,82,2,1354.88,0.0,0.225,4.5,2,0,0.0,0.0,531,7,38,3,1,1,2,1,9,1,train,3,4,4,344,Loyal Customers,150.4854417830641,120
+CUST01105,2025-09-30,Tier 2,25-34,Marketplace,,Wellness,Yes,84,3,1353.63,0.0,0.21,3.33,3,0,0.0,0.0,349,6,36,2,0,0,5,1,17,1,test,3,5,4,354,Loyal Customers,150.47898543306331,120
+CUST00317,2025-09-30,Tier 3,25-34,Google Search,,Skin Care,No,100,1,1353.24,0.0,0.19,3.0,1,0,0.0,0.0,199,8,43,2,2,1,0,0,25,1,test,2,1,4,214,Browsers To Convert,150.4769698324484,120
+CUST01575,2025-09-30,Tier 3,25-34,Instagram,,Hair Care,Yes,165,1,1350.03,0.0,0.14,3.0,1,0,0.0,0.0,370,1,3,0,0,0,1,0,42,1,train,1,3,4,134,Steady Nurture,150.46035780441008,120
+CUST00920,2025-09-30,Tier 2,25-34,Marketplace,,Hair Care,Yes,66,1,761.95,1.0,0.37,1.0,1,1,1.0,3.6,523,12,68,2,0,0,8,3,12,1,train,3,2,3,323,Discount-Sensitive,150.46034748836422,120
+CUST00228,2025-09-30,Tier 3,25-34,Referral,Silver,Baby Care,Yes,82,3,1343.2,0.0,0.33,3.67,3,0,0.0,0.0,522,6,28,0,0,0,5,2,11,1,train,3,5,4,354,Loyal Customers,150.42488023675105,120
+CUST00311,2025-09-30,Tier 1,35-44,Marketplace,Silver,Baby Care,No,48,1,1336.82,0.0,0.1,2.0,1,0,0.0,0.0,53,4,12,2,1,0,0,0,0,1,train,3,1,4,314,Steady Nurture,150.39157691743233,120
+CUST01842,2025-09-30,Tier 1,45+,Google Search,,Hair Care,Yes,161,1,1332.91,0.0,0.32,5.0,1,0,0.0,0.0,305,0,0,0,0,0,5,1,31,1,validation,1,3,4,134,Steady Nurture,150.37108830552927,120
+CUST02142,2025-09-30,Tier 2,18-24,Marketplace,,Baby Care,No,79,1,1330.95,0.0,0.38,5.0,1,0,0.0,0.0,87,1,4,0,0,0,0,0,25,1,train,3,3,4,334,Steady Nurture,150.3607951900077,120
+CUST01005,2025-09-30,Tier 1,25-34,Marketplace,,Skin Care,Yes,144,1,1329.67,0.0,0.18,4.0,1,0,0.0,0.0,252,4,13,1,1,0,2,0,19,1,train,2,2,4,224,Steady Nurture,150.3540649763909,120
+CUST00729,2025-09-30,Tier 2,35-44,Instagram,,Hair Care,Yes,140,1,1324.83,0.0,0.38,3.0,1,0,0.0,0.0,196,1,5,0,0,0,5,1,42,1,train,2,2,4,224,Discount-Sensitive,150.32855770179037,120
+CUST00752,2025-09-30,Tier 2,25-34,Referral,,Wellness,Yes,97,2,1319.55,0.0,0.235,4.0,2,0,0.0,0.0,187,2,8,1,0,0,0,0,33,1,validation,2,4,4,244,Steady Nurture,150.30062516825944,120
+CUST01130,2025-09-30,Tier 1,35-44,Marketplace,,Makeup,No,99,2,1316.25,0.0,0.46,5.0,2,0,0.0,0.0,411,6,33,2,1,1,0,0,27,1,train,2,4,4,244,Steady Nurture,150.28311056362577,120
+CUST00465,2025-09-30,Tier 2,35-44,Google Search,,Skin Care,Yes,177,1,1298.74,0.0,0.37,4.0,1,0,0.0,0.0,231,3,13,1,0,1,2,1,34,1,train,1,2,4,124,Discount-Sensitive,150.18943666412872,120
+CUST01178,2025-09-30,Tier 1,25-34,Marketplace,,Makeup,Yes,67,3,1298.14,0.0,0.32,4.67,2,0,0.0,0.0,139,10,59,2,1,1,2,1,23,1,train,3,5,4,354,Loyal Customers,150.1862045025248,120
+CUST00673,2025-09-30,Tier 3,45+,Referral,Silver,Baby Care,Yes,118,1,1297.2,0.0,0.36,2.0,1,0,0.0,0.0,175,1,3,0,0,0,2,1,28,1,train,2,2,4,224,Discount-Sensitive,150.18113778019557,120
+CUST00334,2025-09-30,Tier 2,25-34,Google Search,Silver,Skin Care,No,85,1,731.49,1.0,0.07,2.0,1,1,0.0,7.4,587,2,6,0,0,0,0,0,29,1,train,3,1,3,313,Steady Nurture,150.17514782244632,120
+CUST01735,2025-09-30,Tier 2,25-34,Influencer,,Baby Care,Yes,61,2,1287.08,0.5,0.215,2.5,2,0,0.0,0.0,180,6,27,3,1,1,3,1,4,1,train,3,4,4,344,Loyal Customers,150.12635611575678,120
+CUST00866,2025-09-30,Tier 3,25-34,Referral,,Makeup,No,26,1,1280.71,0.0,0.06,5.0,1,0,0.0,0.0,159,5,21,1,1,1,0,0,1,1,test,4,2,4,424,Steady Nurture,150.0916528199019,120
+CUST00084,2025-09-30,Tier 1,25-34,Google Search,Silver,Skin Care,Yes,167,1,1273.18,0.0,0.12,5.0,1,0,0.0,0.0,255,11,60,5,1,2,3,1,34,1,train,1,1,4,114,Browsers To Convert,150.050406794053,120
+CUST01543,2025-09-30,Tier 3,18-24,Referral,Silver,Skin Care,Yes,131,1,1270.64,0.0,0.3,5.0,1,0,0.0,0.0,147,8,25,3,1,1,7,2,31,1,train,2,3,4,234,Browsers To Convert,150.0364387948232,120
+CUST00858,2025-09-30,Tier 2,18-24,Instagram,Silver,Wellness,No,90,2,1268.61,0.0,0.27,3.5,2,0,0.0,0.0,341,1,4,0,0,0,0,0,13,1,test,2,4,4,244,Steady Nurture,150.025255319744,120
+CUST01868,2025-09-30,Tier 3,25-34,Instagram,,Baby Care,Yes,80,2,1267.91,0.0,0.26,4.5,2,0,0.0,0.0,251,4,18,1,1,1,4,1,15,1,train,3,4,4,344,Loyal Customers,150.02139480249443,120
+CUST01153,2025-09-30,Tier 2,25-34,Google Search,Gold,Baby Care,Yes,33,1,714.43,1.0,0.4,1.0,1,1,1.0,32.7,69,7,36,4,2,1,6,1,2,1,validation,4,2,3,423,Discount-Sensitive,150.01018632369417,120
+CUST01961,2025-09-30,Tier 3,25-34,Marketplace,,Skin Care,Yes,79,1,1265.7,0.0,0.25,4.0,1,0,0.0,0.0,385,1,5,1,0,1,3,1,16,1,train,3,3,4,334,Steady Nurture,150.0091926074271,120
+CUST01364,2025-09-30,Tier 1,18-24,Marketplace,Silver,Fragrance,No,148,1,1261.0,0.0,0.2,4.0,1,0,0.0,0.0,289,3,8,1,1,1,0,0,35,1,train,1,2,4,124,Steady Nurture,149.9831713017081,120
+CUST00085,2025-09-30,Tier 2,18-24,Google Search,,Skin Care,No,14,1,1257.8,0.0,0.2,5.0,1,0,0.0,0.0,41,8,34,0,1,0,0,0,0,1,train,5,1,4,514,Steady Nurture,149.96539915633176,120
+CUST01927,2025-09-30,Tier 3,25-34,Google Search,Platinum,Skin Care,Yes,163,1,1254.25,0.0,0.37,4.0,1,0,0.0,0.0,543,1,5,0,0,0,2,1,25,1,train,1,3,4,134,Discount-Sensitive,149.9456302444037,120
+CUST01074,2025-09-30,Tier 3,35-44,Organic,Gold,Skin Care,No,114,2,1253.47,0.0,0.16,3.0,2,0,0.0,0.0,525,12,61,4,3,3,0,0,18,1,train,2,4,4,244,Steady Nurture,149.94127916127428,120
+CUST00912,2025-09-30,Tier 2,35-44,Google Search,,Baby Care,Yes,138,1,1252.31,0.0,0.31,5.0,1,0,0.0,0.0,247,0,0,0,0,0,5,2,35,1,train,2,2,4,224,Steady Nurture,149.93480331364879,120
+CUST00993,2025-09-30,Tier 3,25-34,Organic,,Fragrance,No,164,1,1246.69,0.0,0.0,5.0,1,0,0.0,0.0,599,1,3,1,0,0,0,0,39,1,validation,1,2,4,124,Steady Nurture,149.90334384446408,120
+CUST02248,2025-09-30,Tier 1,25-34,Referral,,Skin Care,Yes,93,1,1245.24,0.0,0.2,5.0,1,0,0.0,0.0,119,2,6,0,0,0,3,0,17,1,test,2,3,4,234,Steady Nurture,149.89520408020147,120
+CUST02280,2025-09-30,Tier 3,25-34,Organic,,Wellness,Yes,145,1,1244.85,0.0,0.43,3.0,1,0,0.0,0.0,199,8,31,4,2,1,2,1,32,1,train,2,3,4,234,Discount-Sensitive,149.89301314807437,120
+CUST01237,2025-09-30,Tier 2,25-34,Marketplace,,Skin Care,Yes,103,2,1243.5,0.0,0.325,4.0,2,0,0.0,0.0,342,1,3,0,0,0,2,0,10,1,train,2,4,4,244,Steady Nurture,149.88542385265353,120
+CUST00101,2025-09-30,Tier 3,35-44,Marketplace,,Baby Care,Yes,108,2,1240.21,0.0,0.255,4.5,2,0,0.0,0.0,594,2,6,1,0,1,0,0,27,1,train,2,3,4,234,Steady Nurture,149.8668939248275,120
+CUST00910,2025-09-30,Tier 3,18-24,Marketplace,,Fragrance,Yes,127,1,1239.32,0.0,0.39,4.0,1,0,0.0,0.0,534,3,13,0,1,0,4,1,22,1,train,2,2,4,224,Discount-Sensitive,149.86187282875605,120
+CUST00631,2025-09-30,Tier 1,35-44,Marketplace,Silver,Hair Care,No,68,3,1238.87,0.0,0.49,4.67,2,0,0.0,0.0,542,0,0,0,0,0,0,0,5,1,train,3,5,4,354,Loyal Customers,149.8593327007541,120
+CUST00415,2025-09-30,Tier 1,25-34,Google Search,,Skin Care,Yes,120,1,1236.13,0.0,0.21,5.0,1,0,0.0,0.0,547,1,3,0,0,0,5,2,11,1,train,2,2,4,224,Steady Nurture,149.84384621886227,120
+CUST01609,2025-09-30,Tier 1,25-34,Referral,,Wellness,Yes,69,1,689.75,0.0,0.35,5.0,1,1,0.0,28.1,226,4,20,1,1,0,2,0,4,1,test,3,3,3,333,Steady Nurture,149.7644457466247,120
+CUST01188,2025-09-30,Tier 3,25-34,Referral,Gold,Skin Care,Yes,92,2,688.52,0.5,0.57,2.0,2,1,1.0,21.0,173,14,35,3,4,1,7,3,8,1,train,2,4,2,242,Discount-Sensitive,149.75196992337402,120
+CUST01273,2025-09-30,Tier 3,35-44,Instagram,,Hair Care,Yes,149,1,1219.74,0.0,0.37,5.0,1,0,0.0,0.0,389,1,5,0,0,0,2,0,22,1,test,1,2,4,124,Steady Nurture,149.75048757855944,120
+CUST02210,2025-09-30,Tier 1,35-44,Marketplace,Silver,Wellness,Yes,154,1,1211.39,0.0,0.15,2.0,1,0,0.0,0.0,264,1,3,0,0,0,0,0,23,1,validation,1,3,4,134,Steady Nurture,149.70244227932687,120
+CUST00888,2025-09-30,Tier 3,18-24,Google Search,,Baby Care,Yes,108,1,1200.57,0.0,0.36,4.0,1,0,0.0,0.0,238,0,0,0,0,0,3,1,23,1,train,2,2,4,224,Discount-Sensitive,149.63969019791,120
+CUST00657,2025-09-30,Tier 1,25-34,Google Search,Silver,Hair Care,Yes,63,2,674.97,0.5,0.38,2.5,2,1,1.0,28.5,345,5,26,2,0,1,3,1,8,1,test,3,4,2,342,Loyal Customers,149.6130408745198,120
+CUST00162,2025-09-30,Tier 3,18-24,Instagram,Gold,Hair Care,No,91,2,1194.59,0.0,0.29,3.5,1,0,0.0,0.0,171,2,12,0,0,0,0,0,28,1,train,2,3,4,234,Steady Nurture,149.60476546461427,120
+CUST00264,2025-09-30,Tier 3,25-34,Referral,Silver,Baby Care,Yes,31,2,671.1,0.0,0.31,3.5,2,1,0.0,12.0,106,7,29,1,1,1,3,1,0,1,train,4,3,2,432,Steady Nurture,149.57284997283145,120
+CUST01082,2025-09-30,Tier 2,25-34,Instagram,,Skin Care,Yes,35,1,1181.66,0.0,0.34,5.0,1,0,0.0,0.0,109,4,15,1,0,0,1,0,0,1,train,4,2,3,423,Steady Nurture,149.52864992436827,120
+CUST00934,2025-09-30,Tier 1,25-34,Influencer,,Hair Care,Yes,44,1,664.65,0.0,0.12,4.0,1,1,0.0,21.4,480,4,20,0,1,0,5,1,15,1,train,4,2,2,422,Steady Nurture,149.5053480481455,120
+CUST01616,2025-09-30,Tier 1,18-24,Marketplace,,Skin Care,Yes,160,1,1177.41,0.0,0.19,4.0,1,0,0.0,0.0,457,4,22,0,1,0,6,2,17,1,train,1,3,3,133,Steady Nurture,149.50344945836667,120
+CUST02094,2025-09-30,Tier 2,25-34,Organic,Gold,Baby Care,Yes,96,2,1171.49,0.0,0.07,3.5,2,0,0.0,0.0,140,1,4,0,0,0,1,0,33,1,train,2,4,3,243,Steady Nurture,149.4681948004959,120
+CUST00088,2025-09-30,Tier 2,45+,Organic,Gold,Makeup,Yes,98,2,1169.14,0.0,0.43,4.5,2,0,0.0,0.0,588,9,29,2,1,1,1,0,18,1,test,2,3,3,233,Steady Nurture,149.454150751271,120
+CUST00281,2025-09-30,Tier 3,35-44,Marketplace,,Wellness,No,35,2,1161.06,0.0,0.335,3.5,2,0,0.0,0.0,191,3,17,1,1,0,0,0,9,1,validation,4,4,3,443,Loyal Customers,149.40564699833482,120
+CUST02020,2025-09-30,Tier 2,35-44,Marketplace,,Baby Care,Yes,30,1,1155.61,0.0,0.19,2.0,1,0,0.0,0.0,580,8,36,1,1,1,6,0,8,1,train,4,3,3,433,Browsers To Convert,149.37274014202748,120
+CUST02168,2025-09-30,Tier 1,25-34,Google Search,,Skin Care,Yes,165,1,1152.66,1.0,0.27,5.0,1,0,0.0,0.0,268,8,31,2,2,1,3,1,30,1,validation,1,3,3,133,Browsers To Convert,149.354863433917,120
+CUST00442,2025-09-30,Tier 3,35-44,Google Search,Gold,Hair Care,No,69,3,1148.99,0.0,0.387,3.67,1,0,0.0,0.0,558,2,8,1,0,0,0,0,22,1,test,3,5,3,353,Loyal Customers,149.3325596796712,120
+CUST00531,2025-09-30,Tier 2,25-34,Instagram,,Hair Care,Yes,43,2,648.41,0.0,0.48,3.5,2,1,0.0,22.5,129,1,4,0,0,0,2,0,19,1,test,4,4,2,442,Loyal Customers,149.33244980865913,120
+CUST01425,2025-09-30,Tier 2,25-34,Marketplace,Silver,Makeup,Yes,48,1,1148.76,0.0,0.32,5.0,1,0,0.0,0.0,73,3,15,1,1,0,3,1,5,1,validation,3,2,3,323,Steady Nurture,149.33115952747607,120
+CUST00833,2025-09-30,Tier 1,18-24,Instagram,Gold,Skin Care,No,67,1,1142.84,0.0,0.49,5.0,1,0,0.0,0.0,148,6,16,3,1,1,0,0,4,1,train,3,2,3,323,Steady Nurture,149.29502411412977,120
+CUST00111,2025-09-30,Tier 2,25-34,Google Search,Silver,Skin Care,Yes,178,1,1135.09,0.0,0.23,5.0,1,0,0.0,0.0,204,3,14,0,0,0,1,0,33,1,test,1,1,3,113,Steady Nurture,149.24743475046535,120
+CUST00297,2025-09-30,Tier 2,18-24,Marketplace,Platinum,Skin Care,Yes,154,1,1130.29,0.0,0.16,2.0,1,0,0.0,0.0,214,13,41,1,3,1,6,2,30,1,train,1,1,3,113,Browsers To Convert,149.21779697453528,120
+CUST02274,2025-09-30,Tier 3,25-34,Marketplace,,Skin Care,Yes,70,1,636.94,0.0,0.34,4.0,1,1,0.0,39.9,221,7,30,3,2,2,8,1,7,1,test,3,3,2,332,Steady Nurture,149.20770964524667,120
+CUST01629,2025-09-30,Tier 1,25-34,Instagram,Silver,Baby Care,No,81,2,1120.0,0.0,0.295,4.0,2,0,0.0,0.0,323,1,4,0,0,0,0,0,18,1,test,3,4,3,343,Loyal Customers,149.1538349615051,120
+CUST00944,2025-09-30,Tier 1,35-44,Influencer,Gold,Skin Care,Yes,74,1,630.93,1.0,0.42,1.0,1,1,1.0,9.8,460,1,5,0,0,0,3,1,15,1,test,3,2,2,322,Discount-Sensitive,149.1414503996323,120
+CUST00321,2025-09-30,Tier 2,25-34,Organic,Silver,Baby Care,Yes,116,2,1114.17,0.0,0.31,3.0,2,0,0.0,0.0,600,1,5,0,0,0,4,2,20,1,validation,2,4,3,243,Steady Nurture,149.1173349704808,120
+CUST02062,2025-09-30,Tier 3,25-34,Instagram,Silver,Skin Care,No,161,1,1113.22,0.0,0.24,4.0,1,0,0.0,0.0,363,0,0,0,0,0,0,0,22,1,train,1,3,3,133,Steady Nurture,149.11136921267038,120
+CUST00744,2025-09-30,Tier 3,35-44,Marketplace,,Baby Care,Yes,65,2,1108.58,0.0,0.14,4.0,1,0,0.0,0.0,241,2,8,1,0,1,5,2,25,1,validation,3,4,3,343,Loyal Customers,149.08215791027388,120
+CUST02368,2025-09-30,Tier 1,25-34,Instagram,Silver,Wellness,No,157,1,1107.44,0.0,0.27,4.0,1,0,0.0,0.0,404,2,8,0,1,0,0,0,33,1,train,1,3,3,133,Steady Nurture,149.07496230274762,120
+CUST02099,2025-09-30,Tier 3,25-34,Organic,Silver,Hair Care,Yes,107,1,1106.31,0.0,0.47,5.0,1,0,0.0,0.0,493,2,5,1,1,0,2,1,25,1,train,2,3,3,233,Discount-Sensitive,149.06782250747673,120
+CUST01798,2025-09-30,Tier 2,25-34,Instagram,Platinum,Wellness,Yes,103,1,1100.62,0.0,0.15,4.0,1,0,0.0,0.0,427,5,29,2,1,1,2,0,2,1,train,2,3,3,233,Steady Nurture,149.03175971861964,120
+CUST01949,2025-09-30,Tier 2,25-34,Organic,Silver,Skin Care,No,136,1,1097.78,0.0,0.23,3.0,1,0,0.0,0.0,606,9,44,2,1,0,0,0,31,1,test,2,3,3,233,Browsers To Convert,149.0136902666664,120
